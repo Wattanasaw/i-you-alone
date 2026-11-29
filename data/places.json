@@ -4689,39 +4689,52 @@
     "tiers": [
      {
       "who": {
-       "th": "เด็ก / นักเรียน / นักศึกษา",
-       "en": "Child / Student",
-       "zh": "儿童 / 学生"
-      },
-      "note": {
-       "th": "ต้องแสดงบัตรนักเรียน/นักศึกษา",
-       "en": "Student ID required",
-       "zh": "须出示学生证"
+       "th": "เด็ก",
+       "en": "Child",
+       "zh": "儿童"
       },
       "price": 20,
+      "n": 3,
+      "ids": [
+       "L1",
+       "L2",
+       "L4"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "นักเรียนและนักศึกษา",
+       "en": "Student",
+       "zh": "学生"
+      },
+      "note": {
+       "th": "แสดงบัตรนักศึกษา",
+       "en": "With student ID",
+       "zh": "需出示学生证"
+      },
+      "price": 20,
+      "n": 3,
+      "ids": [
+       "L2",
+       "L4",
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ผู้ใหญ่ (คนไทย)",
+       "en": "Thai Adult",
+       "zh": "泰国成年人"
+      },
+      "price": 30,
       "n": 4,
       "ids": [
        "L1",
        "L2",
        "L4",
        "L5"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (ชาวไทย)",
-       "en": "Thai adult",
-       "zh": "泰国成人"
-      },
-      "price": 30,
-      "n": 5,
-      "ids": [
-       "L1",
-       "L2",
-       "L4",
-       "L5",
-       "L6"
       ],
       "rv": true
      },
@@ -73052,8 +73065,8 @@
    },
    "districtEn": "Doem Bang Nang Buat",
    "district": "เดิมบางนางบวช",
-   "websiteDead": "https://coffeefarmcafe.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://coffeefarmcafe.business.site/"
   },
   {
    "id": "osm-n13162425250",
@@ -75102,8 +75115,8 @@
    },
    "districtEn": "Mueang Udon Thani",
    "district": "เมืองอุดรธานี",
-   "websiteDead": "https://primanis-indian-restaurant.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://primanis-indian-restaurant.business.site/"
   },
   {
    "id": "osm-n13373337895",
@@ -79263,8 +79276,8 @@
    "fetchedAt": "2026-11-22T03:26:05.886Z",
    "districtEn": "Bang Rak",
    "district": "บางรัก",
-   "websiteDead": "https://mewinesshop.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://mewinesshop.com/"
   },
   {
    "id": "osm-n12640866389",
@@ -79331,8 +79344,8 @@
    "fetchedAt": "2026-11-22T03:26:05.887Z",
    "districtEn": "Ko Lanta",
    "district": "เกาะลันตา",
-   "websiteDead": "http://lantaparklife.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://lantaparklife.com/"
   },
   {
    "id": "osm-n2769486127",
@@ -80358,8 +80371,8 @@
    "fetchedAt": "2026-11-21T04:19:46.067Z",
    "districtEn": "Mueang Chiang Mai",
    "district": "เมืองเชียงใหม่",
-   "websiteDead": "http://iberryhomemade.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://iberryhomemade.com/"
   },
   {
    "id": "osm-n8987752967",
@@ -83293,8 +83306,8 @@
    "reviewCount": 4,
    "districtEn": "Phra Nakhon",
    "district": "พระนคร",
-   "websiteDead": "http://www.hkn.co.th/",
    "nameEn": true,
+   "websiteDead": "http://www.hkn.co.th/",
    "menuPrice": {
     "min": 60,
     "max": 90,
@@ -101392,8 +101405,8 @@
    "fetchedAt": "2026-11-23T04:06:15.574Z",
    "districtEn": "Vadhana",
    "district": "วัฒนา",
-   "websiteDead": "https://pranaafood.com/en",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://pranaafood.com/en"
   },
   {
    "id": "osm-n10705709305",
@@ -103809,8 +103822,8 @@
    "fetchedAt": "2026-11-21T04:19:46.068Z",
    "districtEn": "Phanat Nikhom",
    "district": "พนัสนิคม",
-   "websiteDead": "http://www.kamolchanokcoffee.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.kamolchanokcoffee.com/"
   },
   {
    "id": "osm-n1597614807",
@@ -118182,8 +118195,8 @@
    "fetchedAt": "2026-11-16T03:01:34.574Z",
    "districtEn": "Mae Wang",
    "district": "แม่วาง",
-   "websiteDead": "http://www.elephant-pride.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.elephant-pride.com/"
   },
   {
    "id": "osm-n5794234254",
@@ -120223,8 +120236,8 @@
    "fetchedAt": "2026-11-23T04:06:15.567Z",
    "districtEn": "Pua",
    "district": "ปัว",
-   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/"
   },
   {
    "id": "osm-n2118588464",
@@ -151843,8 +151856,8 @@
    "reviewCount": 29,
    "districtEn": "Cha-am",
    "district": "ชะอำ",
-   "websiteDead": "http://www.camel-republic.com/",
    "nameEn": true,
+   "websiteDead": "http://www.camel-republic.com/",
    "entry": {
     "tiers": [
      {
@@ -161204,7 +161217,70 @@
    "summary": {},
    "fetchedAt": "2026-11-24T07:13:33.183Z",
    "districtEn": "Mueang Udon Thani",
-   "district": "เมืองอุดรธานี"
+   "district": "เมืองอุดรธานี",
+   "posts": [
+    {
+     "title": "☕️ GODFATHER COFFEE อุบล",
+     "likes": 15,
+     "date": "2026-08-17",
+     "link": "https://www.lemon8-app.com/@yingg_src/7674944264438628871?region=th",
+     "source": "Lemon8 · yingxs",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7674944264438628871&index=0&sign=0233d4cf61e1af9f8cebe39ad5dacaf0",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "GODFATHER COFFEE -Ubon",
+     "likes": 12,
+     "date": "2026-09-21",
+     "link": "https://www.lemon8-app.com/@pbbring/7687987071201411602?region=th",
+     "source": "Lemon8 · Pam_bring",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7687987071201411602&index=0&sign=dfdc4a46afc1a34216531de956fe8c64",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ตัวพ่อของของเมืองอุบลฯ",
+     "likes": 12,
+     "date": "2023-07-23",
+     "link": "https://www.lemon8-app.com/@iam.mai.siriboonp/7258867082668884481?region=th",
+     "source": "Lemon8 · goodvibes.story",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7258867082668884481&index=0&sign=895c98be515b821c6a613cf8c36274b5",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "GODFATHER COFFEE - III UDON #cafe @ #cafeudonthani #coffeetime☕",
+     "likes": 12,
+     "date": "2025-07-12",
+     "link": "https://www.lemon8-app.com/@took.ts/7526192793557303826?region=th",
+     "source": "Lemon8 · Took.ts",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7526192793557303826&index=0&sign=8ab1258d553a50a3fe1c7975f9667c17",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "GODFATHER COFFEE ☕️",
+     "likes": 11,
+     "date": "2025-08-21",
+     "link": "https://www.lemon8-app.com/@fernniespt_/7541034763449713159?region=th",
+     "source": "Lemon8 · Fernnie",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7541034763449713159&index=0&sign=dc096861c7ae2fd78ac33382927aa9a3",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "GODFATHER COFFEE - II KHONKAEN✨",
+     "likes": 10,
+     "date": "2024-09-30",
+     "link": "https://www.lemon8-app.com/@ssandsdk/7420456352331366928?region=th",
+     "source": "Lemon8 · sdk's",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7420456352331366928&index=0&sign=4c455e5578923830db49d127d04aacd6",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 28
   },
   {
    "id": "osm-n14051850619",

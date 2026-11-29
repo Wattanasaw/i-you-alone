@@ -5819,50 +5819,50 @@
   "hours": "Tu-Su 11:00-22:00; Mo off",
   "hoursSrc": "review",
   "menuPrice": {
-   "min": 150,
+   "min": 160,
    "max": 220,
    "items": [
     {
      "name": {
-      "th": "มิดไนท์โกโก้ (เย็น)",
-      "en": "Midnight Cocoa (Cold)"
-     },
-     "price": 140
-    },
-    {
-     "name": {
-      "th": "ฮันนี่เลมอนเบอร์รี่",
+      "th": "Honey Lemon Berry",
       "en": "Honey Lemon Berry"
      },
      "price": 150
     },
     {
      "name": {
-      "th": "เพียวมัทฉะ",
+      "th": "Pure Matcha",
       "en": "Pure Matcha"
      },
      "price": 160
     },
     {
      "name": {
-      "th": "น้ำส้ม",
-      "en": "Orange Juice"
+      "th": "Orange",
+      "en": "Orange"
      },
      "price": 160
     },
     {
      "name": {
-      "th": "มิดไนท์โกโก้ (ปั่น)",
-      "en": "Midnight Cocoa (Frappe)"
-     },
-     "price": 160
-    },
-    {
-     "name": {
-      "th": "มัทฉะลาเต้",
+      "th": "Matcha Latte",
       "en": "Matcha Latte"
      },
      "price": 170
+    },
+    {
+     "name": {
+      "th": "Matcha Orange",
+      "en": "Matcha Orange"
+     },
+     "price": 180
+    },
+    {
+     "name": {
+      "th": "Coconut Cloud Matcha",
+      "en": "Coconut Cloud Matcha"
+     },
+     "price": 200
     }
    ],
    "src": "review1"
@@ -8034,7 +8034,7 @@
   "fetchedAt": "2026-11-29T05:11:48.388Z",
   "districtEn": "Wang Thonglang",
   "district": "วังทองหลาง",
-  "hours": "Mo,We-Su 10:00-17:00; Tu off",
+  "hours": "We-Mo 10:00-17:00; Tu off",
   "hoursSrc": "review1"
  },
  {
