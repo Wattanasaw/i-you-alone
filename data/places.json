@@ -44821,70 +44821,45 @@
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (ชาวไทย)",
-       "en": "Thai Child",
-       "zh": "泰国儿童"
-      },
-      "price": 10,
-      "n": 1,
-      "ids": [
-       "L2"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (ชาวไทย)",
-       "en": "Thai Adult",
-       "zh": "泰国成人"
+       "th": "ค่าเข้าอุทยาน",
+       "en": "Park Entry Fee",
+       "zh": "公园门票"
       },
       "price": 20,
       "n": 4,
       "ids": [
        "L1",
-       "L2",
-       "L4",
-       "L5"
+       "L3",
+       "L5",
+       "L4"
       ],
       "rv": true
      },
      {
       "who": {
        "th": "ค่าเข้าอุทยาน",
-       "en": "Park entry fee",
-       "zh": "入园费"
+       "en": "Park Entry Fee",
+       "zh": "公园门票"
       },
       "price": 30,
-      "n": 2,
+      "n": 3,
       "ids": [
-       "L5",
-       "L4"
+       "L4",
+       "L3",
+       "L5"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ค่านำเต็นท์มาเอง (ต่อคน/คืน)",
-       "en": "Camping fee (per person/night)",
-       "zh": "自带帐篷露营费（每人/晚）"
+       "th": "ค่านำรถยนต์เข้าอุทยาน",
+       "en": "Car Entry Fee",
+       "zh": "车辆入园费"
       },
       "price": 30,
-      "n": 2,
+      "n": 3,
       "ids": [
-       "L5",
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "รถยนต์ 4 ล้อ",
-       "en": "4-wheel car",
-       "zh": "四轮汽车"
-      },
-      "price": 30,
-      "n": 2,
-      "ids": [
+       "L3",
        "L4",
        "L5"
       ],
@@ -44892,23 +44867,24 @@
      },
      {
       "who": {
-       "th": "ค่าเช่าจักรยาน (ต่อชั่วโมง)",
-       "en": "Bicycle rental (per hour)",
-       "zh": "自行车租用（每小时）"
+       "th": "ค่ากางเต็นท์ (ต่อคน/คืน)",
+       "en": "Camping Fee (per person/night)",
+       "zh": "露营费（每人每晚）"
       },
-      "price": 50,
-      "n": 2,
+      "price": 30,
+      "n": 3,
       "ids": [
-       "L1",
+       "L4",
+       "L5",
        "L3"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน (เด็ก ชาวไทย)",
-       "en": "Ko Chan diving package (Thai child)",
-       "zh": "詹岛潜水套餐（泰国儿童）"
+       "th": "ทริปดำน้ำเรือสปีดโบ๊ท (เด็กชาวไทย)",
+       "en": "Speedboat Snorkeling Tour (Thai Child)",
+       "zh": "快艇潜水行程（泰国儿童）"
       },
       "price": 500,
       "n": 1,
@@ -44919,14 +44895,15 @@
      },
      {
       "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน (ผู้ใหญ่ ชาวไทย)",
-       "en": "Ko Chan diving package (Thai adult)",
-       "zh": "詹岛潜水套餐（泰国成人）"
+       "th": "ทริปดำน้ำเรือสปีดโบ๊ท (ผู้ใหญ่ชาวไทย)",
+       "en": "Speedboat Snorkeling Tour (Thai Adult)",
+       "zh": "快艇潜水行程（泰国成人）"
       },
       "price": 600,
-      "n": 1,
+      "n": 2,
       "ids": [
-       "L1"
+       "L1",
+       "L5"
       ],
       "rv": true
      }
@@ -73606,8 +73583,8 @@
    },
    "districtEn": "Doem Bang Nang Buat",
    "district": "เดิมบางนางบวช",
-   "websiteDead": "https://coffeefarmcafe.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://coffeefarmcafe.business.site/"
   },
   {
    "id": "osm-n13162425250",
@@ -75656,8 +75633,8 @@
    },
    "districtEn": "Mueang Udon Thani",
    "district": "เมืองอุดรธานี",
-   "websiteDead": "https://primanis-indian-restaurant.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://primanis-indian-restaurant.business.site/"
   },
   {
    "id": "osm-n13373337895",
@@ -79952,8 +79929,8 @@
    "fetchedAt": "2026-11-22T03:26:05.886Z",
    "districtEn": "Bang Rak",
    "district": "บางรัก",
-   "websiteDead": "https://mewinesshop.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://mewinesshop.com/"
   },
   {
    "id": "osm-n12640866389",
@@ -80014,8 +79991,8 @@
    "fetchedAt": "2026-11-22T03:26:05.887Z",
    "districtEn": "Ko Lanta",
    "district": "เกาะลันตา",
-   "websiteDead": "http://lantaparklife.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://lantaparklife.com/"
   },
   {
    "id": "osm-n2769486127",
@@ -81130,8 +81107,8 @@
    "fetchedAt": "2026-11-21T04:19:46.067Z",
    "districtEn": "Mueang Chiang Mai",
    "district": "เมืองเชียงใหม่",
-   "websiteDead": "http://iberryhomemade.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://iberryhomemade.com/"
   },
   {
    "id": "osm-n8987752967",
@@ -84035,8 +84012,8 @@
    "reviewCount": 4,
    "districtEn": "Phra Nakhon",
    "district": "พระนคร",
-   "websiteDead": "http://www.hkn.co.th/",
    "nameEn": true,
+   "websiteDead": "http://www.hkn.co.th/",
    "menuPrice": {
     "min": 60,
     "max": 90,
@@ -102422,8 +102399,8 @@
    "fetchedAt": "2026-11-23T04:06:15.574Z",
    "districtEn": "Vadhana",
    "district": "วัฒนา",
-   "websiteDead": "https://pranaafood.com/en",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://pranaafood.com/en"
   },
   {
    "id": "osm-n10705709305",
@@ -104874,8 +104851,8 @@
    "fetchedAt": "2026-11-21T04:19:46.068Z",
    "districtEn": "Phanat Nikhom",
    "district": "พนัสนิคม",
-   "websiteDead": "http://www.kamolchanokcoffee.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.kamolchanokcoffee.com/"
   },
   {
    "id": "osm-n1597614807",
@@ -118794,8 +118771,8 @@
    "fetchedAt": "2026-11-30T04:38:50.220Z",
    "districtEn": "Mae Wang",
    "district": "แม่วาง",
-   "websiteDead": "http://www.elephant-pride.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.elephant-pride.com/"
   },
   {
    "id": "osm-n5794234254",
@@ -121243,8 +121220,8 @@
    "fetchedAt": "2026-11-23T04:06:15.567Z",
    "districtEn": "Pua",
    "district": "ปัว",
-   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/"
   },
   {
    "id": "osm-n2118588464",
@@ -153155,8 +153132,8 @@
    "reviewCount": 29,
    "districtEn": "Cha-am",
    "district": "ชะอำ",
-   "websiteDead": "http://www.camel-republic.com/",
    "nameEn": true,
+   "websiteDead": "http://www.camel-republic.com/",
    "entry": {
     "tiers": [
      {
@@ -157292,7 +157269,7 @@
    "fetchedAt": "2026-11-24T07:13:33.179Z",
    "districtEn": "Khlong Toei",
    "district": "คลองเตย",
-   "websiteDead": "http://www.kuppa.co.th/"
+   "website": "http://www.kuppa.co.th/"
   },
   {
    "id": "osm-n4496875189",
@@ -160287,7 +160264,7 @@
    "fetchedAt": "2026-11-24T07:13:33.182Z",
    "districtEn": "Mueang Roi Et",
    "district": "เมืองร้อยเอ็ด",
-   "websiteDead": "https://slotwallet-auto.com/"
+   "website": "https://slotwallet-auto.com/"
   },
   {
    "id": "osm-n12624634390",
@@ -182188,7 +182165,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 36,
+   "reviewCount": 41,
    "district": "ปะทิว"
   },
   {
@@ -260044,7 +260021,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 29,
+   "reviewCount": 30,
    "districtEn": "Phra Nakhon Si Ayutthaya",
    "district": "พระนครศรีอยุธยา",
    "entry": {
@@ -260056,10 +260033,9 @@
        "zh": "儿童"
       },
       "price": 20,
-      "n": 2,
+      "n": 1,
       "ids": [
-       "L1",
-       "L6"
+       "L1"
       ],
       "rv": true
      },
@@ -260070,28 +260046,71 @@
        "zh": "成人"
       },
       "price": 50,
-      "n": 4,
+      "n": 3,
       "ids": [
        "L1",
-       "L6",
        "L3",
-       "L4"
+       "L5"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ชาวต่างชาติ",
-       "en": "Foreigner",
-       "zh": "外国人"
+       "th": "ค่าเช่าชุดยูกาตะ (เด็ก)",
+       "en": "Yukata rental (Child)",
+       "zh": "浴衣租借（儿童）"
+      },
+      "note": {
+       "th": "1 ชั่วโมง",
+       "en": "1 hour",
+       "zh": "1小时"
       },
       "price": 50,
-      "n": 4,
+      "n": 3,
       "ids": [
-       "L6",
        "L1",
        "L3",
-       "L4"
+       "L5"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเช่าชุดยูกาตะ (ผู้ใหญ่)",
+       "en": "Yukata rental (Adult)",
+       "zh": "浴衣租借（成人）"
+      },
+      "note": {
+       "th": "1 ชั่วโมง",
+       "en": "1 hour",
+       "zh": "1小时"
+      },
+      "price": 100,
+      "n": 3,
+      "ids": [
+       "L1",
+       "L3",
+       "L5"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเช่าชุดกิโมโน (ผู้ใหญ่)",
+       "en": "Kimono rental (Adult)",
+       "zh": "和服租借（成人）"
+      },
+      "note": {
+       "th": "1 ชั่วโมง",
+       "en": "1 hour",
+       "zh": "1小时"
+      },
+      "price": 200,
+      "n": 3,
+      "ids": [
+       "L1",
+       "L3",
+       "L5"
       ],
       "rv": true
      }
@@ -261264,7 +261283,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 39,
+   "reviewCount": 45,
    "districtEn": "Phra Nakhon",
    "district": "พระนคร"
   },
@@ -261611,29 +261630,27 @@
      "tag": 1
     },
     {
-     "title": "ผาหำหด",
-     "likes": 5,
-     "date": "2024-09-20",
-     "link": "https://www.lemon8-app.com/@pu_ozone/7416560529306698241?region=th",
-     "source": "Lemon8 · Pu Ozone",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7416560529306698241&index=0&sign=fe386169d739e7bd61568e0214a0482e",
+     "title": "เที่ยวชัยภูมิค่ะ ถ่ายรูปไม่เก่งทำท่าไม่เป็น ไม่ค่อยสวยนะ😁",
+     "likes": 6,
+     "date": "2022-07-19",
+     "link": "https://www.lemon8-app.com/@_au532/7121978439338377730?region=th",
+     "source": "Lemon8 · Nan Aurassaya",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7121978439338377730&index=0&sign=ff7054360ca8bccde573731ebd0611be",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okebI7ZyowZfHAQZekElQVd1AALlDNJd2EGgAI~tplv-sdweummd6v-text-logo-v1:QHB1X296b25l:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=gpQqNEiJEURU6R4RLmpWrBFB8Vw%3D",
      "tag": 1
     },
     {
-     "title": "ผาหำหดหน้าฝน",
-     "likes": 4,
-     "date": "2024-08-14",
-     "link": "https://www.lemon8-app.com/@tomorrowammy/7402905036805833217?region=th",
-     "source": "Lemon8 · ammy",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7402905036805833217&index=0&sign=b9c69f22b67563bb04659ab432404fe2",
+     "title": "🗿 เที่ยวอันซีนไทยแลนด์ที่ชัยภูมิ",
+     "likes": 6,
+     "date": "2024-03-21",
+     "link": "https://www.lemon8-app.com/@malaewkorpai/7348770447112012289?region=th",
+     "source": "Lemon8 · มาแล้วก็ไป",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7348770447112012289&index=0&sign=cbd24f3b164e2cbdf27d591b3dbb73f0",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okvA6inIPAB8i0VI0ob1CZYZ62ArEZAk3BCxS~tplv-sdweummd6v-text-logo-v1:QHRvbW9ycm93YW1teQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=VN%2FrqwWV%2FOoLC8%2F%2BJzWGwQ0%2BNjk%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 12,
+   "reviewCount": 15,
    "districtEn": "Phakdi Chumphon",
    "district": "ภักดีชุมพล",
    "entry": {
@@ -261851,6 +261868,16 @@
      "tag": 1
     },
     {
+     "title": "น้ำตกตาดฟ้า จ.ขอนแก่น",
+     "likes": 13,
+     "date": "2026-08-08",
+     "link": "https://www.lemon8-app.com/@iambimwlsn02/7671592527891415560?region=th",
+     "source": "Lemon8 · บุ๋มบิ๋ม ◡̈",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7671592527891415560&index=0&sign=7cf5c6ca2e318431b09bc03d9cfed77d",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "น้ำตกที่ไม่ลับแต่เหมือนลับ ช่วงนี้น้ำสวยมาก แนะนำต้องรีบไปนะ “น้ำตกตาดฟ้าภูผาม่าน ” #น้ำตกตาดฟ้าภูผาม่าน #น้ำตกตาดฟ้า #น้ำตกภูผาม่าน #foryou",
      "likes": 8,
      "date": "2025-10-09",
@@ -261893,20 +261920,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oI8zN3VJAEA2A2Y8gEiKlyQBJfSYjpGiBeCAoI~tplv-sdweummd6v-text-logo-v1:QGJlbmNoYW1hdDA0Mw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=NixyVNRL5BXF4f6E1ATYwmRsDWc%3D",
      "tag": 1
-    },
-    {
-     "title": "ขอนแก่น น้ำตกสวย",
-     "likes": 4,
-     "date": "2024-09-13",
-     "link": "https://www.lemon8-app.com/@rakinggo/7413918938993574417?region=th",
-     "source": "Lemon8 · Ra King Go",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7413918938993574417&index=0&sign=2a36b7dd28099ccfcc9ad3796e77d164",
-     "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oYFjcACm4ERXBPnAEjD4HtECQfHfQ1tA9xWgID~tplv-sdweummd6v-text-logo-v1:QHJha2luZ2dv:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=F%2Fi8JtY6wgRxwk7ngiujsMmOFcY%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 17,
+   "reviewCount": 20,
    "districtEn": "Mueang Chaiyaphum",
    "district": "เมืองชัยภูมิ"
   },
@@ -262007,7 +262023,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 44,
+   "reviewCount": 52,
    "districtEn": "Nong Bua Daeng",
    "district": "หนองบัวแดง"
   },
@@ -262486,20 +262502,16 @@
      "tag": 1
     }
    ],
-   "reviewCount": 15,
+   "reviewCount": 16,
    "districtEn": "Khao Khitchakut",
    "district": "เขาคิชฌกูฏ",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "คนไทย/ชาว外国",
-       "en": "All visitors",
-       "zh": "所有游客"
-      },
-      "note": {
-       "th": "อ้างอิงจากข้อมูลอุทยานฯ",
-       "en": "Based on park records"
+       "th": "ค่าเข้าอุทยาน",
+       "en": "Park entry fee",
+       "zh": "公园门票"
       },
       "price": 30,
       "n": 2,
@@ -262511,9 +262523,9 @@
      },
      {
       "who": {
-       "th": "ผู้เข้าชม",
-       "en": "Visitor",
-       "zh": "访客"
+       "th": "ค่าเข้าอุทยาน",
+       "en": "Park entry fee",
+       "zh": "公园门票"
       },
       "price": 40,
       "n": 1,
@@ -262552,6 +262564,16 @@
      "tag": 1
     },
     {
+     "title": "น้ำตกมะกอก จังหวัดจันทบุรี🌳💤 สวย สงบ ธรรมชาติมากๆค่ะ ไม่ค่อยเป็นที่รู้จัก อยากให้มาเที่ยวกันเยอะๆนะคะ ตอนไปไม่มีคนเลยค่ะ #น้ำตกจันทบุรี #ท",
+     "likes": 72,
+     "date": "2025-01-12",
+     "link": "https://www.lemon8-app.com/7458834088649277959?region=th",
+     "source": "Lemon8",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7458834088649277959&index=0&sign=f18743838ff73684ee56182a2aab4ebf",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "น้ำตก มะกอก จันทบุรี🌧️☀️",
      "likes": 39,
      "date": "2024-08-14",
@@ -262560,6 +262582,16 @@
      "image": "https://www.lemon8-app.com/seo/image?item_id=7402907063610884609&index=0&sign=ad9fe9156a5f7936cb84304fb008c8c8",
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oEFloAfmvECqBTFAEqiGFt0CQr4fQWSA9PagID~tplv-sdweummd6v-text-logo-v1:QGppYWV5amlhZXlqaWFleQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=Id2lCWuWh53WUXV9vBFCmrvrhMI%3D",
+     "tag": 1
+    },
+    {
+     "title": "น้ำตก มะกอก จันทบุรี🌧️☀️",
+     "likes": 39,
+     "date": "2024-08-14",
+     "link": "https://www.lemon8-app.com/7402907063610884609?region=th",
+     "source": "Lemon8",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7402907063610884609&index=0&sign=ad9fe9156a5f7936cb84304fb008c8c8",
+     "ck": 1,
      "tag": 1
     },
     {
@@ -262583,20 +262615,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oU31IUmKFDEUXsAUAlFiBtpAC9rgRC2XQEfueE~tplv-sdweummd6v-text-logo-v1:QG5hbW1vbm55:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=k7hmTKJD%2Be4scsaFjvtKeXvwFms%3D",
      "tag": 1
-    },
-    {
-     "title": "น้ำตกมะกอกสุด private",
-     "likes": 2,
-     "date": "2025-05-13",
-     "link": "https://www.lemon8-app.com/@makham.s/7503792056012358160?region=th",
-     "source": "Lemon8 · คุณมะ",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7503792056012358160&index=0&sign=de452f4bf5ea02c8773da8fe36b03dfa",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ocADZzGlLArzR0ioAbNAJEg7fvGEIoAeAQaf6I~tplv-sdweummd6v-text-logo-v1:QG1ha2hhbS5z:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=0EVD53f0vQf811GJr%2FjxrgxjNrc%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 5
+   "reviewCount": 7
   },
   {
    "id": "osm-w1552912848",
@@ -262636,6 +262657,16 @@
      "tag": 1
     },
     {
+     "title": "หาดอ่าวยาง 🏝",
+     "likes": 19,
+     "date": "2025-02-11",
+     "link": "https://www.lemon8-app.com/@jahsptt/7469986695879082514?region=th",
+     "source": "Lemon8 · Jahsptt",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7469986695879082514&index=0&sign=09c65135b5fefe3e8919126391befafc",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "อ่าวยางจันทบุรี",
      "likes": 12,
      "date": "2024-08-18",
@@ -262667,20 +262698,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ocOtjgEEiAJehDUc9tjkcsgIDfEvFBAAvCAqbQ~tplv-sdweummd6v-text-logo-v1:QGdvd2l0aGdvYmdhYg==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=fX%2BYLjo1pccvweprrXRgVvLNzl4%3D",
      "tag": 1
-    },
-    {
-     "title": "หาดสวยขนาดนี้ไม่มาถือว่าพลาด🪸🏝️🌅",
-     "likes": 7,
-     "date": "2024-09-16",
-     "link": "https://www.lemon8-app.com/@anda061629_/7415263142873317904?region=th",
-     "source": "Lemon8 · andaxyz🐰🤏🏼🫶🏼",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7415263142873317904&index=0&sign=1ecf152977f2fa7272190c948ad24ff3",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o0EABeczQimAA29IbLofCiTdDBr09CE5UB4zug~tplv-sdweummd6v-text-logo-v1:QGFuZGEwNjE2Mjlf:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=zpYgIFJ%2FKQQDl6EsZcg2MRjRu54%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 16,
+   "reviewCount": 21,
    "districtEn": "Mueang Chanthaburi",
    "district": "เมืองจันทบุรี",
    "entry": {
@@ -262789,6 +262809,16 @@
      "tag": 1
     },
     {
+     "title": "ถ้ำสีรุ้งแห่งสะเมิงใต้",
+     "likes": 32,
+     "date": "2024-03-29",
+     "link": "https://www.lemon8-app.com/@weereesa/7351788514050097681?region=th",
+     "source": "Lemon8 · Pangfoonn",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7351788514050097681&index=0&sign=38720e15558a2a563f20eb7c2d326917",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "ถ้ำหลวงแม่สาบว่าที่ที่เที่ยวฮิตในเชียงใหม่",
      "likes": 21,
      "date": "2024-12-30",
@@ -262798,78 +262828,37 @@
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oEfgusRPEHO9q3UntJ0CBQBFxEQrIAFlADAcfD~tplv-sdweummd6v-text-logo-v1:QGh1YV9o:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=id4g3mOLUYcA7goN0syB9H8YFZY%3D",
      "tag": 1
-    },
-    {
-     "title": "📸แนะนำสถานที่ Unseen + ไอเดียโพสท่าถ่ายรูปเท่ห์ๆในถ้ำหลวง⛰️",
-     "likes": 16,
-     "date": "2023-05-31",
-     "link": "https://www.lemon8-app.com/@nannan.289/7239283676079718914?region=th",
-     "source": "Lemon8 · nannan.",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7239283676079718914&index=0&sign=6886b0144603eaccb296015d9489b32a",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/05c7c32cd995473bbf8a47cca73d9acb~tplv-sdweummd6v-text-logo-v1:QG5hbm5hbi4yODk=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=3fqvTwlS8WLISVgIqCweTL7qJRA%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 44,
+   "reviewCount": 48,
    "districtEn": "Samoeng",
    "district": "สะเมิง",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก",
-       "en": "Child",
-       "zh": "儿童"
+       "th": "ค่าเข้าอุทยาน (คนไทย)",
+       "en": "Park Admission (Thai)",
+       "zh": "门票（泰国人）"
       },
-      "note": {
-       "th": "ค่าเข้าอุทยาน",
-       "en": "Park entrance fee",
-       "zh": "公园门票"
-      },
-      "price": 10,
-      "n": 1,
+      "price": 20,
+      "n": 2,
       "ids": [
+       "L4",
        "L6"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่",
-       "en": "Adult",
-       "zh": "成人"
-      },
-      "note": {
-       "th": "ค่าเข้าอุทยาน",
-       "en": "Park entrance fee",
-       "zh": "公园门票"
+       "th": "ค่าเช่าหมวกนิรภัยและไฟฉาย",
+       "en": "Helmet & Flashlight Rental",
+       "zh": "头盔与头灯租金"
       },
       "price": 20,
-      "n": 3,
+      "n": 2,
       "ids": [
        "L4",
-       "L5",
-       "L6"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ค่าเช่าอุปกรณ์",
-       "en": "Equipment rental",
-       "zh": "设备租赁"
-      },
-      "note": {
-       "th": "ค่าหมวกนิรภัยและไฟฉาย",
-       "en": "Safety helmet and flashlight",
-       "zh": "安全帽及手电筒"
-      },
-      "price": 20,
-      "n": 3,
-      "ids": [
-       "L4",
-       "L5",
        "L6"
       ],
       "rv": true
@@ -262975,7 +262964,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 39,
+   "reviewCount": 41,
    "districtEn": "Mae Rim",
    "district": "แม่ริม",
    "entry": {
@@ -263018,7 +263007,9 @@
      }
     ],
     "src": "review1"
-   }
+   },
+   "hours": "Mo-Su 06:00-14:00",
+   "hoursSrc": "review1"
   },
   {
    "id": "osm-n2774523763",
@@ -263124,6 +263115,16 @@
      "tag": 1
     },
     {
+     "title": "🧊🍓🍑ดอยคำ ice pop ไอศกรีมผลไม้แท้ หวาน เย็น สดชื่นสุดฟิน✨",
+     "likes": 363,
+     "date": "2024-04-29",
+     "link": "https://www.lemon8-app.com/@ueelicious/7363210267523613200?region=th",
+     "source": "Lemon8 · Ueelicious",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7363210267523613200&index=0&sign=ce9a3a41688cc7d2835a931f3675d550",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "ไหว้พระขอพรวัดทันใจ(ดอยคำ)🙏🏻",
      "likes": 194,
      "date": "2024-10-14",
@@ -263144,20 +263145,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oUaEoARbWkIZBYPApliMDzixpEAAODXVYPuBN~tplv-sdweummd6v-text-logo-v1:QG11YXlfc2pq:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=yAFSYdwmz%2ByVGgSoGJUVS%2FYEEWk%3D",
      "tag": 1
-    },
-    {
-     "title": "ดอยคำออกใหม่แล้วเหรอ",
-     "likes": 75,
-     "date": "2026-08-04",
-     "link": "https://www.lemon8-app.com/@annie_chamanat/7670158335768789511?region=th",
-     "source": "Lemon8 · แอนนี่ขอหวานน้อย",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7670158335768789511&index=0&sign=6cb882bce90b54ccbec8ef1a7f25e2c3",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oopuEaGIvHYniBliWPB4gAYacAlAxB4ibUAUE~tplv-sdweummd6v-text-logo-v1:QGFubmllX2NoYW1hbmF0:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=sxwN73m4sTmTJ5QB07Le0a1rguM%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 17,
+   "reviewCount": 21,
    "districtEn": "Hot",
    "district": "ฮอด",
    "entry": {
@@ -263499,18 +263489,17 @@
      "tag": 1
     },
     {
-     "title": "น้ำตกแม่เตี๊ยะ อ.จอมทอง จ.เชียงใหม่",
-     "likes": 26,
-     "date": "2024-08-12",
-     "link": "https://www.lemon8-app.com/@auju.1988/7402224973953335809?region=th",
-     "source": "Lemon8 · CHARINRAT.1988",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7402224973953335809&index=0&sign=a00a4c5d41b7a9621c64528b92e6d762",
+     "title": "ออกไปใช้ชีวิต 🍃🌧️💚✨",
+     "likes": 30,
+     "date": "2024-08-18",
+     "link": "https://www.lemon8-app.com/@paiter_travel/7404469618976260625?region=th",
+     "source": "Lemon8 · ไปเต้อะ ไปแอ่ว",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7404469618976260625&index=0&sign=bcbaa0428fc4254911247e48e840a0cb",
      "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMAG4A0AIFPAQ4LAaTtTxefe7cC2JJ25zIGGve~tplv-sdweummd6v-text-logo-v1:QGF1anUuMTk4OA==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=wNOY7gdg1jUvWFZRlJXXl4EjS8I%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 43,
+   "reviewCount": 52,
    "districtEn": "Chom Thong",
    "district": "จอมทอง"
   },
@@ -263612,9 +263601,70 @@
      "tag": 1
     }
    ],
-   "reviewCount": 29,
+   "reviewCount": 33,
    "districtEn": "Mae Rim",
-   "district": "แม่ริม"
+   "district": "แม่ริม",
+   "hours": "Mo-Th 08:00-17:30; Fr-Su 07:30-18:00",
+   "hoursSrc": "review1",
+   "entry": {
+    "tiers": [
+     {
+      "who": {
+       "th": "ปราสาทดอกไม้ ม่อนแจ่ม (เด็ก)",
+       "en": "Flower Castle Mon Cham (Child)",
+       "zh": "鲜花城堡门票（儿童）"
+      },
+      "note": {
+       "th": "เด็กสูงไม่เกิน 140 ซม.",
+       "en": "Height up to 140 cm",
+       "zh": "身高不超过140厘米"
+      },
+      "price": 60,
+      "n": 1,
+      "ids": [
+       "L2"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ปราสาทดอกไม้ ม่อนแจ่ม (คนไทย)",
+       "en": "Flower Castle Mon Cham (Thai Adult)",
+       "zh": "鲜花城堡门票（泰国成人）"
+      },
+      "note": {
+       "th": "หางบัตรลดค่าเครื่องดื่มได้ 20 บาท",
+       "en": "Ticket stub gives 20 THB drink discount",
+       "zh": "凭门票存根可抵20铢饮料费"
+      },
+      "price": 120,
+      "n": 1,
+      "ids": [
+       "L2"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ปราสาทดอกไม้ ม่อนแจ่ม (ชาวต่างชาติ)",
+       "en": "Flower Castle Mon Cham (Foreigner)",
+       "zh": "鲜花城堡门票（外籍成人）"
+      },
+      "note": {
+       "th": "หางบัตรลดค่าเครื่องดื่มได้ 20 บาท",
+       "en": "Ticket stub gives 20 THB drink discount",
+       "zh": "凭门票存根可抵20铢饮料费"
+      },
+      "price": 200,
+      "n": 1,
+      "ids": [
+       "L2"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "review1"
+   }
   },
   {
    "id": "osm-n10567130317",
@@ -264507,9 +264557,19 @@
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oAO7IQQBbDEtfdAuA3F2BtqAC9MgmCGWQvfY2E~tplv-sdweummd6v-text-logo-v1:QHBwYW5ndGtr:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=JkNE0lNMpCi5Gui5D80rAIOz4V0%3D",
      "tag": 1
+    },
+    {
+     "title": "ดอยช้างเชียงราย",
+     "likes": 0,
+     "date": "2025-08-31",
+     "link": "https://www.lemon8-app.com/@kwang.kanok4/7544747736428626433?region=th",
+     "source": "Lemon8 · กวางลองให้แล้ว",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7544747736428626433&index=0&sign=02040a4bffbccf5fbad5f576b52765da",
+     "ck": 1,
+     "tag": 1
     }
    ],
-   "reviewCount": 4,
+   "reviewCount": 5,
    "districtEn": "Mae Suai",
    "district": "แม่สรวย"
   },
@@ -265831,6 +265891,16 @@
      "tag": 1
     },
     {
+     "title": "น้ำตกคลองเพรา ชุมพร 🫶🏻🥰😎🍃",
+     "likes": 28,
+     "date": "2025-08-22",
+     "link": "https://www.lemon8-app.com/@painaigorpaidi/7541437173611610641?region=th",
+     "source": "Lemon8 · ไปไหนก็ไปดิ",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7541437173611610641&index=0&sign=0386b901b37b44f390991b6229da02dc",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "น้ำตกที่สวย อับดับต้นๆ ของ จ.ชุมพร 💦🌿",
      "likes": 19,
      "date": "2025-02-06",
@@ -265862,20 +265932,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/osEKgAb7EDJfCID7APAAPR9O4EFQfleD5Laij0~tplv-sdweummd6v-text-logo-v1:QGd1Ymd5eXli:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=QlFagd3kQdFhNXO3X9jVdFCGm98%3D",
      "tag": 1
-    },
-    {
-     "title": "น้ำตกที่สวยที่สุดในชุมพร",
-     "likes": 10,
-     "date": "2024-12-22",
-     "link": "https://www.lemon8-app.com/@a_umchonn/7451036797368336913?region=th",
-     "source": "Lemon8 · 🥶a_umchon",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7451036797368336913&index=0&sign=8728c2de9d772c951ba81a0aac6066da",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMAAHOiIEBgzZasf3ZiQnOBWz7PwEeENBC72A3~tplv-sdweummd6v-text-logo-v1:QGFfdW1jaG9ubg==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=I%2FcVdSSTJUIsW4q4CTDX8%2BUzsOQ%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 10,
+   "reviewCount": 12,
    "districtEn": "Thung Tako",
    "district": "ทุ่งตะโก",
    "entry": {
@@ -266005,7 +266064,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 36,
+   "reviewCount": 43,
    "districtEn": "Mueang Chumphon",
    "district": "เมืองชุมพร",
    "entry": {
@@ -266051,6 +266110,16 @@
      "tag": 1
     },
     {
+     "title": "#Tinnaพาเที่ยว #เกาะเตียบ #ชุมพร #หาดบางเบิด",
+     "likes": 3,
+     "date": "2026-04-23",
+     "link": "https://www.lemon8-app.com/@tinnaward0/7631945999614886408?region=th",
+     "source": "Lemon8 · Tinna Ward",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7631945999614886408&index=0&sign=bed6e09d6217da61da77930c7df533e2",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "หาดบางเบิด @ ชุมพร",
      "likes": 1,
      "date": "2026-04-01",
@@ -266084,7 +266153,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 5,
+   "reviewCount": 6,
    "districtEn": "Pathio",
    "district": "ปะทิว",
    "entry": {
@@ -268060,27 +268129,28 @@
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 39,
    "districtEn": "Ban Fang",
    "district": "บ้านฝาง",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "ชาวไทย (เด็ก)",
+       "th": "เด็ก (ชาวไทย)",
        "en": "Thai Child",
        "zh": "泰国儿童"
       },
       "price": 10,
-      "n": 1,
+      "n": 2,
       "ids": [
-       "L2"
+       "L2",
+       "L6"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ชาวไทย (ผู้ใหญ่)",
+       "th": "ผู้ใหญ่ (ชาวไทย)",
        "en": "Thai Adult",
        "zh": "泰国成人"
       },
@@ -268094,9 +268164,9 @@
      },
      {
       "who": {
-       "th": "ชาวต่างชาติ (เด็ก)",
-       "en": "Foreigner Child",
-       "zh": "外国儿童"
+       "th": "เด็ก (ชาวต่างชาติ)",
+       "en": "Foreign Child",
+       "zh": "外籍儿童"
       },
       "price": 50,
       "n": 1,
@@ -268107,9 +268177,9 @@
      },
      {
       "who": {
-       "th": "ชาวต่างชาติ (ผู้ใหญ่)",
-       "en": "Foreigner Adult",
-       "zh": "外国成人"
+       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
+       "en": "Foreign Adult",
+       "zh": "外籍成人"
       },
       "price": 100,
       "n": 1,
@@ -268145,6 +268215,16 @@
      "image": "https://www.lemon8-app.com/seo/image?item_id=7176683210326295041&index=0&sign=95a627d720eb9b83aa43fe3b8d57b8c0",
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/73a55826e7f74d439b9fa3967da6b113~tplv-sdweummd6v-text-logo-v1:QGNyZWFtbmNoXw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=PrsMslKlZ71JRgIbiii%2FzTBH0VQ%3D",
+     "tag": 1
+    },
+    {
+     "title": "น้ำตกตาดฟ้า จ.ขอนแก่น",
+     "likes": 13,
+     "date": "2026-08-08",
+     "link": "https://www.lemon8-app.com/@iambimwlsn02/7671592527891415560?region=th",
+     "source": "Lemon8 · บุ๋มบิ๋ม ◡̈",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7671592527891415560&index=0&sign=7cf5c6ca2e318431b09bc03d9cfed77d",
+     "ck": 1,
      "tag": 1
     },
     {
@@ -268190,20 +268270,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oI8zN3VJAEA2A2Y8gEiKlyQBJfSYjpGiBeCAoI~tplv-sdweummd6v-text-logo-v1:QGJlbmNoYW1hdDA0Mw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=NixyVNRL5BXF4f6E1ATYwmRsDWc%3D",
      "tag": 1
-    },
-    {
-     "title": "ขอนแก่น น้ำตกสวย",
-     "likes": 4,
-     "date": "2024-09-13",
-     "link": "https://www.lemon8-app.com/@rakinggo/7413918938993574417?region=th",
-     "source": "Lemon8 · Ra King Go",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7413918938993574417&index=0&sign=2a36b7dd28099ccfcc9ad3796e77d164",
-     "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oYFjcACm4ERXBPnAEjD4HtECQfHfQ1tA9xWgID~tplv-sdweummd6v-text-logo-v1:QHJha2luZ2dv:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797508800&x-signature=F%2Fi8JtY6wgRxwk7ngiujsMmOFcY%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 17,
+   "reviewCount": 20,
    "districtEn": "Wiang Kao",
    "district": "เวียงเก่า"
   },
@@ -268360,6 +268429,16 @@
      "tag": 1
     },
     {
+     "title": "ขอนแก่นวันเดียว เที่ยวไหนดี",
+     "likes": 19,
+     "date": "2025-01-08",
+     "link": "https://www.lemon8-app.com/@dodotnadech/7457469499651211794?region=th",
+     "source": "Lemon8 · PeeDech📍To day trip",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7457469499651211794&index=0&sign=41690537469543d7a4c8217944f99a29",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "พอเห็นวิวสวย ๆ ก็ไม่อยากจะเห็นแค่คนเดียว",
      "likes": 18,
      "date": "2023-08-31",
@@ -268382,29 +268461,17 @@
      "tag": 1
     },
     {
-     "title": "บ้านฉันมีที่เที่ยว....",
-     "likes": 7,
-     "date": "2024-12-27",
-     "link": "https://www.lemon8-app.com/@ejoy1989/7452947920229433874?region=th",
-     "source": "Lemon8 · ❦_ 🍻P&P🍻_❧❀",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7452947920229433874&index=0&sign=3e7539bbb14ec87083cfd9c39fea9f3d",
+     "title": "2วัน1คืน ลานกางเต็นท์ตาดฟ้า & ผาชมตะวัน – อุทยานแห่งชาติ 🔆🏕️",
+     "likes": 10,
+     "date": "2025-09-01",
+     "link": "https://www.lemon8-app.com/@dararat_k11/7545132769521713684?region=th",
+     "source": "Lemon8 · Dk",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7545132769521713684&index=0&sign=74b303610b6d987c565d5c82a147a724",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ogDMEAAczBBDQiruC2iiggBketE2YkAIEsfJQx~tplv-sdweummd6v-text-logo-v1:QGVqb3kxOTg5:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1796817600&x-signature=c7R5qA6Q%2BArP5%2FkrRt2P0nDqti0%3D",
-     "tag": 1
-    },
-    {
-     "title": "ผาชมตะวัน",
-     "likes": 5,
-     "date": "2025-07-28",
-     "link": "https://www.lemon8-app.com/@lifeisajourneyandenjoy/7532024298039542290?region=th",
-     "source": "Lemon8 · Life is a journey",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7532024298039542290&index=0&sign=4efebe0e69d566431d04668768a59945",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/osDEAElACQQhpFa9WQPfEHfVg8AmCtgvOoIyEB~tplv-sdweummd6v-text-logo-v1:QGxpZmVpc2Fqb3VybmV5YW5kZW5qb3k=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1796817600&x-signature=nxrni%2BoY1QCgWTD8mpYiOhBLnOg%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 32,
    "districtEn": "Wiang Kao",
    "district": "เวียงเก่า",
    "entry": {
@@ -268419,21 +268486,21 @@
       "n": 2,
       "ids": [
        "L1",
-       "L3"
+       "L4"
       ],
       "rv": true
      },
      {
       "who": {
        "th": "บุคคลทั่วไป",
-       "en": "Adult",
-       "zh": "成人"
+       "en": "General Public",
+       "zh": "普通成人"
       },
       "price": 40,
       "n": 2,
       "ids": [
        "L1",
-       "L3"
+       "L4"
       ],
       "rv": true
      }
@@ -268479,6 +268546,36 @@
      "tag": 1
     },
     {
+     "title": "ผาสละโสด อ.หนองเรือ จ.ขอนแก่น",
+     "likes": 2,
+     "date": "2026-10-10",
+     "link": "https://www.lemon8-app.com/@kcstyle99/7694966745353732609?region=th",
+     "source": "Lemon8 · เคซี สไตล์",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7694966745353732609&index=0&sign=2e12d36d16e878a671b8feb88cc0abe8",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ผาสละโสด",
+     "likes": 1,
+     "date": "2026-04-21",
+     "link": "https://www.lemon8-app.com/@happy.pang44/7631049853157556753?region=th",
+     "source": "Lemon8 · ไต๋ แฮปปี้เขื่อนอุบลรัตน์",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7631049853157556753&index=0&sign=7971c1410681d30d906d91fa08158b3d",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ผาสละโสด🌹🌷🥀",
+     "likes": 1,
+     "date": "2026-08-22",
+     "link": "https://www.lemon8-app.com/@wannisa411/7676772086594470407?region=th",
+     "source": "Lemon8 · สาลี่นะคะ",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7676772086594470407&index=0&sign=1c0152f475b08bfc0e1575f2ba51f6a1",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "ผาสละโสด",
      "likes": 0,
      "date": "2025-02-28",
@@ -268488,20 +268585,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8bG6DLyJuAQeAEPEmoLIRVgIEmeAAqCeAGZ7s~tplv-sdweummd6v-text-logo-v1:QGtpdHRpa2FkZWVqYW43OQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=nVjMqCU11G1Hz2Bm%2Fz2vwSoFkns%3D",
      "tag": 1
-    },
-    {
-     "title": "🏞️ผาสละโสด หายโกรธทันทีที่แวะ",
-     "likes": 0,
-     "date": "2024-05-19",
-     "link": "https://www.lemon8-app.com/@annie_reality888/7370626373557207568?region=th",
-     "source": "Lemon8 · Annie Review",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7370626373557207568&index=0&sign=7aef2b6ab501ee24cd9f055139f01bb4",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ocfLjn8lATAAAzsJtfAchAXQefAjAyNfMRMcSY~tplv-sdweummd6v-text-logo-v1:QGFubmllX3JlYWxpdHk4ODg=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=l9tCkWlp4XkFU3N9PwpzpA0OZBE%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 4,
+   "reviewCount": 8,
    "districtEn": "Nong Ruea",
    "district": "หนองเรือ"
   },
@@ -269054,7 +269140,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 62,
+   "reviewCount": 70,
    "districtEn": "Li",
    "district": "ลี้",
    "entry": {
@@ -269176,6 +269262,16 @@
      "tag": 1
     },
     {
+     "title": "ธรรมชาติสวยงามมากค่ะ 🌿🌳☘️❤️💕 #ธรรมชาติรอบๆตัว #ธรรมชาติสวยๆ #จุดชมวิวผาบ่อง #แม่ฮ่องสอน #kortravel",
+     "likes": 6,
+     "date": "2025-09-24",
+     "link": "https://www.lemon8-app.com/@kor_travel/7553522053928894994?region=th",
+     "source": "Lemon8 · Kor Travel",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7553522053928894994&index=0&sign=0023674483909e5ad30aa0544ba9c036",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จุดชมวิวผาบ่อง⛰️🛣️",
      "likes": 2,
      "date": "2023-10-11",
@@ -269220,7 +269316,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 5,
+   "reviewCount": 6,
    "districtEn": "Mueang Mae Hong Son",
    "district": "เมืองแม่ฮ่องสอน",
    "entry": {
@@ -269308,6 +269404,16 @@
      "tag": 1
     },
     {
+     "title": "จุดชมวิวกิ่วลม",
+     "likes": 10,
+     "date": "2025-11-25",
+     "link": "https://www.lemon8-app.com/@ram_oranuch/7576572669089284628?region=th",
+     "source": "Lemon8 · 👉 Ram 👈 Chaing Mai",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7576572669089284628&index=0&sign=c892c1e3d0c5ab3cd7c25f6581c29c81",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "📍จุดชมวิวดอยกิ่วลม อช ห้วยน้ำดัง เชียงใหม่",
      "likes": 9,
      "date": "2025-01-15",
@@ -269328,20 +269434,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMY96PAbEFisAwcPEAXl9SilB1AY8ylBDIZlb~tplv-sdweummd6v-text-logo-v1:QGNoaXNhbnVjaGE0NTk4:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797249600&x-signature=F9bBQZm%2FOgAttAWs579B7809Gqk%3D",
      "tag": 1
-    },
-    {
-     "title": "จุดชมวิวดอยกิ่วลม",
-     "likes": 1,
-     "date": "2024-11-28",
-     "link": "https://www.lemon8-app.com/@janie88cat/7442141593424986625?region=th",
-     "source": "Lemon8 · เจนี่และแมวเหมียว",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7442141593424986625&index=0&sign=a6b69f963b3262e85e273ed91fee23ab",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIckmnACfECfAwDr9VEPyIQgEFta8R4AJQEIBQ~tplv-sdweummd6v-text-logo-v1:QGphbmllODhjYXQ=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797249600&x-signature=eQUEc25r3tcs64CG4US4Dof4NpE%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 9,
+   "reviewCount": 11,
    "districtEn": "Pai",
    "district": "ปาย",
    "entry": {
@@ -269742,6 +269837,16 @@
      "tag": 1
     },
     {
+     "title": "🌅🌴🌤️จุด check in นครนายก ฮีลใจมาก 🌴✨🌅 ที่เดียวครบจบที่เล่นน้ำ ทานอาหาร นั่งเล่นชิลๆ พิกัด แก่งสามชั้น นครนายก เขื่อนจะปล่อยน้ำทุกวันเสา",
+     "likes": 26,
+     "date": "2025-08-27",
+     "link": "https://www.lemon8-app.com/@reviewpairueipuei/7543283513685328404?region=th",
+     "source": "Lemon8 · รีวิวไปเรื่อยเปื่อย",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7543283513685328404&index=0&sign=6cc548ac73025606ce92ef42e0656709",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จุดเล่นน้ำนครนายก 📍 #แก่งสามชั้น #สงกรานต์69 #ที่เที่ยวนครนายก #เทรนด์วันนี้",
      "likes": 17,
      "date": "2026-04-16",
@@ -269753,36 +269858,24 @@
      "tag": 1
     },
     {
-     "title": "\"แก่งสามชั้น\"",
-     "likes": 16,
-     "date": "2025-05-08",
-     "link": "https://www.lemon8-app.com/@alisa_sa21/7502065693610230279?region=th",
-     "source": "Lemon8 · Sah",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7502065693610230279&index=0&sign=fd2ae40018bd1f09e126adff932d829f",
+     "title": "แก่งสามชั้น",
+     "likes": 17,
+     "date": "2025-04-29",
+     "link": "https://www.lemon8-app.com/@sky171497/7498636941898826260?region=th",
+     "source": "Lemon8 · แน่นแน๊น🎀",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7498636941898826260&index=0&sign=0b3889ad86d2ea25c9f4dcffcc324077",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o80pfEDHDsABZFtfo9yaGAU9gEicCooIAAmLEn~tplv-sdweummd6v-text-logo-v1:QGFsaXNhX3NhMjE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=Eiub0BBFwnnfLrJSZtRD6iSMGHk%3D",
-     "tag": 1
-    },
-    {
-     "title": "ที่เล่นน้ำเย็นชื่นใจ นครนายก 📍แก่งสามชั้น #สงกรานต์ #สงกรานต์69 #ที่เที่ยวนครนายก",
-     "likes": 14,
-     "date": "2026-04-13",
-     "link": "https://www.lemon8-app.com/@reviewpairueipuei/7628066074886963720?region=th",
-     "source": "Lemon8 · รีวิวไปเรื่อยเปื่อย",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7628066074886963720&index=0&sign=63ce523f2dd9535f6e26526f37138a17",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oEB7BEfDQIpit5p92tnaG31F4CfEuEvAFAAwQg~tplv-sdweummd6v-text-logo-v1:QHJldmlld3BhaXJ1ZWlwdWVp:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=NXg6sAoDriqVS3f5ufMCkiVskVs%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 40,
+   "reviewCount": 45,
    "districtEn": "Mueang Nakhon Nayok",
    "district": "เมืองนครนายก",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "ค่าเข้าห้องสุขา",
+       "th": "ค่าสุขา",
        "en": "Toilet fee",
        "zh": "厕所费"
       },
@@ -269795,7 +269888,7 @@
      },
      {
       "who": {
-       "th": "ค่าอาบน้ำ",
+       "th": "ค่าห้องอาบน้ำ",
        "en": "Shower fee",
        "zh": "淋浴费"
       },
@@ -269813,31 +269906,10 @@
        "zh": "入场费（每辆车）"
       },
       "price": 50,
-      "n": 3,
+      "n": 2,
       "ids": [
        "L2",
-       "L6",
        "L3"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ค่าจอดรถ",
-       "en": "Parking fee",
-       "zh": "停车费"
-      },
-      "note": {
-       "th": "30-50 บาท",
-       "en": "30-50 THB",
-       "zh": "30-50 泰铢"
-      },
-      "price": 50,
-      "n": 3,
-      "ids": [
-       "L3",
-       "L2",
-       "L6"
       ],
       "rv": true
      },
@@ -269845,19 +269917,18 @@
       "who": {
        "th": "เช่าห่วงยาง",
        "en": "Tube rental",
-       "zh": "泳圈租赁"
+       "zh": "租用泳圈"
       },
       "note": {
-       "th": "มัดจำ 50 บาท",
-       "en": "50 THB deposit",
-       "zh": "押金 50 泰铢"
+       "th": "มัดจำเพิ่ม 50 บาท",
+       "en": "Additional 50 Baht deposit",
+       "zh": "需另付50泰铢押金"
       },
       "price": 50,
-      "n": 3,
+      "n": 2,
       "ids": [
        "L3",
-       "L2",
-       "L6"
+       "L2"
       ],
       "rv": true
      },
@@ -269865,14 +269936,13 @@
       "who": {
        "th": "เช่าเสื่อ",
        "en": "Mat rental",
-       "zh": "席子租赁"
+       "zh": "租用草席"
       },
       "price": 50,
-      "n": 3,
+      "n": 2,
       "ids": [
        "L3",
-       "L2",
-       "L6"
+       "L2"
       ],
       "rv": true
      },
@@ -269880,7 +269950,7 @@
       "who": {
        "th": "ล่องแก่ง (ต่อลำ)",
        "en": "Rafting (per boat)",
-       "zh": "漂流（每艘船）"
+       "zh": "漂流（每船）"
       },
       "price": 1200,
       "n": 1,
@@ -271332,6 +271402,16 @@
      "tag": 1
     },
     {
+     "title": "📍น้ำตกวังก้านเหลือง อ.ชัยบาดาล ลพบุรี 📷 22 ต.ค.67",
+     "likes": 205,
+     "date": "2024-10-28",
+     "link": "https://www.lemon8-app.com/@hrpatiew/7430764881345331719?region=th",
+     "source": "Lemon8 · HRพาเที่ยว",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7430764881345331719&index=0&sign=3897852362858c7e1b179d08af82c48e",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "น้ำตกวังก้านเหลือง",
      "likes": 90,
      "date": "2024-05-02",
@@ -271343,29 +271423,17 @@
      "tag": 1
     },
     {
-     "title": "จุดผ่อนคล้ายหน้าร้อน น้ำตกวังก้านเหลือง ลพบุรี",
-     "likes": 61,
-     "date": "2023-04-20",
-     "link": "https://www.lemon8-app.com/@kwan_2110/7224128355539419649?region=th",
-     "source": "Lemon8 · Kwan_1995",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7224128355539419649&index=0&sign=bf0a53a01408af42737570cd67ed1bc6",
+     "title": "พาเที่ยวลพบุรี \"น้ำตกวังก้านเหลือง\" 💦",
+     "likes": 85,
+     "date": "2022-06-03",
+     "link": "https://www.lemon8-app.com/@saksit_bt/7104951276730876417?region=th",
+     "source": "Lemon8 · Pop Saksit",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7104951276730876417&index=0&sign=1609e5cba848076ac44f999c5e756db4",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/fc8f141d8845463390cd33bcbf39d549~tplv-sdweummd6v-text-logo-v1:QGt3YW5fMjExMA==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=ApJ2VBAI6J5JLjPUdHhGKTV%2FcMs%3D",
-     "tag": 1
-    },
-    {
-     "title": "🤎🤍",
-     "likes": 49,
-     "date": "2024-03-17",
-     "link": "https://www.lemon8-app.com/@kat6200/7347324410845512193?region=th",
-     "source": "Lemon8 · Wnp.kat",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7347324410845512193&index=0&sign=3c671515ffdaa85e50c5299ed12c485c",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/owmx4AQByC80i4yiiAAb1EEweBJ2vfYgb2IRDF~tplv-sdweummd6v-text-logo-v1:QGthdDYyMDA=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=LnqZRRDV8P%2BZi1cddY2L%2Bur13tQ%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 46,
+   "reviewCount": 53,
    "districtEn": "Chai Badan",
    "district": "ชัยบาดาล"
   },
@@ -271560,7 +271628,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 12,
+   "reviewCount": 14,
    "districtEn": "Lan Saka",
    "district": "ลานสกา"
   },
@@ -271692,7 +271760,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 22,
+   "reviewCount": 25,
    "districtEn": "Thung Song",
    "district": "ทุ่งสง",
    "entry": {
@@ -272299,7 +272367,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 22,
+   "reviewCount": 24,
    "districtEn": "Khanom",
    "district": "ขนอม",
    "entry": {
@@ -272516,16 +272584,16 @@
      "tag": 1
     }
    ],
-   "reviewCount": 49,
+   "reviewCount": 56,
    "districtEn": "Na Noi",
    "district": "นาน้อย",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "ค่าพื้นที่กางเต็นท์ (ต่อคน)",
-       "en": "Camping space (per person)",
-       "zh": "营地费（每人）"
+       "th": "ค่าจองพื้นที่กางเต็นท์ (ต่อคน)",
+       "en": "Camping space fee (per person)",
+       "zh": "露营位费用（每人）"
       },
       "price": 30,
       "n": 2,
@@ -272629,20 +272697,81 @@
      "tag": 1
     },
     {
-     "title": "ดอยผาผึ้ง โคตรดี",
-     "likes": 1,
-     "date": "2025-01-11",
-     "link": "https://www.lemon8-app.com/@toyotakositangthong/7458467028027163154?region=th",
-     "source": "Lemon8 · หมีปังปังปังโตโยต้าอยุธยา",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7458467028027163154&index=0&sign=8502a9a1a08800e8d730104dc8cafa33",
+     "title": "จบทริป จ.น่านน วิวสวยทุกที่เลย",
+     "likes": 2,
+     "date": "2025-01-03",
+     "link": "https://www.lemon8-app.com/@puinun_tn/7455525536971129351?region=th",
+     "source": "Lemon8 · Puinun",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7455525536971129351&index=0&sign=c8fdfbc569b2e64b5cc94705be9694d2",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMQDsAaAECBAIPFgn0jEYzcfmz3tC99gBEBuf2~tplv-sdweummd6v-text-logo-v1:QHRveW90YWtvc2l0YW5ndGhvbmc=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=Qsv%2BVbsCoxFiuQOaTdnSqqTdY0c%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 10,
+   "reviewCount": 11,
    "districtEn": "Thung Chang",
-   "district": "ทุ่งช้าง"
+   "district": "ทุ่งช้าง",
+   "entry": {
+    "tiers": [
+     {
+      "who": {
+       "th": "ชาวไทย (เด็ก/นักเรียน)",
+       "en": "Thai Child/Student",
+       "zh": "泰国儿童/学生"
+      },
+      "note": {
+       "th": "ต้องแสดงบัตรประจำตัว",
+       "en": "Must show ID card",
+       "zh": "需出示身份证"
+      },
+      "price": 10,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ชาวไทย (ผู้ใหญ่)",
+       "en": "Thai Adult",
+       "zh": "泰国成年人"
+      },
+      "price": 20,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ชาวต่างชาติ (เด็ก)",
+       "en": "Foreigner Child",
+       "zh": "外国儿童"
+      },
+      "price": 50,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ชาวต่างชาติ (ผู้ใหญ่)",
+       "en": "Foreigner Adult",
+       "zh": "外国成年人"
+      },
+      "price": 100,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "review1"
+   }
   },
   {
    "id": "osm-n4595276460",
@@ -272829,7 +272958,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 9,
+   "reviewCount": 10,
    "districtEn": "Bacho",
    "district": "บาเจาะ"
   },
@@ -272949,6 +273078,16 @@
    "fetchedAt": "2026-11-23T04:06:15.559Z",
    "posts": [
     {
+     "title": "บรรยากาศดีมาก เดินงานเทศกาลอาหารฮาลาล หาดวาสุกรี สายบุรี",
+     "likes": 10,
+     "date": "2025-07-11",
+     "link": "https://www.lemon8-app.com/@sararifmkt/7525765027565224466?region=th",
+     "source": "Lemon8 · Sararif",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7525765027565224466&index=0&sign=dd4aae50bf61e86ac7649c7362b9a407",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "หาดวาสุกรี สายบุรี ก๋วยเตี๋ยวอร่อย",
      "likes": 8,
      "date": "2025-04-13",
@@ -272957,6 +273096,16 @@
      "image": "https://www.lemon8-app.com/seo/image?item_id=7492712183668998664&index=0&sign=420568f9214e5edec79724e8facadaf2",
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIQJt8AxEiHINZABbdn97BpCfInZQMAfgE8iDt~tplv-sdweummd6v-text-logo-v1:QHRhc25hbmFvbWVnYQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=tQkEFCZRrZazk%2F3auoezTxTH3bU%3D",
+     "tag": 1
+    },
+    {
+     "title": "ไปเที่ยวงานตกปลาสายบุรี ครั้งที่ 37 ที่หาดวาสุกรี จ.ปัตตานี✨🎣",
+     "likes": 8,
+     "date": "2025-07-26",
+     "link": "https://www.lemon8-app.com/@longmakan.review/7531372603135705601?region=th",
+     "source": "Lemon8 · ลองมากัน รีวิว",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7531372603135705601&index=0&sign=6a5cdbb6674f7a31b0ff88157b5bb19b",
+     "ck": 1,
      "tag": 1
     },
     {
@@ -272991,31 +273140,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIFoEAooEEMUBunAEwV4AtFCQenfQqKA9zQgID~tplv-sdweummd6v-text-logo-v1:QGxlZXBlZWZhcm0=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=AcXJ1ZHcWYo7BPn2S9F9vAe5eTQ%3D",
      "tag": 1
-    },
-    {
-     "title": "#🩷🩵 #SS #หาดวาสุกรีสายบุรี",
-     "likes": 4,
-     "date": "2026-01-22",
-     "link": "https://www.lemon8-app.com/@lisa_binha/7598205393598546452?region=th",
-     "source": "Lemon8 · ครูลีซ่า",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7598205393598546452&index=0&sign=5bac1dba32989fddabff0acfc7add5c9",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oACw2ABRuBSfOASIybqSQUCiAF3iEe0oBIgEw8~tplv-sdweummd6v-text-logo-v1:QGxpc2FfYmluaGE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=OnPjJk3DfWFCHr5WsW7jv0cd5TI%3D",
-     "tag": 1
-    },
-    {
-     "title": "กรือโป๊ะย่าง หาดวาสุกรี สายบุรี 🍢",
-     "likes": 3,
-     "date": "2025-02-06",
-     "link": "https://www.lemon8-app.com/@saimai_mii/7468307761986634241?region=th",
-     "source": "Lemon8 · Saimai_mii",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7468307761986634241&index=0&sign=b73bc247412b49629e0f684755bfac54",
-     "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/osUDmAAAEF2AQkFgnd4E9gMf4EmtCj9pJIBegP~tplv-sdweummd6v-text-logo-v1:QHNhaW1haV9taWk=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=L1chETw6ZWRz0sCBpgKqPQgJaLI%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 12,
+   "reviewCount": 16,
    "districtEn": "Sai Buri",
    "district": "สายบุรี",
    "entry": {
@@ -273639,6 +273766,16 @@
      "tag": 1
     },
     {
+     "title": "ระหว่างทาง เสม็ดนางชี พังงา",
+     "likes": 157,
+     "date": "2024-06-12",
+     "link": "https://www.lemon8-app.com/@teawprasagu/7379761590809362961?region=th",
+     "source": "Lemon8 · เที่ยวประสา-gu",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7379761590809362961&index=0&sign=b0d2adbc9a022171be71bbee8f49bb28",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "เสม็ดนางชี วิวหลักล้าน 🍋",
      "likes": 143,
      "date": "2024-06-14",
@@ -273661,6 +273798,16 @@
      "tag": 1
     },
     {
+     "title": "เสม็ดนางชีที่รักก 💕",
+     "likes": 41,
+     "date": "2021-12-28",
+     "link": "https://www.lemon8-app.com/@palompalam/7046836640676889090?region=th",
+     "source": "Lemon8 · pp.pompaam",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7046836640676889090&index=0&sign=095ec0b5c9f53c196ac682816f7c1f74",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "เสม็ดนางชี บูทีค 🫶🏻💚🤍🥹",
      "likes": 39,
      "date": "2023-10-02",
@@ -273670,36 +273817,28 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8DegNTaagR2z0AIAvAhEaCQcBjfErtPysgSAA~tplv-sdweummd6v-text-logo-v1:QG1vZG5yMTJf:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=XpGOkpn5RUhL9%2F82nE45yM0cIkE%3D",
      "tag": 1
-    },
-    {
-     "title": "วิวสวย ณ เสม็ดนางชี",
-     "likes": 35,
-     "date": "2024-05-22",
-     "link": "https://www.lemon8-app.com/@alekziiz.nl/7371727750106989073?region=th",
-     "source": "Lemon8 · Sita Sitanun",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7371727750106989073&index=0&sign=516925e8bd41e4c561f43c52139ccfb8",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okP3oEPNc5AAAP2BBYAIoikscDNb4ZNbrjkBi~tplv-sdweummd6v-text-logo-v1:QGFsZWt6aWl6Lm5s:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=edZgG6VRqXbG3BaDL7LDKLnWXHE%3D",
-     "tag": 1
-    },
-    {
-     "title": "จุดเช็คอิน 'เสม็ดนางชี' พังงา 🤍 #unseenthailand",
-     "likes": 31,
-     "date": "2022-08-23",
-     "link": "https://www.lemon8-app.com/@orangeoil.journal/7135097005743030786?region=th",
-     "source": "Lemon8 · orangeoil",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7135097005743030786&index=0&sign=6fe51e8dc6a1e78990c5a254f69174eb",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/efab869f140248fdb94ed73d95ae422b~tplv-sdweummd6v-text-logo-v1:QG9yYW5nZW9pbC5qb3VybmFs:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=pon%2BdRHYHafPMVuN861u%2F7T9tLA%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 45,
+   "reviewCount": 56,
    "districtEn": "Takua Thung",
    "district": "ตะกั่วทุ่ง",
    "entry": {
-    "free": true,
-    "src": "typical"
+    "tiers": [
+     {
+      "who": {
+       "th": "เดินขึ้นเอง",
+       "en": "Walk up",
+       "zh": "步行上山"
+      },
+      "price": 30,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "review1"
    }
   },
   {
@@ -273801,7 +273940,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 27,
+   "reviewCount": 31,
    "entry": {
     "free": true,
     "src": "typical"
@@ -274418,6 +274557,16 @@
      "tag": 1
     },
     {
+     "title": "จุดชมวิวภูทับเบิกที่ฟินที่สุด",
+     "likes": 4,
+     "date": "2025-06-11",
+     "link": "https://www.lemon8-app.com/@painaigonn/7514839404696338952?region=th",
+     "source": "Lemon8 · ไปไหนก๊อนน",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7514839404696338952&index=0&sign=d1b8896e6c490306f9389da27b3461f1",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จุดชมวิวภูทับเบิก 10.2026",
      "likes": 1,
      "date": "2026-10-24",
@@ -274429,7 +274578,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 4,
+   "reviewCount": 5,
    "districtEn": "Lom Kao",
    "district": "หล่มเก่า",
    "entry": {
@@ -274538,7 +274687,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 15,
+   "reviewCount": 16,
    "districtEn": "Nam Nao",
    "district": "น้ำหนาว"
   },
@@ -274739,6 +274888,16 @@
      "tag": 1
     },
     {
+     "title": "น้ำตกเล่นกลางคืนได้ #น้ำตกธารทิพย์ #tiktokพาเที่ยว #T #TikTokStorytime #ร #รีวิวไปเรื่อยเปื่อย T #TikTokCreatorSearchInsightsIncentive",
+     "likes": 742,
+     "date": "2026-01-02",
+     "link": "https://www.lemon8-app.com/@reviewpairueipuei/7590637411451240980?region=th",
+     "source": "Lemon8 · รีวิวไปเรื่อยเปื่อย",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7590637411451240980&index=0&sign=b3c02a66d7b5521bc718a8d550f6de6c",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "หลีกหนีความวุ่นวาย_ไปอยู่กับธรรมชาติ :) พิกัด น้ำตกธารทิพย์สะพาน2 #น้ำตกธารทิพย์ #ปราจีนบุรี #ที่เที่ยวปราจีนบุรี #เที่ยวปราจีนบุรี #น้ำตกเป",
      "likes": 239,
      "date": "2025-08-27",
@@ -274781,20 +274940,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIPEApfbCpcK8DJIQhH8beonADA7geAKRNV7gA~tplv-sdweummd6v-text-logo-v1:QG1pYXd3YXJpdGE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797336000&x-signature=mqnyg8fJCrwn5DhUyRvsQwBc%2Fok%3D",
      "tag": 1
-    },
-    {
-     "title": "เที่ยวน้ำตกธารทิพย์สะพาน2 บรรยากาศน้ำตกตอนกลางคืน",
-     "likes": 25,
-     "date": "2025-06-06",
-     "link": "https://www.lemon8-app.com/@amazingprachin/7512897674250125832?region=th",
-     "source": "Lemon8 · Amazing ปราจีนบุรี",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7512897674250125832&index=0&sign=898e3ee2bf5f11e84f2dd765f95ce4e6",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oADegQDAAIoAFBV5hUfCtcOxkhp4Ly9NEEBO9E~tplv-sdweummd6v-text-logo-v1:QGFtYXppbmdwcmFjaGlu:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797336000&x-signature=kEIVlHA7Y8XJzqMcveSUfoMAsmw%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 44,
+   "reviewCount": 49,
    "districtEn": "Lom Sak",
    "district": "หล่มสัก"
   },
@@ -274967,6 +275115,16 @@
      "tag": 1
     },
     {
+     "title": "☁️ จุดชมวิวทะเลหมอก \"เขาจังโหลน\" จุดชมวิวสะท้อนน้ำที่สวยที่สุด ในนครศรีธรรมราช",
+     "likes": 10,
+     "date": "2026-06-14",
+     "link": "https://www.lemon8-app.com/@thammaphon66/7651119853280985617?region=th",
+     "source": "Lemon8 · นายท่องเที่ยว",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7651119853280985617&index=0&sign=0e9a2fd5d616bcaa23f61ad30d1bc65b",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จุดชมวิวทะเลหมอก เขาค้อ",
      "likes": 9,
      "date": "2024-06-14",
@@ -274989,6 +275147,16 @@
      "tag": 1
     },
     {
+     "title": "📍จุดชมวิวทะเลหมอก ดูพระอาทิตย์ขึ้น วัดปรังกาสี อ.ทองผาภูมิ ⛰️🍃🌤️",
+     "likes": 8,
+     "date": "2025-01-20",
+     "link": "https://www.lemon8-app.com/@1ooomiles_/7461964848860496402?region=th",
+     "source": "Lemon8 · Kanpirom",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7461964848860496402&index=0&sign=61ddac640575b90d9b3fd59c9874af16",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จุดชมวิวทะเลหมอกเขาจังโหลน กรุงชิง นครศรีธรรมราช",
      "likes": 5,
      "date": "2023-10-13",
@@ -274998,31 +275166,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/og3BAdyIoSRz2Ck7gZQrHthhfeE2AAlOPtHuAE~tplv-sdweummd6v-text-logo-v1:QHNpbmVhcGF3YW4=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=C37v0IciukhBVLZEmHUuLAeXyOo%3D",
      "tag": 1
-    },
-    {
-     "title": "จุดชมวิวทะเลหมอกเขาจังโหลน🏕",
-     "likes": 2,
-     "date": "2026-08-20",
-     "link": "https://www.lemon8-app.com/@dear__1843/7675969741965525522?region=th",
-     "source": "Lemon8 · P.🪐",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7675969741965525522&index=0&sign=07f452033eb830b070c276020bbc28bf",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oYEiGhI1biiIAalXBhAabYI1CQBOkuAaGoPvA~tplv-sdweummd6v-text-logo-v1:QGRlYXJfXzE4NDM=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=JqgewZdohW%2B5huW9lMhYwV%2FBmi8%3D",
-     "tag": 1
-    },
-    {
-     "title": "กิ่วฝิ่น เชียงใหม่ — จุดชมวิวทะเลหมอกสุดปัง ที่แม่กำปอง 💚",
-     "likes": 0,
-     "date": "2026-05-11",
-     "link": "https://www.lemon8-app.com/@ioomyy/7638643037714809352?region=th",
-     "source": "Lemon8 · ioomyy ~",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7638643037714809352&index=0&sign=cbd39b3cceddb6c80ccab32905056aee",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oUgG4AdAIACAQALAUsaJJ09eeA1bEL7ADIDeLA~tplv-sdweummd6v-text-logo-v1:QGlvb215eQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=4P2jpMJxj0xd97rIOwSmV%2Fvnp2E%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 6,
+   "reviewCount": 8,
    "districtEn": "Sangkhom",
    "district": "สังคม",
    "entry": {
@@ -275111,7 +275257,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 68,
+   "reviewCount": 70,
    "districtEn": "Mueang Rayong",
    "district": "เมืองระยอง",
    "entry": {
@@ -275297,12 +275443,12 @@
      "tag": 1
     }
    ],
-   "reviewCount": 34,
+   "reviewCount": 37,
    "districtEn": "Mueang Rayong",
    "district": "เมืองระยอง",
    "entry": {
     "free": true,
-    "src": "typical"
+    "src": "review1"
    }
   },
   {
@@ -275519,7 +275665,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 36,
+   "reviewCount": 41,
    "districtEn": "Klaeng",
    "district": "แกลง",
    "entry": {
@@ -275630,18 +275776,17 @@
      "tag": 1
     },
     {
-     "title": "ลานหินขาว หาดแม่รำพึง",
-     "likes": 118,
-     "date": "2024-11-06",
-     "link": "https://www.lemon8-app.com/@eyepntfs/7434032334825030152?region=th",
-     "source": "Lemon8 · เอยอาย",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7434032334825030152&index=0&sign=f30e37505684a5746a941ac2d68c9611",
+     "title": "หาดแม่รำพึง",
+     "likes": 126,
+     "date": "2026-04-21",
+     "link": "https://www.lemon8-app.com/@tatta_mixx/7631126761535586834?region=th",
+     "source": "Lemon8 · TATta",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7631126761535586834&index=0&sign=992373a76769ba808abcc097b7de0dfa",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o0dV5nnjEt7vEFlB2AUIAgBfs7AKCQDr9QnftH~tplv-sdweummd6v-text-logo-v1:QGV5ZXBudGZz:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797422400&x-signature=T338b2yKr67rnfk3z%2BWDZY%2FLrnY%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 36,
+   "reviewCount": 42,
    "districtEn": "Mueang Rayong",
    "district": "เมืองระยอง",
    "entry": {
@@ -275731,12 +275876,12 @@
      "tag": 1
     }
    ],
-   "reviewCount": 115,
+   "reviewCount": 119,
    "districtEn": "Mueang Rayong",
    "district": "เมืองระยอง",
    "entry": {
     "free": true,
-    "src": "typical"
+    "src": "review1"
    }
   },
   {
@@ -275821,7 +275966,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 39,
    "districtEn": "Mueang Rayong",
    "district": "เมืองระยอง",
    "entry": {
@@ -275927,7 +276072,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 37,
    "districtEn": "Ban Chang",
    "district": "บ้านฉาง",
    "entry": {
@@ -276017,12 +276162,12 @@
      "tag": 1
     }
    ],
-   "reviewCount": 23,
+   "reviewCount": 25,
    "districtEn": "Ban Chang",
    "district": "บ้านฉาง",
    "entry": {
     "free": true,
-    "src": "typical"
+    "src": "review1"
    }
   },
   {
@@ -276183,18 +276328,17 @@
      "tag": 1
     },
     {
-     "title": "ผาหมอกมิวาย",
-     "likes": 1,
-     "date": "2025-02-06",
-     "link": "https://www.lemon8-app.com/@goo_mew/7468310862210974226?region=th",
-     "source": "Lemon8 · PM",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7468310862210974226&index=0&sign=2773650ea510928f0186820a1646aa9a",
+     "title": "ฝาหมอกมิวาย |ร้อยเอ็ด",
+     "likes": 2,
+     "date": "2024-10-11",
+     "link": "https://www.lemon8-app.com/@pinpaphat1/7424566411458101761?region=th",
+     "source": "Lemon8 · ปิ่น ปิ่น",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7424566411458101761&index=0&sign=1b0137ffeb811b34ce13a863a87a6d48",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMFtDEgbIWnAP79eQCJAFUFAdpiMiBfMsFEhXo~tplv-sdweummd6v-text-logo-v1:QGdvb19tZXc=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797595200&x-signature=mAvCVp0PXVIqpCwiaDMB3e5nsqA%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 13,
+   "reviewCount": 14,
    "districtEn": "Nong Phok",
    "district": "หนองพอก"
   },
@@ -276441,7 +276585,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 32,
+   "reviewCount": 34,
    "districtEn": "Khao Yoi",
    "district": "เขาย้อย"
   },
@@ -276548,16 +276692,21 @@
      "tag": 1
     }
    ],
-   "reviewCount": 13,
+   "reviewCount": 15,
    "districtEn": "Tha Yang",
    "district": "ท่ายาง",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (คนไทย)",
-       "en": "Child (Thai)",
-       "zh": "儿童（泰国人）"
+       "th": "เด็ก",
+       "en": "Child",
+       "zh": "儿童"
+      },
+      "note": {
+       "th": "คนไทย",
+       "en": "Thai citizen",
+       "zh": "泰国公民"
       },
       "price": 20,
       "n": 3,
@@ -276570,9 +276719,14 @@
      },
      {
       "who": {
-       "th": "เด็ก (คนไทย)",
-       "en": "Child (Thai)",
-       "zh": "儿童（泰国人）"
+       "th": "เด็ก",
+       "en": "Child",
+       "zh": "儿童"
+      },
+      "note": {
+       "th": "คนไทย (บางแหล่งระบุเด็กเล็ก 30 บาท)",
+       "en": "Thai citizen (some sources note small children)",
+       "zh": "泰国公民（部分来源指幼儿）"
       },
       "price": 30,
       "n": 2,
@@ -276584,9 +276738,14 @@
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (คนไทย)",
-       "en": "Adult (Thai)",
-       "zh": "成人（泰国人）"
+       "th": "ผู้ใหญ่",
+       "en": "Adult",
+       "zh": "成人"
+      },
+      "note": {
+       "th": "คนไทย",
+       "en": "Thai citizen",
+       "zh": "泰国公民"
       },
       "price": 60,
       "n": 6,
@@ -276602,9 +276761,14 @@
      },
      {
       "who": {
-       "th": "เด็ก (ชาวต่างชาติ)",
-       "en": "Child (Foreigner)",
-       "zh": "儿童（外国人）"
+       "th": "เด็ก",
+       "en": "Child",
+       "zh": "儿童"
+      },
+      "note": {
+       "th": "ชาวต่างชาติ",
+       "en": "Foreigner",
+       "zh": "外国人"
       },
       "price": 150,
       "n": 1,
@@ -276615,9 +276779,14 @@
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
-       "en": "Adult (Foreigner)",
-       "zh": "成人（外国人）"
+       "th": "ผู้ใหญ่",
+       "en": "Adult",
+       "zh": "成人"
+      },
+      "note": {
+       "th": "ชาวต่างชาติ",
+       "en": "Foreigner",
+       "zh": "外国人"
       },
       "price": 300,
       "n": 3,
@@ -276750,7 +276919,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 47,
+   "reviewCount": 54,
    "districtEn": "Phra Nakhon Si Ayutthaya",
    "district": "พระนครศรีอยุธยา"
   },
@@ -277267,7 +277436,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 45,
+   "reviewCount": 61,
    "districtEn": "Mueang Samut Sakhon",
    "district": "เมืองสมุทรสาคร",
    "entry": {
@@ -277848,7 +278017,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 16,
+   "reviewCount": 17,
    "districtEn": "Mueang Prachuap Khiri Khan",
    "district": "เมืองประจวบคีรีขันธ์",
    "entry": {
@@ -277938,7 +278107,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 32,
+   "reviewCount": 54,
    "districtEn": "Bang Saphan",
    "district": "บางสะพาน",
    "entry": {
