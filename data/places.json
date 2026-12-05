@@ -255766,7 +255766,20 @@
    "summary": {},
    "fetchedAt": "2026-11-24T07:13:33.158Z",
    "districtEn": "In Buri",
-   "district": "อินทร์บุรี"
+   "district": "อินทร์บุรี",
+   "posts": [
+    {
+     "title": "วันชิลล์ฟีลสบายๆ",
+     "likes": 0,
+     "date": "2026-09-15",
+     "link": "https://www.lemon8-app.com/@wheredidpungo/7685724379150909973?region=th",
+     "source": "Lemon8 · ปัณณ์ไปไหน 🍁",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7685724379150909973&index=0&sign=3c1dc5ac7f30d4c8bcf9dd1ae69227b5",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 1
   },
   {
    "id": "osm-n12588655910",
