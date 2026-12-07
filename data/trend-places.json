@@ -4382,8 +4382,44 @@
   "reviewCount": 7,
   "districtEn": "Samphanthawong",
   "district": "สัมพันธวงศ์",
-  "hours": "Mo-Su 10:00-20:00; Mo off",
-  "hoursSrc": "review"
+  "hours": "Mo-Su 10:00-20:00",
+  "hoursSrc": "review",
+  "entry": {
+   "tiers": [
+    {
+     "who": {
+      "th": "บัตรชมนิทรรศการ ANAPANASATI",
+      "en": "ANAPANASATI Exhibition Ticket",
+      "zh": "ANAPANASATI 展览门票"
+     },
+     "price": 101,
+     "n": 1,
+     "ids": [
+      "L7"
+     ],
+     "rv": true
+    },
+    {
+     "who": {
+      "th": "ตั๋วชมภาพยนตร์ Skyline Film",
+      "en": "Skyline Film Ticket",
+      "zh": "Skyline Film 电影票"
+     },
+     "note": {
+      "th": "ซื้อผ่าน Ticketmelon / ที่นั่งแบบ First-come first-served",
+      "en": "Purchased via Ticketmelon / First-come, first-served seating",
+      "zh": "通过 Ticketmelon 购买 / 坐席先到先得"
+     },
+     "price": 500,
+     "n": 1,
+     "ids": [
+      "L4"
+     ],
+     "rv": true
+    }
+   ],
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535865676450235",
@@ -6902,9 +6938,9 @@
    "tiers": [
     {
      "who": {
-      "th": "คนในพื้นที่",
-      "en": "Local resident",
-      "zh": "当地居民"
+      "th": "คนในพื้นที่ (เล่นน้ำ+ห้องน้ำ)",
+      "en": "Local Resident (Swim + Restroom)",
+      "zh": "当地居民（戏水+卫生间）"
      },
      "price": 10,
      "n": 1,
@@ -6915,33 +6951,23 @@
     },
     {
      "who": {
-      "th": "เด็ก (คนไทย)",
-      "en": "Child (Thai)",
-      "zh": "儿童（泰国人）"
-     },
-     "note": {
-      "th": "ค่าเข้าเล่นน้ำและค่าห้องน้ำ",
-      "en": "Entry for swimming and toilet fee",
-      "zh": "包含游泳和洗手间费用"
+      "th": "เด็ก (เล่นน้ำ+ห้องน้ำ)",
+      "en": "Child (Swim + Restroom)",
+      "zh": "儿童（戏水+卫生间）"
      },
      "price": 30,
      "n": 2,
      "ids": [
-      "L2",
-      "L1"
+      "L1",
+      "L2"
      ],
      "rv": true
     },
     {
      "who": {
-      "th": "ผู้ใหญ่ (คนไทย)",
-      "en": "Adult (Thai)",
-      "zh": "成人（泰国人）"
-     },
-     "note": {
-      "th": "ค่าเข้าเล่นน้ำและค่าห้องน้ำ",
-      "en": "Entry for swimming and toilet fee",
-      "zh": "包含游泳和洗手间费用"
+      "th": "ผู้ใหญ่ (เล่นน้ำ+ห้องน้ำ)",
+      "en": "Adult (Swim + Restroom)",
+      "zh": "成人（戏水+卫生间）"
      },
      "price": 50,
      "n": 2,
@@ -6953,14 +6979,9 @@
     },
     {
      "who": {
-      "th": "แพ็กเกจเด็ก (เข้าชม+พายเรือ)",
-      "en": "Child Package (Entry+Paddling)",
-      "zh": "儿童套餐（入场+划船）"
-     },
-     "note": {
-      "th": "รวมค่าห้องน้ำแล้ว",
-      "en": "Toilet fee included",
-      "zh": "包含洗手间费用"
+      "th": "เด็ก (เล่นน้ำ+พายเรือ+ห้องน้ำ)",
+      "en": "Child (Swim + Kayak + Restroom)",
+      "zh": "儿童（戏水+划艇+卫生间）"
      },
      "price": 50,
      "n": 2,
@@ -6972,28 +6993,9 @@
     },
     {
      "who": {
-      "th": "ค่าจ้างคนพายเรือเพิ่ม",
-      "en": "Additional rowing service",
-      "zh": "额外代划船服务"
-     },
-     "price": 50,
-     "n": 2,
-     "ids": [
-      "L2",
-      "L5"
-     ],
-     "rv": true
-    },
-    {
-     "who": {
-      "th": "แพ็กเกจผู้ใหญ่ (เข้าชม+พายเรือ)",
-      "en": "Adult Package (Entry+Paddling)",
-      "zh": "成人套餐（入场+划船）"
-     },
-     "note": {
-      "th": "รวมค่าห้องน้ำแล้ว",
-      "en": "Toilet fee included",
-      "zh": "包含洗手间费用"
+      "th": "ผู้ใหญ่ (เล่นน้ำ+พายเรือ+ห้องน้ำ)",
+      "en": "Adult (Swim + Kayak + Restroom)",
+      "zh": "成人（戏水+划艇+卫生间）"
      },
      "price": 70,
      "n": 1,
@@ -7006,12 +7008,7 @@
      "who": {
       "th": "ชาวต่างชาติ",
       "en": "Foreigner",
-      "zh": "外国人"
-     },
-     "note": {
-      "th": "ราคาเดียวสำหรับทุกวัย",
-      "en": "Flat rate for all ages",
-      "zh": "全年龄统一票价"
+      "zh": "外籍游客"
      },
      "price": 150,
      "n": 1,
@@ -7229,13 +7226,15 @@
   "reviewCount": 9,
   "districtEn": "Bang Kho Laem",
   "district": "บางคอแหลม",
+  "hours": "Mo-Su 11:00-00:00",
+  "hoursSrc": "review",
   "entry": {
    "tiers": [
     {
      "who": {
-      "th": "ชิงช้าสวรรค์ (ผู้สูงอายุ)",
-      "en": "Ferris wheel (Senior)",
-      "zh": "摩天轮（老人）"
+      "th": "ตั๋วบ้านผีสิง",
+      "en": "Haunted House Ticket",
+      "zh": "鬼屋门票"
      },
      "price": 300,
      "n": 1,
@@ -7246,9 +7245,9 @@
     },
     {
      "who": {
-      "th": "บ้านผีสิง",
-      "en": "Haunted house",
-      "zh": "鬼屋"
+      "th": "ตั๋วชิงช้าสวรรค์ (ผู้สูงอายุ)",
+      "en": "Ferris Wheel Ticket (Senior)",
+      "zh": "摩天轮门票（长者）"
      },
      "price": 300,
      "n": 1,
@@ -7259,14 +7258,9 @@
     },
     {
      "who": {
-      "th": "ชิงช้าสวรรค์",
-      "en": "Ferris wheel",
-      "zh": "摩天轮"
-     },
-     "note": {
-      "th": "ผู้สูงอายุลดเหลือ 300 บาท",
-      "en": "Seniors reduced to 300 baht",
-      "zh": "老人优惠价300泰铢"
+      "th": "ตั๋วชิงช้าสวรรค์ (ผู้ใหญ่)",
+      "en": "Ferris Wheel Ticket (Adult)",
+      "zh": "摩天轮门票（成人）"
      },
      "price": 500,
      "n": 2,
@@ -7278,9 +7272,7 @@
     }
    ],
    "src": "review"
-  },
-  "hours": "Mo-Su 11:00-00:00",
-  "hoursSrc": "review1"
+  }
  },
  {
   "id": "l8-22535797337148806",
@@ -8350,7 +8342,9 @@
   ],
   "fetchedAt": "2026-12-06T05:07:11.978Z",
   "districtEn": "Bang Rak",
-  "district": "บางรัก"
+  "district": "บางรัก",
+  "hours": "Mo-Su 08:00-18:00",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535865216915713",
@@ -8973,7 +8967,7 @@
   "fetchedAt": "2026-12-06T05:07:11.940Z",
   "districtEn": "Sathon",
   "district": "สาทร",
-  "hours": "Tu-Su 08:30-17:00",
+  "hours": "Tu-Su 08:00-17:00",
   "hoursSrc": "review",
   "menuPrice": {
    "min": 120,
@@ -8981,14 +8975,14 @@
    "items": [
     {
      "name": {
-      "th": "Berry Sauce Roll Whipped cheese & Marina",
-      "en": "Berry Sauce Roll Whipped cheese & Marina"
+      "th": "Whipped Cheese & Marinara Sauce Roll",
+      "en": "Whipped Cheese & Marinara Sauce Roll"
      },
      "price": 120
     },
     {
      "name": {
-      "th": "Chocolate",
+      "th": "ช็อกโกแลต",
       "en": "Chocolate"
      },
      "price": 150
@@ -9169,43 +9163,8 @@
   "reviewCount": 27,
   "districtEn": "Bang Khla",
   "district": "บางคล้า",
-  "hours": "Fr-Mo 09:00-16:30; Sa-Su 09:00-16:30",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 10,
-   "max": 95,
-   "items": [
-    {
-     "name": {
-      "th": "ขนมหม้อแกง",
-      "en": "Thai Custard Dessert"
-     },
-     "price": 10
-    },
-    {
-     "name": {
-      "th": "ขนมเปียกปูน",
-      "en": "Piek Poon Dessert"
-     },
-     "price": 10
-    },
-    {
-     "name": {
-      "th": "น้ำผึ้งมะนาวโซดา",
-      "en": "Honey Lime Soda"
-     },
-     "price": 55
-    },
-    {
-     "name": {
-      "th": "มัทฉะมะพร้าวสด",
-      "en": "Fresh Coconut Matcha"
-     },
-     "price": 95
-    }
-   ],
-   "src": "review1"
-  }
+  "hours": "Fr-Mo 09:00-16:30",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535865206539314",
@@ -9365,7 +9324,7 @@
   "reviewCount": 32,
   "districtEn": "San Kamphaeng",
   "district": "สันกำแพง",
-  "hours": "We-Mo 09:00-17:00; Tu off",
+  "hours": "We-Mo 09:00-17:00",
   "hoursSrc": "review"
  },
  {
@@ -9719,7 +9678,7 @@
     {
      "name": {
       "th": "ชาพีช",
-      "en": "Peach tea"
+      "en": "Peach Tea"
      },
      "price": 75
     },
@@ -9732,13 +9691,20 @@
     },
     {
      "name": {
-      "th": "สลัดแซลมอนสเต็ก",
-      "en": "Salmon steak salad"
+      "th": "วานิลลาโค้ก",
+      "en": "Vanilla Coke"
+     },
+     "price": 95
+    },
+    {
+     "name": {
+      "th": "สลัดแซลม่อนสเต็ก",
+      "en": "Salmon Steak Salad"
      },
      "price": 180
     }
    ],
-   "src": "review1"
+   "src": "review"
   }
  },
  {
@@ -13023,7 +12989,25 @@
   "districtEn": "Sikhio",
   "district": "สีคิ้ว",
   "hours": "Mo-Su 08:30-19:30",
-  "hoursSrc": "review1"
+  "hoursSrc": "review1",
+  "entry": {
+   "tiers": [
+    {
+     "who": {
+      "th": "ค่ากางทาร์ปเพิ่มเติม",
+      "en": "Additional Tarp Fee",
+      "zh": "天幕搭建附加费"
+     },
+     "price": 200,
+     "n": 1,
+     "ids": [
+      "L5"
+     ],
+     "rv": true
+    }
+   ],
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535797279171207",
@@ -13979,7 +13963,59 @@
   "fetchedAt": "2026-12-06T05:07:11.965Z",
   "reviewCount": 37,
   "districtEn": "Hang Dong",
-  "district": "แม่แตง"
+  "district": "แม่แตง",
+  "hours": "Mo-Tu,Th-Su 08:00-17:00; We off",
+  "hoursSrc": "review",
+  "entry": {
+   "tiers": [
+    {
+     "who": {
+      "th": "ทัวร์ไร่ชา (เด็ก)",
+      "en": "Tea Tour (Child)",
+      "zh": "茶园导览（儿童）"
+     },
+     "note": {
+      "th": "เด็กอายุ 2-12 ปี",
+      "en": "Ages 2-12",
+      "zh": "2-12岁儿童"
+     },
+     "price": 325,
+     "n": 1,
+     "ids": [
+      "L2"
+     ],
+     "rv": true
+    },
+    {
+     "who": {
+      "th": "ทัวร์ไร่ชา (ราคาเดิม)",
+      "en": "Tea Tour",
+      "zh": "茶园导览"
+     },
+     "price": 500,
+     "n": 1,
+     "ids": [
+      "L1"
+     ],
+     "rv": true
+    },
+    {
+     "who": {
+      "th": "ทัวร์ไร่ชา (ผู้ใหญ่)",
+      "en": "Tea Tour (Adult)",
+      "zh": "茶园导览（成人）"
+     },
+     "price": 650,
+     "n": 2,
+     "ids": [
+      "L2",
+      "L6"
+     ],
+     "rv": true
+    }
+   ],
+   "src": "review"
+  }
  },
  {
   "id": "l8-22535865203090175",
@@ -15497,8 +15533,8 @@
   "reviewCount": 71,
   "districtEn": "Mae Tha",
   "district": "แม่ทะ",
-  "hours": "Mo,Tu,Th-Su 06:00-16:30; We off",
-  "hoursSrc": "review1",
+  "hours": "06:00-16:30; We off",
+  "hoursSrc": "review",
   "entry": {
    "free": true,
    "src": "typical"
@@ -16841,7 +16877,28 @@
   "districtEn": "Mueang Nonthaburi",
   "district": "เมืองนนทบุรี",
   "hours": "Mo-Fr 07:00-16:00; Sa-Su 08:00-17:00",
-  "hoursSrc": "review"
+  "hoursSrc": "review1",
+  "menuPrice": {
+   "min": 90,
+   "max": 150,
+   "items": [
+    {
+     "name": {
+      "th": "เดอร์ตี้",
+      "en": "Dirty"
+     },
+     "price": 90
+    },
+    {
+     "name": {
+      "th": "เค้กเรดเวลเวท",
+      "en": "Red Velvet Cake"
+     },
+     "price": 150
+    }
+   ],
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535797337225152",
@@ -28486,8 +28543,34 @@
   "reviewCount": 4,
   "districtEn": "Pathum Wan",
   "district": "ปทุมวัน",
-  "hours": "Mo-Su 17:00-01:00",
-  "hoursSrc": "review"
+  "menuPrice": {
+   "min": 160,
+   "max": 520,
+   "items": [
+    {
+     "name": {
+      "th": "เฟรนช์ฟรายส์",
+      "en": "French Fries"
+     },
+     "price": 160
+    },
+    {
+     "name": {
+      "th": "เมี่ยงปลาช่อนนาฟู",
+      "en": "Crispy Snakehead Fish Miang"
+     },
+     "price": 390
+    },
+    {
+     "name": {
+      "th": "ยำเนื้อพิคานย่า",
+      "en": "Picanha Beef Salad"
+     },
+     "price": 520
+    }
+   ],
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535797330514303",
@@ -29269,50 +29352,50 @@
   "hours": "Mo-Su 08:00-17:00",
   "hoursSrc": "review",
   "menuPrice": {
-   "min": 180,
+   "min": 120,
    "max": 220,
    "items": [
     {
      "name": {
-      "th": "Aerocano",
-      "en": "Aerocano"
+      "th": "Iced Latte",
+      "en": "Iced Latte"
      },
      "price": 100
     },
     {
      "name": {
-      "th": "Amagama Matcha",
-      "en": "Amagama Matcha"
+      "th": "Kokuto Matcha-tender",
+      "en": "Kokuto Matcha-tender"
      },
-     "price": 180
+     "price": 120
     },
     {
      "name": {
-      "th": "Matcha Sanbokan",
-      "en": "Matcha Sanbokan"
+      "th": "Miyuki",
+      "en": "Miyuki"
      },
-     "price": 185
+     "price": 130
     },
     {
      "name": {
-      "th": "Latte Matcha",
-      "en": "Latte Matcha"
+      "th": "Snow Peak Homare",
+      "en": "Snow Peak Homare"
      },
-     "price": 185
+     "price": 130
     },
     {
      "name": {
-      "th": "Yamashiro No Hana Matcha Latte",
-      "en": "Yamashiro No Hana Matcha Latte"
+      "th": "Chiyo no Shiro (Clear)",
+      "en": "Chiyo no Shiro (Clear)"
      },
-     "price": 220
+     "price": 150
     },
     {
      "name": {
-      "th": "Mafuyu Latte",
-      "en": "Mafuyu Latte"
+      "th": "Shake-Matchato",
+      "en": "Shake-Matchato"
      },
-     "price": 220
+     "price": 150
     }
    ],
    "src": "review"
@@ -31118,7 +31201,7 @@
    }
   ],
   "fetchedAt": "2026-12-06T05:07:11.693Z",
-  "reviewCount": 24,
+  "reviewCount": 26,
   "districtEn": "Phaya Thai",
   "district": "พญาไท",
   "hours": "Tu-Su 10:00-18:00; Mo off",
@@ -31481,7 +31564,51 @@
   ],
   "fetchedAt": "2026-12-06T05:07:11.743Z",
   "districtEn": "Tron",
-  "district": "ทองแสนขัน"
+  "district": "ทองแสนขัน",
+  "hours": "We-Mo 08:00-17:30; Tu off",
+  "hoursSrc": "review1",
+  "menuPrice": {
+   "min": 70,
+   "max": 79,
+   "items": [
+    {
+     "name": {
+      "th": "ชาซีลอนฮอกไกโด",
+      "en": "Hokkaido Ceylon Tea"
+     },
+     "price": 70
+    },
+    {
+     "name": {
+      "th": "เค้กเอแคลร์",
+      "en": "Eclair Cake"
+     },
+     "price": 75
+    },
+    {
+     "name": {
+      "th": "เค้กกาแฟ",
+      "en": "Coffee Cake"
+     },
+     "price": 75
+    },
+    {
+     "name": {
+      "th": "พายมะพร้าว",
+      "en": "Coconut Pie"
+     },
+     "price": 75
+    },
+    {
+     "name": {
+      "th": "อาหารจานเดียว",
+      "en": "Single-dish meal"
+     },
+     "price": 79
+    }
+   ],
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535865344790836",

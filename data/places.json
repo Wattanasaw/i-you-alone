@@ -3184,63 +3184,19 @@
     "tiers": [
      {
       "who": {
-       "th": "รถจักรยานยนต์",
-       "en": "Motorcycle",
-       "zh": "摩托车"
-      },
-      "price": 10,
-      "n": 2,
-      "ids": [
-       "L2",
-       "L5"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
        "th": "ผู้ใหญ่",
        "en": "Adult",
        "zh": "成人"
       },
       "price": 10,
-      "n": 2,
+      "n": 1,
       "ids": [
-       "L2",
-       "L5"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "รถยนต์พร้อมคนขับ",
-       "en": "Car with driver",
-       "zh": "汽车及司机"
-      },
-      "price": 50,
-      "n": 3,
-      "ids": [
-       "L2",
-       "L5",
-       "L6"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "รถตู้พร้อมคนขับ",
-       "en": "Van with driver",
-       "zh": "面包车及司机"
-      },
-      "price": 100,
-      "n": 2,
-      "ids": [
-       "L2",
-       "L6"
+       "L3"
       ],
       "rv": true
      }
     ],
-    "src": "review"
+    "src": "review1"
    }
   },
   {
@@ -3665,52 +3621,44 @@
     "tiers": [
      {
       "who": {
-       "th": "เด็ก",
-       "en": "Child",
-       "zh": "儿童"
+       "th": "ชาวไทย (เด็ก / นักเรียน / นักศึกษา)",
+       "en": "Thai child / student",
+       "zh": "泰国儿童/学生"
       },
       "price": 20,
-      "n": 3,
+      "n": 2,
       "ids": [
-       "L1",
-       "L2",
-       "L4"
+       "L3",
+       "L5"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "นักเรียนและนักศึกษา",
-       "en": "Student",
-       "zh": "学生"
-      },
-      "note": {
-       "th": "แสดงบัตรนักศึกษา",
-       "en": "With student ID",
-       "zh": "需出示学生证"
-      },
-      "price": 20,
-      "n": 3,
-      "ids": [
-       "L2",
-       "L4",
-       "L1"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (คนไทย)",
-       "en": "Thai Adult",
+       "th": "ชาวไทย (ผู้ใหญ่)",
+       "en": "Thai adult",
        "zh": "泰国成年人"
       },
       "price": 30,
       "n": 4,
       "ids": [
-       "L1",
-       "L2",
+       "L3",
        "L4",
-       "L5"
+       "L5",
+       "L6"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ชาวต่างชาติ",
+       "en": "Foreigner",
+       "zh": "外籍游客"
+      },
+      "price": 50,
+      "n": 1,
+      "ids": [
+       "L4"
       ],
       "rv": true
      },
@@ -3723,8 +3671,8 @@
       "price": 100,
       "n": 2,
       "ids": [
-       "L1",
-       "L2"
+       "L3",
+       "L5"
       ],
       "rv": true
      }
@@ -6713,50 +6661,7 @@
    ],
    "reviewCount": 83,
    "districtEn": "Sai Yok",
-   "district": "ไทรโยค",
-   "entry": {
-    "tiers": [
-     {
-      "who": {
-       "th": "ตู้พัดลม (รถไฟนำเที่ยว)",
-       "en": "Fan carriage (tourist train)",
-       "zh": "风扇车厢（旅游列车）"
-      },
-      "note": {
-       "th": "ราคาไป-กลับ",
-       "en": "Round trip price",
-       "zh": "往返票价"
-      },
-      "price": 120,
-      "n": 2,
-      "ids": [
-       "L1",
-       "L5"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ตู้แอร์ (รถไฟนำเที่ยว)",
-       "en": "Air-conditioned carriage (tourist train)",
-       "zh": "空调车厢（旅游列车）"
-      },
-      "note": {
-       "th": "ราคาไป-กลับ",
-       "en": "Round trip price",
-       "zh": "往返票价"
-      },
-      "price": 240,
-      "n": 2,
-      "ids": [
-       "L1",
-       "L6"
-      ],
-      "rv": true
-     }
-    ],
-    "src": "review"
-   }
+   "district": "ไทรโยค"
   },
   {
    "id": "wd-Q6584164",
@@ -22710,6 +22615,16 @@
      "tag": 1
     },
     {
+     "title": "บอกวิธีไปจ๊อดแฟร์ (ฉบับเข้าใจง่าย) 🎪✨ BTS ฟรี !!",
+     "likes": 1958,
+     "date": "2023-05-11",
+     "link": "https://www.lemon8-app.com/@gungunat/7231805053328294402?region=th",
+     "source": "Lemon8 · Gungunat",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7231805053328294402&index=0&sign=c3d77ad3256a5649909b603dcee91654",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "จ็อดแฟร์ : แดนเนรมิต เปิดใหม่‼️มีอะไรน่าอีทบ้าง🤩",
      "likes": 861,
      "date": "2023-05-12",
@@ -22752,19 +22667,9 @@
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/588c7815e4044beea548ad5f71f07299~tplv-sdweummd6v-text-logo-v1:QG51dC5yZXZpZXdz:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798027200&x-signature=MrX9aZd9NpTtcv4VwX78XljtUss%3D",
      "tag": 1
-    },
-    {
-     "title": "😍พาทัวร์จ๊อดแฟร์ที่แดนเนรมิตร🏰 พิกัดใหม่ที่คนกรุงห้ามพลาด!😋",
-     "likes": 491,
-     "date": "2023-04-29",
-     "link": "https://www.lemon8-app.com/@salehere/7227482501210538498?region=th",
-     "source": "Lemon8 · Sale Here",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7227482501210538498&index=0&sign=1f0922cb39615faa0c49517741908558",
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ced39d6ec10b4af992e355ed09527eb6~tplv-sdweummd6v-text-logo-v1:QHNhbGVoZXJl:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798999200&x-signature=SaEl%2FcM%2Br%2Fap1ltJ3Ig9ySeyGJY%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 59,
+   "reviewCount": 62,
    "districtEn": "Chatuchak",
    "district": "จตุจักร"
   },
@@ -27861,7 +27766,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 72,
+   "reviewCount": 77,
    "districtEn": "Bang Khen",
    "district": "บางเขน",
    "entry": {
@@ -29936,7 +29841,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 50,
+   "reviewCount": 55,
    "districtEn": "Pak Chong",
    "district": "ปากช่อง",
    "entry": {
@@ -29948,7 +29853,7 @@
        "zh": "儿童"
       },
       "note": {
-       "th": "สูง 90-140 ซม.",
+       "th": "ความสูง 90-140 ซม.",
        "en": "Height 90-140 cm",
        "zh": "身高 90-140 厘米"
       },
@@ -29967,7 +29872,7 @@
       },
       "note": {
        "th": "ความสูงต่ำกว่า 90 ซม. เข้าฟรี",
-       "en": "Height under 90 cm free",
+       "en": "Free entry for height under 90 cm",
        "zh": "身高 90 厘米以下免费"
       },
       "price": 70,
@@ -29988,20 +29893,6 @@
       "ids": [
        "L1",
        "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (นั่งรถรางแทร็กเตอร์)",
-       "en": "Adult (Tractor tram)",
-       "zh": "成人（拖拉机电车）"
-      },
-      "price": 120,
-      "n": 2,
-      "ids": [
-       "L1",
-       "L6"
       ],
       "rv": true
      },
@@ -39031,53 +38922,7 @@
    ],
    "reviewCount": 37,
    "districtEn": "Kantang",
-   "district": "กันตัง",
-   "entry": {
-    "tiers": [
-     {
-      "who": {
-       "th": "ค่าเรือโดยสารสาธารณะ",
-       "en": "Public passenger boat",
-       "zh": "公共客船"
-      },
-      "price": 50,
-      "n": 2,
-      "ids": [
-       "L2",
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "รถบริการรอบเกาะ",
-       "en": "Island shuttle service",
-       "zh": "环岛班车服务"
-      },
-      "price": 50,
-      "n": 2,
-      "ids": [
-       "L2",
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "เรือหางยาวแบบจอยทริป",
-       "en": "Joint long-tail boat",
-       "zh": "拼长尾船"
-      },
-      "price": 100,
-      "n": 1,
-      "ids": [
-       "L4"
-      ],
-      "rv": true
-     }
-    ],
-    "src": "review"
-   }
+   "district": "กันตัง"
   },
   {
    "id": "wd-Q18641777",
@@ -39175,11 +39020,7 @@
    ],
    "reviewCount": 40,
    "districtEn": "Lang Suan",
-   "district": "หลังสวน",
-   "entry": {
-    "free": true,
-    "src": "review"
-   }
+   "district": "หลังสวน"
   },
   {
    "id": "wd-Q11308728",
@@ -39575,16 +39416,21 @@
      "tag": 1
     }
    ],
-   "reviewCount": 38,
+   "reviewCount": 47,
    "districtEn": "Mueang Songkhla",
    "district": "เมืองสงขลา",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (อายุ 3-12 ปี)",
-       "en": "Child (3-12 years old)",
-       "zh": "儿童（3-12岁）"
+       "th": "ชาวไทย (เด็ก)",
+       "en": "Thai child",
+       "zh": "泰国儿童"
+      },
+      "note": {
+       "th": "อายุ 3-12 ปี",
+       "en": "Age 3-12 years",
+       "zh": "3-12 岁"
       },
       "price": 40,
       "n": 2,
@@ -39596,9 +39442,9 @@
      },
      {
       "who": {
-       "th": "ชาวต่างชาติ เด็ก",
-       "en": "Foreigner Child",
-       "zh": "外国儿童"
+       "th": "ชาวต่างชาติ (เด็ก)",
+       "en": "Foreigner child",
+       "zh": "外籍儿童"
       },
       "price": 120,
       "n": 1,
@@ -39609,9 +39455,9 @@
      },
      {
       "who": {
-       "th": "ผู้ใหญ่",
-       "en": "Adult",
-       "zh": "成人"
+       "th": "ชาวไทย (ผู้ใหญ่)",
+       "en": "Thai adult",
+       "zh": "泰国成年人"
       },
       "price": 130,
       "n": 2,
@@ -39623,9 +39469,9 @@
      },
      {
       "who": {
-       "th": "ชาวต่างชาติ ผู้ใหญ่",
-       "en": "Foreigner Adult",
-       "zh": "外国成人"
+       "th": "ชาวต่างชาติ (ผู้ใหญ่)",
+       "en": "Foreigner adult",
+       "zh": "外籍成年人"
       },
       "price": 350,
       "n": 1,
@@ -48649,6 +48495,16 @@
      "tag": 1
     },
     {
+     "title": "2 วัน 1 คืน กินเที่ยวกาญจนบุรี",
+     "likes": 159,
+     "date": "2025-10-20",
+     "link": "https://www.lemon8-app.com/@gingunther/7563225521757241864?region=th",
+     "source": "Lemon8 · กินกันเถอะ",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7563225521757241864&index=0&sign=6024253c82fb8493f717031f210e4d11",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "งบ 3XX.- ตะลุย Safari Park ใกล้ชิดน้องยีราฟ!🦒💖",
      "likes": 65,
      "date": "2025-05-15",
@@ -48681,90 +48537,83 @@
      "tag": 1
     },
     {
-     "title": "เที่ยวสวนสัตว์ในกาญจนบุรี",
-     "likes": 20,
-     "date": "2025-02-21",
-     "link": "https://www.lemon8-app.com/@kx_kimim02/7473798997959442952?region=th",
-     "source": "Lemon8 · karim",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7473798997959442952&index=0&sign=5e4ee3933df082ec0b58971ca878433f",
+     "title": "1 Day Trip กาญจนบุรี ด้วยเส้นทาง M81🚗",
+     "likes": 24,
+     "date": "2026-01-06",
+     "link": "https://www.lemon8-app.com/@goypornsuda2/7592134120650719752?region=th",
+     "source": "Lemon8 · 𝔾𝕠𝕪ℙ𝕠𝕣𝕟𝕤𝕦𝕕𝕒🌻",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7592134120650719752&index=0&sign=00f4d0d1a6cd015a975d8f0eac1daa22",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8PXARAGANiqEVBAhbVlhCizI84P7ZCNBwBYF~tplv-sdweummd6v-text-logo-v1:QGt4X2tpbWltMDI=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798027200&x-signature=OIYdBPpT1uQY7ZM9HgOGA1cSScY%3D",
-     "tag": 1
-    },
-    {
-     "title": "ซาฟารีปาร์ค@กาญจนบุรี🐯",
-     "likes": 11,
-     "date": "2024-06-24",
-     "link": "https://www.lemon8-app.com/@kib.kib.kib/7383925082646757905?region=th",
-     "source": "Lemon8 · Kib.kibbon",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7383925082646757905&index=0&sign=185e59537a775c0f6744225cd2eeb91c",
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okIAxZB2dJfAVA2eQLQTDLIGKeG4d4AYgeGNUA~tplv-sdweummd6v-text-logo-v1:QGtpYi5raWIua2li:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798999200&x-signature=2XyBJsX4I%2BNEXWjr1rNiWBY9qhs%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 33,
    "districtEn": "Bo Phloi",
    "district": "บ่อพลอย",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (คนไทย)",
-       "en": "Child (Thai citizen)",
-       "zh": "儿童（泰国公民）"
+       "th": "ชาวไทย (เด็ก)",
+       "en": "Thai child",
+       "zh": "泰国儿童"
       },
       "note": {
-       "th": "ส่วนสูง 90-110 ซม.",
-       "en": "Height 90-110 cm",
-       "zh": "身高 90-110 厘米"
+       "th": "ความสูง 90-110 ซม. (ต่ำกว่า 90 ซม. เข้าฟรี)",
+       "en": "Height 90-110 cm (Free for under 90 cm)",
+       "zh": "身高 90-110 厘米（90厘米以下免费）"
       },
       "price": 100,
-      "n": 2,
+      "n": 4,
       "ids": [
        "L2",
+       "L3",
+       "L6",
        "WP1"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (คนไทย)",
-       "en": "Adult (Thai citizen)",
-       "zh": "成人（泰国公民）"
+       "th": "ชาวไทย (ผู้ใหญ่)",
+       "en": "Thai adult",
+       "zh": "泰国成年人"
       },
       "price": 200,
-      "n": 4,
+      "n": 6,
       "ids": [
        "L1",
        "L2",
-       "L4",
+       "L3",
+       "L5",
+       "L6",
        "L8"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "เด็ก (ชาวต่างชาติ)",
-       "en": "Child (Foreigner)",
-       "zh": "儿童（外国人）"
+       "th": "ชาวต่างชาติ (เด็ก)",
+       "en": "Foreigner child",
+       "zh": "外籍儿童"
       },
       "price": 350,
       "n": 1,
       "ids": [
-       "L2"
+       "L3"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
-       "en": "Adult (Foreigner)",
-       "zh": "成人（外国人）"
+       "th": "ชาวต่างชาติ (ผู้ใหญ่)",
+       "en": "Foreigner adult",
+       "zh": "外籍成年人"
       },
       "price": 550,
       "n": 1,
       "ids": [
-       "L2"
+       "L3"
       ],
       "rv": true
      }
@@ -48856,7 +48705,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 31,
+   "reviewCount": 38,
    "districtEn": "Mueang Lop Buri",
    "district": "เมืองลพบุรี",
    "entry": {
@@ -48879,8 +48728,8 @@
      {
       "who": {
        "th": "ผู้ใหญ่ / บุคคลทั่วไป",
-       "en": "Adult / General Public",
-       "zh": "成人 / 普通游客"
+       "en": "Adult",
+       "zh": "成人"
       },
       "price": 30,
       "n": 5,
@@ -51612,7 +51461,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 96,
+   "reviewCount": 103,
    "districtEn": "Mueang Phichit",
    "district": "เมืองพิจิตร",
    "entry": {
@@ -51636,7 +51485,7 @@
       "who": {
        "th": "ชาวต่างชาติ",
        "en": "Foreigner",
-       "zh": "外国人"
+       "zh": "外籍游客"
       },
       "price": 50,
       "n": 2,
@@ -52295,18 +52144,23 @@
     "tiers": [
      {
       "who": {
-       "th": "คนไทย (ค่าบำรุงรถรางไฟฟ้า)",
-       "en": "Thai citizen (cable car maintenance fee)",
-       "zh": "泰国公民（缆车维护费）"
+       "th": "ชาวไทย (ค่ารถรางไฟฟ้า ไป-กลับ)",
+       "en": "Thai citizen (Cable car round-trip)",
+       "zh": "泰国公民（缆车往返）"
+      },
+      "note": {
+       "th": "ค่าบริการรถรางไฟฟ้า/ลิฟต์ขึ้น-ลง",
+       "en": "Cable car / elevator round-trip fee",
+       "zh": "缆车/电梯往返费用"
       },
       "price": 20,
       "n": 5,
       "ids": [
        "L1",
-       "L3",
-       "L6",
        "L2",
-       "L4"
+       "L3",
+       "L4",
+       "L6"
       ],
       "rv": true
      }
@@ -52428,7 +52282,7 @@
    "district": "ดุสิต",
    "entry": {
     "free": true,
-    "src": "typical"
+    "src": "review1"
    }
   },
   {
@@ -129232,7 +129086,42 @@
    ],
    "reviewCount": 67,
    "districtEn": "Sam Phran",
-   "district": "สามพราน"
+   "district": "สามพราน",
+   "menuPrice": {
+    "min": 120,
+    "max": 150,
+    "items": [
+     {
+      "name": {
+       "th": "ช็อกโกแลตเย็น",
+       "en": "Iced chocolate"
+      },
+      "price": 120
+     },
+     {
+      "name": {
+       "th": "พายแอปเปิ้ล",
+       "en": "Apple pie"
+      },
+      "price": 135
+     },
+     {
+      "name": {
+       "th": "กาแฟ dirty",
+       "en": "Dirty coffee"
+      },
+      "price": 150
+     },
+     {
+      "name": {
+       "th": "บราวนี่",
+       "en": "Brownie"
+      },
+      "price": 150
+     }
+    ],
+    "src": "review"
+   }
   },
   {
    "id": "osm-n8490837278",
@@ -142095,6 +141984,16 @@
      "tag": 1
     },
     {
+     "title": "แอ่วเหนือ แบบroad-trip 3days 2nights",
+     "likes": 39,
+     "date": "2022-12-26",
+     "link": "https://www.lemon8-app.com/@noname.yc/7181525552761717250?region=th",
+     "source": "Lemon8 · Noname _ yc",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7181525552761717250&index=0&sign=9dfa6dff64a2f3f34ba6df0f33ee2066",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "ถ้ามีโอกาส ไปหาน้องช้างกันนะคะ #แม่ฟางจอมพลัง #เชียงใหม่ #ปางช้างแม่สา",
      "likes": 21,
      "date": "2026-10-20",
@@ -142135,24 +142034,83 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIRfmF89EIDEgH93U1fTAABEtATFlDQNBAQMCD~tplv-sdweummd6v-text-logo-v1:QHBycHJvdWRz:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798027200&x-signature=dD4lAXaV5%2Bq2x8FHRNw8benmWx4%3D",
      "tag": 1
-    },
-    {
-     "title": "อาบน้ำช้าง ที่ปางช้างแม่สา เชียงใหม่ ❤️🐘",
-     "likes": 11,
-     "date": "2024-10-31",
-     "link": "https://www.lemon8-app.com/@kanomcake_passorn/7431934326025110034?region=th",
-     "source": "Lemon8 · Passorn Cake 🌻",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7431934326025110034&index=0&sign=04dca686cdaf34c714e3b9130adcb13d",
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIisMbbaiYuyPaBAvaALiAtKlj6OBIpEAZBA5~tplv-sdweummd6v-text-logo-v1:QGthbm9tY2FrZV9wYXNzb3Ju:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798999200&x-signature=JvvhzRzB%2FAnlryBEUqE4rSIImX0%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 18,
+   "reviewCount": 19,
    "districtEn": "Mae Rim",
    "district": "แม่ริม",
    "entry": {
-    "thai": 150,
-    "foreign": 300,
+    "tiers": [
+     {
+      "who": {
+       "th": "พลเมืองไทย (รวมผลไม้ให้อาหารช้าง)",
+       "en": "Thai Citizen (includes fruit basket)",
+       "zh": "泰国公民（含喂食水果篮）"
+      },
+      "price": 150,
+      "n": 2,
+      "ids": [
+       "W",
+       "L8"
+      ]
+     },
+     {
+      "who": {
+       "th": "ชาวต่างชาติ (รวมผลไม้ให้อาหารช้าง)",
+       "en": "Foreign Tourist (includes fruit basket)",
+       "zh": "外籍游客（含喂食水果篮）"
+      },
+      "price": 300,
+      "n": 1,
+      "ids": [
+       "W"
+      ]
+     },
+     {
+      "who": {
+       "th": "บัตรเข้าชม (รวมตะกร้าผลไม้)",
+       "en": "Admission Ticket (includes fruit basket)",
+       "zh": "门票（含水果篮）"
+      },
+      "price": 100,
+      "n": 1,
+      "ids": [
+       "L6"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "กิจกรรมอาบน้ำช้าง",
+       "en": "Elephant Bathing Activity",
+       "zh": "大象洗澡活动"
+      },
+      "price": 500,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "แพ็กเกจอาบน้ำช้าง (1 ท่าน รวมชุดเปลี่ยน)",
+       "en": "Elephant Bathing Package (1 person, includes chang",
+       "zh": "大象洗澡套餐（1人，含换洗衣物）"
+      },
+      "note": {
+       "th": "มีรอบ 09:00 น. ถึง 14:00 น.",
+       "en": "Available rounds from 09:00 to 14:00",
+       "zh": "场次为 09:00 至 14:00"
+      },
+      "price": 1250,
+      "n": 1,
+      "ids": [
+       "L1"
+      ],
+      "rv": true
+     }
+    ],
     "src": "web"
    }
   },
@@ -143040,9 +142998,96 @@
      "tag": 1
     }
    ],
-   "reviewCount": 15,
+   "reviewCount": 16,
    "districtEn": "Bang Lamung",
-   "district": "บางละมุง"
+   "district": "บางละมุง",
+   "hours": "Mo-Su 09:00-18:00",
+   "hoursSrc": "review",
+   "entry": {
+    "tiers": [
+     {
+      "who": {
+       "th": "นั่งรถไฟโมโนเรล (สวนสนุก)",
+       "en": "Monorail Ride (Amusement Park)",
+       "zh": "单轨列车（游乐区）"
+      },
+      "price": 50,
+      "n": 2,
+      "ids": [
+       "L2",
+       "L8"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "บัตรขึ้นชมวิวพระอาทิตย์ตก",
+       "en": "Sunset Viewpoint Ticket",
+       "zh": "日落观景台门票"
+      },
+      "price": 50,
+      "n": 2,
+      "ids": [
+       "L8",
+       "L2"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเข้าสวนน้ำ (คนไทย)",
+       "en": "Water Park Admission (Thai citizen)",
+       "zh": "水上乐园门票（泰国公民）"
+      },
+      "note": {
+       "th": "เด็กสูงไม่ถึง 90 ซม. เข้าฟรี",
+       "en": "Free for kids under 90 cm",
+       "zh": "身高90厘米以下儿童免费"
+      },
+      "price": 100,
+      "n": 2,
+      "ids": [
+       "L1",
+       "L2"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "เล่นเครื่องเล่นสลาลม (สวนสนุก)",
+       "en": "Slalom Ride (Amusement Park)",
+       "zh": "Slalom过山车（游乐区）"
+      },
+      "price": 100,
+      "n": 2,
+      "ids": [
+       "L2",
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเข้าสวนน้ำ",
+       "en": "Water Park Admission",
+       "zh": "水上乐园门票"
+      },
+      "note": {
+       "th": "เด็กสูงไม่เกิน 130 ซม. หรือผู้เข้าพักโรงแรมเข้าฟรี",
+       "en": "Free for children under 130 cm or hotel guests",
+       "zh": "身高130厘米以下儿童或酒店住客免费"
+      },
+      "price": 200,
+      "n": 2,
+      "ids": [
+       "L2",
+       "L6"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "review"
+   }
   },
   {
    "id": "osm-w463162785",
@@ -143139,9 +143184,56 @@
      "tag": 1
     }
    ],
-   "reviewCount": 90,
+   "reviewCount": 92,
    "districtEn": "Bang Lamung",
-   "district": "บางละมุง"
+   "district": "บางละมุง",
+   "entry": {
+    "tiers": [
+     {
+      "who": {
+       "th": "บัตรเข้าชม (ผู้ใหญ่)",
+       "en": "Admission Ticket (Adult)",
+       "zh": "成人门票"
+      },
+      "price": 500,
+      "n": 4,
+      "ids": [
+       "W",
+       "L2",
+       "L3",
+       "L5"
+      ]
+     },
+     {
+      "who": {
+       "th": "บัตรเข้าชม (เด็ก สูง 110-140 ซม.)",
+       "en": "Admission Ticket (Child height 110-140 cm)",
+       "zh": "儿童门票（身高110-140厘米）"
+      },
+      "price": 250,
+      "n": 2,
+      "ids": [
+       "L3",
+       "L5"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ขี่ม้า / นั่งเรือ",
+       "en": "Horse Riding / Boat Ride",
+       "zh": "骑马 / 乘船"
+      },
+      "price": 300,
+      "n": 1,
+      "ids": [
+       "L5"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "web"
+   }
   },
   {
    "id": "osm-w1079024453",
@@ -144672,7 +144764,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 64,
+   "reviewCount": 66,
    "districtEn": "Mae Taeng",
    "district": "แม่แตง"
   },
@@ -150039,7 +150131,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 32,
+   "reviewCount": 35,
    "districtEn": "Lat Phrao",
    "district": "ลาดพร้าว"
   },
@@ -164587,6 +164679,16 @@
    "posts": [
     {
      "title": "Ao Luek Panoramic Pool Villa - อ่าวลึก กระบี่",
+     "likes": 26,
+     "date": "2023-08-17",
+     "link": "https://www.lemon8-app.com/@brokentoybynopporn/7268181492356874753?region=th",
+     "source": "Lemon8 · Brokentoy",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7268181492356874753&index=0&sign=086e63678aa82ddd0202b838dac2f085",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "Ao Luek Panoramic Pool Villa - อ่าวลึก กระบี่",
      "likes": 4,
      "date": "2023-08-17",
      "link": "https://www.lemon8-app.com/@brokentoybynopporn/7268182081610498562?region=th",
@@ -164637,7 +164739,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 5,
+   "reviewCount": 6,
    "districtEn": "Ao Luek",
    "district": "อ่าวลึก"
   },
@@ -168624,7 +168726,7 @@
     "at": "2026-11-26",
     "posts": []
    },
-   "reviewCount": 22,
+   "reviewCount": 23,
    "districtEn": "Nong Khaem",
    "district": "หนองแขม",
    "posts": [
@@ -168647,6 +168749,16 @@
      "source": "Lemon8 · Ppangpondss",
      "image": "https://www.lemon8-app.com/seo/image?item_id=7211034000310190594&index=0&sign=09efcb9649c76986b206d8a1af09cfa2",
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ef31edd7e7ad495092327385bee2a100~tplv-sdweummd6v-text-logo-v1:QG1vY2hpbWVsdHQ=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=1QTpFlCXR%2BJ7oegWdJpTON%2Br%2BA0%3D",
+     "tag": 1
+    },
+    {
+     "title": "ถูกใจทาสแมววว! คาเฟ่น้อนเปิดใหม่มีแมวกว่า 50 ตัว",
+     "likes": 349,
+     "date": "2023-05-11",
+     "link": "https://www.lemon8-app.com/@thonburian/7231830444130451969?region=th",
+     "source": "Lemon8 · Thonburian",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7231830444130451969&index=0&sign=4363ccbfa5d1ac412e054117716ddb7f",
+     "ck": 1,
      "tag": 1
     },
     {
@@ -168679,40 +168791,67 @@
      "image": "https://www.lemon8-app.com/seo/image?item_id=7600596459717476884&index=0&sign=04dd9a35edd564bf57234b001569c3b3",
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oEaMvBASqEYYyBldpZi7WiCAIblkPqtAy9ySA~tplv-sdweummd6v-text-logo-v1:QHl1aWJ1c3NheWE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=nwhHZdATcXaeLLQSlzsKuzezjy0%3D",
      "tag": 1
-    },
-    {
-     "title": "คาเฟ่แมวใกล้กรุงเทพ",
-     "likes": 43,
-     "date": "2023-08-02",
-     "link": "https://www.lemon8-app.com/@sasasorn28/7262700794137575938?region=th",
-     "source": "Lemon8 · Sasasorn",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7262700794137575938&index=0&sign=94b2d7de38b25d0457a2bf143dc9a494",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/osAAO5DIEDAJevlbtTegKvDCePnsJ7JBnEJbAd~tplv-sdweummd6v-text-logo-v1:QHNhc2Fzb3JuMjg=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798027200&x-signature=HZkrOdjNRmtb4XpBHTJG9dSl6bM%3D",
-     "tag": 1
     }
    ],
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "ผู้ใหญ่/เด็ก (1 ชม.)",
-       "en": "Adult/Child (1 hr)",
-       "zh": "成人/儿童 (1小时)"
+       "th": "ค่าเข้าห้องแมว (สาขา 1 - บัตรธรรมดา)",
+       "en": "Cat Room Entry (Branch 1 - Standard)",
+       "zh": "猫咪体验馆门票（分店1 - 标准票）"
       },
       "note": {
-       "th": "รวมเครื่องดื่ม 1 แก้ว, อาหารแมว 1 กระปุก, ถุงเท้า 1 คู่",
-       "en": "Includes 1 drink, 1 cat food portion, 1 pair of socks",
-       "zh": "包含1杯饮料、1份猫粮、1双袜子"
+       "th": "รวมถุงเท้า 1 คู่ ไม่จำกัดเวลา",
+       "en": "Includes 1 pair of socks, unlimited time",
+       "zh": "包含1双袜子，不限时间"
+      },
+      "price": 150,
+      "n": 2,
+      "ids": [
+       "L7",
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเข้าห้องแมว (สาขา 1 - บัตรชุด)",
+       "en": "Cat Room Entry (Branch 1 - Combo)",
+       "zh": "猫咪体验馆门票（分店1 - 套餐票）"
+      },
+      "note": {
+       "th": "รวมถุงเท้า 1 คู่, อาหารแมว 1 กระปุก และเครื่องดื่มเย็น 1 แก้ว ไม่จำกัด",
+       "en": "Includes 1 pair of socks, 1 cat food, and 1 cold drink, unlimited time",
+       "zh": "包含1双袜子、1罐猫粮和1杯冷饮，不限时间"
+      },
+      "price": 200,
+      "n": 2,
+      "ids": [
+       "L7",
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ค่าเข้าห้องแมว (1 ชั่วโมง)",
+       "en": "Cat Room Entry (1 Hour)",
+       "zh": "猫咪体验馆门票（1小时）"
+      },
+      "note": {
+       "th": "รวมเครื่องดื่ม 1 แก้ว, อาหารแมว 1 กระปุก และถุงเท้า 1 คู่",
+       "en": "Includes 1 drink, 1 container of cat food, and 1 pair of socks",
+       "zh": "包含1杯饮品、1罐猫粮和1双袜子"
       },
       "price": 250,
       "n": 5,
       "ids": [
-       "L2",
-       "L4",
-       "L6",
        "L1",
-       "L3"
+       "L2",
+       "L3",
+       "L4",
+       "L5"
       ],
       "rv": true
      }
@@ -168891,6 +169030,16 @@
    "fetchedAt": "2026-12-05T04:30:00.985Z",
    "posts": [
     {
+     "title": "พาไปให้อาหารยีราฟที่ safari park🦒",
+     "likes": 66,
+     "date": "2022-07-24",
+     "link": "https://www.lemon8-app.com/@faearn.fern/7124021175012917761?region=th",
+     "source": "Lemon8 · ferntncp",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7124021175012917761&index=0&sign=1beb42402728ab39380f9f4360ad3582",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "งบ 3XX.- ตะลุย Safari Park ใกล้ชิดน้องยีราฟ!🦒💖",
      "likes": 64,
      "date": "2025-05-15",
@@ -168935,29 +169084,17 @@
      "tag": 1
     },
     {
-     "title": "Safari Park 🦒 @Kanchanaburi",
-     "likes": 12,
-     "date": "2026-07-22",
-     "link": "https://www.lemon8-app.com/@jr.ffon/7665196480713523713?region=th",
-     "source": "Lemon8 · เจอาร์เอง",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7665196480713523713&index=0&sign=471e133f573ed2e9f09f715cf7fc2559",
+     "title": "กาญจนบุรี ถ่ายรูปกับยีราฟ",
+     "likes": 20,
+     "date": "2025-01-27",
+     "link": "https://www.lemon8-app.com/@botamtidcheevitpeebah/7464558243323412993?region=th",
+     "source": "Lemon8 · boboabeargirl",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7464558243323412993&index=0&sign=a7a46f45f8ff1153aa473abe6d1cfe41",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIV96fEAUg8tD3AQA8lEEvCchBYFI6fkqgKZAD~tplv-sdweummd6v-text-logo-v1:QGpyLmZmb24=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=Oh3bSOECw26r4x4dxgXmpFrNAZU%3D",
-     "tag": 1
-    },
-    {
-     "title": "📍 Safari Park Kanchanaburi",
-     "likes": 12,
-     "date": "2026-07-31",
-     "link": "https://www.lemon8-app.com/@unchisofaa/7668503589232345607?region=th",
-     "source": "Lemon8 · unchisofaa’s",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7668503589232345607&index=0&sign=fd3ba019bb6aadf8f18508dccc74a6af",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oUfq5CtD9eDbCYkEtAFCFIAQB4AdQgCnA6AUnE~tplv-sdweummd6v-text-logo-v1:QHVuY2hpc29mYWE=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=pGEHaLt1KtMCPRvJkaRSE3%2BfM8s%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 17,
+   "reviewCount": 20,
    "districtEn": "Bo Phloi",
    "district": "บ่อพลอย",
    "nameEn": true,
@@ -168967,20 +169104,20 @@
       "who": {
        "th": "เด็ก (คนไทย)",
        "en": "Child (Thai)",
-       "zh": "儿童 (泰国人)"
+       "zh": "儿童（泰国人）"
       },
       "note": {
-       "th": "สูง 90-110 ซม.",
+       "th": "ความสูง 90-110 ซม.",
        "en": "Height 90-110 cm",
-       "zh": "身高 90-110 厘米"
+       "zh": "身高90-110厘米"
       },
       "price": 100,
       "n": 4,
       "ids": [
-       "L1",
        "L2",
-       "L4",
-       "L5"
+       "L3",
+       "L5",
+       "L6"
       ],
       "rv": true
      },
@@ -168988,42 +169125,62 @@
       "who": {
        "th": "ผู้ใหญ่ (คนไทย)",
        "en": "Adult (Thai)",
-       "zh": "成人 (泰国人)"
+       "zh": "成人（泰国人）"
       },
       "price": 200,
       "n": 4,
       "ids": [
-       "L1",
+       "L2",
        "L4",
        "L5",
+       "L6"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "เด็ก (ชาวต่างชาติ)",
+       "en": "Child (Foreigner)",
+       "zh": "儿童（外籍人士）"
+      },
+      "price": 350,
+      "n": 2,
+      "ids": [
+       "L2",
        "L3"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "เด็ก (ต่างชาติ)",
-       "en": "Child (Foreigner)",
-       "zh": "儿童 (外国人)"
+       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
+       "en": "Adult (Foreigner)",
+       "zh": "成人（外籍人士）"
       },
-      "price": 350,
-      "n": 2,
+      "price": 550,
+      "n": 1,
       "ids": [
-       "L1",
        "L2"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (ต่างชาติ)",
-       "en": "Adult (Foreigner)",
-       "zh": "成人 (外国人)"
+       "th": "กิจกรรมรถจิ๊ปไพรเวท ตะลุยแดนยีราฟ (เพิ่มเติม)",
+       "en": "Private Jeep Giraffe Safari Activity (Add-on)",
+       "zh": "吉普车私人长颈鹿探险活动（额外）"
       },
-      "price": 550,
-      "n": 1,
+      "note": {
+       "th": "เพิ่มจากค่าเข้า รอบละ 30 นาที รวมอาหารยีราฟ 1 ชุด",
+       "en": "Additional cost, 30 mins session, includes 1 set of giraffe food",
+       "zh": "在门票基础上加收，每场30分钟，包含1套长颈鹿食物"
+      },
+      "price": 1000,
+      "n": 3,
       "ids": [
-       "L1"
+       "L4",
+       "L6",
+       "L3"
       ],
       "rv": true
      }
@@ -170362,17 +170519,17 @@
      "tag": 1
     },
     {
-     "title": "หมู่บ้านช้างพัทยา 🐘",
-     "likes": 0,
-     "date": "2026-09-21",
-     "link": "https://www.lemon8-app.com/@falangfang55/7688026417962959368?region=th",
-     "source": "Lemon8 · Falangfang",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7688026417962959368&index=0&sign=0b5875cb006d3b74f5624230e017865e",
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-i-sdweummd6v-sg/72875571f25d4f9f9370e82dacc9d566~tplv-sdweummd6v-text-logo-v1:QGZhbGFuZ2Zhbmc1NQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=2Ic4D2PYBdXb9yaBQUB5zM8jVW4%3D",
+     "title": "มาหาต้าวแสบบปลาวาฬ 🥰🐘 #ปลาวาฬช้างน้อย #ช้าง #หมู่บ้านช้างพัทยา",
+     "likes": 2,
+     "date": "2026-02-20",
+     "link": "https://www.lemon8-app.com/@kookkig_/7608845810827887124?region=th",
+     "source": "Lemon8 · กุ๊ก กิ๊ก",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7608845810827887124&index=0&sign=c088ac92b4d9dfe065b52ed74ec48fc8",
+     "ck": 1,
      "tag": 1
     }
    ],
-   "reviewCount": 6,
+   "reviewCount": 8,
    "districtEn": "Bang Lamung",
    "district": "บางละมุง",
    "entry": {
@@ -177339,7 +177496,76 @@
    "summary": {},
    "fetchedAt": "2026-12-06T03:55:38.233Z",
    "districtEn": "Sai Yok",
-   "district": "ไทรโยค"
+   "district": "ไทรโยค",
+   "posts": [
+    {
+     "title": "นั่งรถไฟเที่ยวเส้นทางรถไฟสายมรณะ ด้วยงบ 70 บาท!!!!",
+     "likes": 93,
+     "date": "2023-12-13",
+     "link": "https://www.lemon8-app.com/@tan.pizzazz/7311896297332687361?region=th",
+     "source": "Lemon8 · How i Go?",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7311896297332687361&index=0&sign=55397962dea8d315fd93d00fe34499db",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "🚂 • ครั้งแรกที่ได้มาเที่ยว ถ้ำกระแซ หรือ รถไฟสายมรณะ •",
+     "likes": 76,
+     "date": "2022-08-02",
+     "link": "https://www.lemon8-app.com/@meaw.catwalkforshopping/7127248019002524161?region=th",
+     "source": "Lemon8 · Meaw Catwalk",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7127248019002524161&index=0&sign=acf1a28d9e4b172ca4466bb3ba24cf9d",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "เที่ยวเมืองกาญจน์",
+     "likes": 72,
+     "date": "2024-02-13",
+     "link": "https://www.lemon8-app.com/@hallnamonapat/7334973511850525185?region=th",
+     "source": "Lemon8 · Hall",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7334973511850525185&index=0&sign=99d4561eb9c1df2b71be0b98526a4939",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "มากาญจนบุรีห้ามพลาด 🛤🌳",
+     "likes": 68,
+     "date": "2022-08-31",
+     "link": "https://www.lemon8-app.com/@wiphamiew/7137904486235914753?region=th",
+     "source": "Lemon8 · Mie.eew",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7137904486235914753&index=0&sign=bc062544186644f7656bf6940029213f",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ทางรถไฟสายมรณะ ที่เดินเที่ยวแปปเดียว ก็หวาดเสียวได้!🫣",
+     "likes": 53,
+     "date": "2023-08-16",
+     "link": "https://www.lemon8-app.com/@pairployd/7267853142040035841?region=th",
+     "source": "Lemon8 · PairployD",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7267853142040035841&index=0&sign=2630943d3eea070f4262dda9fed060a5",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ถ้ำกระแซ-กาญจนบุรี",
+     "likes": 31,
+     "date": "2024-01-05",
+     "link": "https://www.lemon8-app.com/@iamkeemimnotcream/7320619305656271361?region=th",
+     "source": "Lemon8 · Keemtippa",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7320619305656271361&index=0&sign=babd4527d108812903a1992d2c63f20e",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 44,
+   "hours": "Mo-Su 08:00-18:00",
+   "hoursSrc": "review1",
+   "entry": {
+    "free": true,
+    "src": "review1"
+   }
   },
   {
    "id": "osm-n4405304989",
@@ -232652,102 +232878,46 @@
      {
       "who": {
        "th": "ค่าเข้าอุทยาน",
-       "en": "Park Entrance Fee",
+       "en": "Park entry fee",
        "zh": "公园门票"
       },
       "price": 20,
       "n": 2,
       "ids": [
        "L2",
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ค่ากางเต็นท์ (ต่อคน)",
-       "en": "Camping Fee (per person)",
-       "zh": "露营费（每人）"
-      },
-      "price": 30,
-      "n": 4,
-      "ids": [
-       "L1",
-       "L2",
-       "L4",
        "L6"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน - เด็ก (ชาวไทย)",
-       "en": "Koh Jan Snorkeling Package - Thai Child",
-       "zh": "詹岛潜水套餐 - 泰国儿童"
+       "th": "ค่าเข้าอุทยาน",
+       "en": "Park entry fee",
+       "zh": "公园门票"
       },
-      "note": {
-       "th": "รวมอุปกรณ์และข้าวกล่อง",
-       "en": "Includes equipment and lunch box",
-       "zh": "含装备及便当"
-      },
-      "price": 700,
-      "n": 1,
+      "price": 30,
+      "n": 4,
       "ids": [
-       "L4"
+       "L6",
+       "L1",
+       "L2",
+       "L5"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน - ผู้ใหญ่ (ชาวไทย)",
-       "en": "Koh Jan Snorkeling Package - Thai Adult",
-       "zh": "詹岛潜水套餐 - 泰国成人"
+       "th": "ค่ากางเต็นท์ (ต่อคน/คืน)",
+       "en": "Tent camping fee (per person/night)",
+       "zh": "露营费（每人每晚）"
       },
-      "note": {
-       "th": "รวมอุปกรณ์และข้าวกล่อง",
-       "en": "Includes equipment and lunch box",
-       "zh": "含装备及便当"
-      },
-      "price": 800,
-      "n": 1,
+      "price": 30,
+      "n": 4,
       "ids": [
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน - เด็ก (ต่างชาติ)",
-       "en": "Koh Jan Snorkeling Package - Foreigner Child",
-       "zh": "詹岛潜水套餐 - 外籍儿童"
-      },
-      "note": {
-       "th": "รวมอุปกรณ์และข้าวกล่อง",
-       "en": "Includes equipment and lunch box",
-       "zh": "含装备及便当"
-      },
-      "price": 900,
-      "n": 1,
-      "ids": [
-       "L4"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "แพ็กเกจดำน้ำเกาะจาน - ผู้ใหญ่ (ต่างชาติ)",
-       "en": "Koh Jan Snorkeling Package - Foreigner Adult",
-       "zh": "詹岛潜水套餐 - 外籍成人"
-      },
-      "note": {
-       "th": "รวมอุปกรณ์และข้าวกล่อง",
-       "en": "Includes equipment and lunch box",
-       "zh": "含装备及便当"
-      },
-      "price": 1000,
-      "n": 1,
-      "ids": [
-       "L4"
+       "L1",
+       "L2",
+       "L5",
+       "L6"
       ],
       "rv": true
      }
@@ -260250,7 +260420,30 @@
    "summary": {},
    "fetchedAt": "2026-11-30T04:38:50.215Z",
    "districtEn": "Mueang Chiang Rai",
-   "district": "เมืองเชียงราย"
+   "district": "เมืองเชียงราย",
+   "posts": [
+    {
+     "title": "💦⛰️ EP.5 เที่ยวดอยขุนตาล ลุยน้ำตกตาดเหมย กันไหม",
+     "likes": 11,
+     "date": "2024-09-15",
+     "link": "https://www.lemon8-app.com/@pawineechuem/7414758326229172752?region=th",
+     "source": "Lemon8 · 4handtogether",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7414758326229172752&index=0&sign=be88c195468b488d3e3717704a6f79fb",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "น้ำตกตาดเหมย 🏞️✨",
+     "likes": 5,
+     "date": "2026-05-07",
+     "link": "https://www.lemon8-app.com/@grandpahotel_lamphun/7636970535586398737?region=th",
+     "source": "Lemon8 · grandpahotel lamphun",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7636970535586398737&index=0&sign=d48d14556ab7e2086ba7309c80c898c4",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 2
   },
   {
    "id": "osm-w555866978",
@@ -263180,6 +263373,16 @@
      "tag": 1
     },
     {
+     "title": "One day trip กับพิกัดเดินป่าลับที่ยังไม่แมส",
+     "likes": 11,
+     "date": "2026-06-30",
+     "link": "https://www.lemon8-app.com/@morakotttt/7657152358828442119?region=th",
+     "source": "Lemon8 · Morakotttt",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7657152358828442119&index=0&sign=7f327855d539bb942a9709167f64c723",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "ชวนไปฮีลใจที่ถ้ำธารลอดน้อย",
      "likes": 9,
      "date": "2025-01-03",
@@ -263211,76 +263414,66 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ogBtBigdEhqAgt9nICnAzQiAQZ7pPBfzzzE25e~tplv-sdweummd6v-text-logo-v1:QGF6aWFfbWV0aWth:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798956000&x-signature=FNlZfAfm1PfOwd%2F5XgLlmImEcCs%3D",
      "tag": 1
-    },
-    {
-     "title": "ถ้ำธารลอดน้อย-ถ้ำธารลอดใหญ่ เส้นทางศึกษาธรรมชาติ 🌷",
-     "likes": 4,
-     "date": "2024-10-05",
-     "link": "https://www.lemon8-app.com/@niinewkaana/7422306936093262337?region=th",
-     "source": "Lemon8 · NiinEw Kaana",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7422306936093262337&index=0&sign=a8d24e4bd4f20f146b7277e4abc80a93",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oYCGADqISAFqDNff7A3CrgOrqAbBAJqvEQkEAf~tplv-sdweummd6v-text-logo-v1:QG5paW5ld2thYW5h:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797336000&x-signature=FZ%2BDkSjnT7s7DPfUuqAZptbaDrs%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 19,
+   "reviewCount": 21,
    "districtEn": "Si Sawat",
    "district": "ศรีสวัสดิ์",
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (ชาวไทย)",
-       "en": "Child (Thai)",
-       "zh": "儿童（泰国人）"
+       "th": "ชาวไทย (เด็ก)",
+       "en": "Thai Citizen (Child)",
+       "zh": "泰国公民（儿童）"
       },
       "price": 20,
       "n": 1,
       "ids": [
-       "L5"
+       "L6"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (ชาวไทย)",
-       "en": "Adult (Thai)",
-       "zh": "成人（泰国人）"
+       "th": "ชาวไทย (ผู้ใหญ่)",
+       "en": "Thai Citizen (Adult)",
+       "zh": "泰国公民（成人）"
       },
       "price": 40,
-      "n": 3,
+      "n": 4,
       "ids": [
        "L1",
        "L2",
-       "L5"
+       "L3",
+       "L6"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "เด็ก (ชาวต่างชาติ)",
-       "en": "Child (Foreigner)",
-       "zh": "儿童（外籍）"
+       "th": "ชาวต่างชาติ (เด็ก)",
+       "en": "Foreigner (Child)",
+       "zh": "外籍人士（儿童）"
       },
       "price": 100,
       "n": 2,
       "ids": [
-       "L5",
+       "L6",
        "L1"
       ],
       "rv": true
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
-       "en": "Adult (Foreigner)",
-       "zh": "成人（外籍）"
+       "th": "ชาวต่างชาติ (ผู้ใหญ่)",
+       "en": "Foreigner (Adult)",
+       "zh": "外籍人士（成人）"
       },
       "price": 200,
       "n": 1,
       "ids": [
-       "L5"
+       "L6"
       ],
       "rv": true
      }
@@ -263509,43 +263702,9 @@
      "tag": 1
     }
    ],
-   "reviewCount": 16,
+   "reviewCount": 17,
    "districtEn": "Thong Pha Phum",
-   "district": "ทองผาภูมิ",
-   "entry": {
-    "tiers": [
-     {
-      "who": {
-       "th": "ค่ากางเต็นท์ (ต่อคน/คืน)",
-       "en": "Camping fee (per person/night)",
-       "zh": "露营费（每人每晚）"
-      },
-      "price": 30,
-      "n": 2,
-      "ids": [
-       "L4",
-       "L5"
-      ],
-      "rv": true
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (ชาวไทย)",
-       "en": "Adult (Thai)",
-       "zh": "成人（泰国人）"
-      },
-      "price": 40,
-      "n": 3,
-      "ids": [
-       "L4",
-       "L5",
-       "L3"
-      ],
-      "rv": true
-     }
-    ],
-    "src": "review"
-   }
+   "district": "ทองผาภูมิ"
   },
   {
    "id": "osm-n14302230570",
@@ -266110,7 +266269,60 @@
    "summary": {},
    "fetchedAt": "2026-11-23T04:06:15.559Z",
    "districtEn": "Muak Lek",
-   "district": "มวกเหล็ก"
+   "district": "มวกเหล็ก",
+   "posts": [
+    {
+     "title": "น้ำตกริมธาร อ.มวกเหล็ก จ.สระบุรี",
+     "likes": 42,
+     "date": "2023-06-21",
+     "link": "https://www.lemon8-app.com/@travel_together.th/7246964981625782786?region=th",
+     "source": "Lemon8 · Bobo.go",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7246964981625782786&index=0&sign=787a586d55458794dd863dcecbca966a",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "น้ำตกริมธาร🌿🪵🌊⛰️🥰✨",
+     "likes": 29,
+     "date": "2025-01-23",
+     "link": "https://www.lemon8-app.com/@puy_240332/7463013479831945746?region=th",
+     "source": "Lemon8 · ใจแลกใจ💚",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7463013479831945746&index=0&sign=4f9e7006a594762b3dc428df45ad957a",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "น้ำตกสวยๆใกล้กรุงเทพฯ 💦",
+     "likes": 28,
+     "date": "2024-04-15",
+     "link": "https://www.lemon8-app.com/@shereenshamar/7358049113365086737?region=th",
+     "source": "Lemon8 · Shereen.baking",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7358049113365086737&index=0&sign=8976894033dbdac46e6a40cd671ba348",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "มวกเหล็ก สระบุรี",
+     "likes": 3,
+     "date": "2025-01-31",
+     "link": "https://www.lemon8-app.com/@ffv0nn_/7466084115055280647?region=th",
+     "source": "Lemon8 · Fonnn",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7466084115055280647&index=0&sign=1d598f8b55df3a278d98b246a37291c8",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "น้ำตกริมธาร อ.มวกเหล็ก",
+     "likes": 3,
+     "date": "2025-05-23",
+     "link": "https://www.lemon8-app.com/@ae_deenee/7507531339504108040?region=th",
+     "source": "Lemon8 · 🦋Ae DeeNee🌿",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7507531339504108040&index=0&sign=bfdc955ca5d6e78cc7e1c90269a00a42",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 5
   },
   {
    "id": "osm-n5447899121",
@@ -286413,6 +286625,16 @@
      "tag": 1
     },
     {
+     "title": "เป้าหมายของนักเดินป่า ต้องไป เขาช้างเผือก",
+     "likes": 84,
+     "date": "2023-03-17",
+     "link": "https://www.lemon8-app.com/@walee_eatandwalktour/7211370334690296322?region=th",
+     "source": "Lemon8 · WALEE TRAVELER",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7211370334690296322&index=0&sign=0f9ac8b3ff1fb906612b9989dbb5519a",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "เขาช้างเผือก 2 วัน 1 คืน",
      "likes": 71,
      "date": "2023-12-25",
@@ -286422,20 +286644,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oQlAQiTvsCvIZEFt7BJQklmAAi97gefEaEIDEq~tplv-sdweummd6v-text-logo-v1:QGthZXN1ZGEyNQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797940800&x-signature=%2FeSMwZWpUJ%2FFCP7zsdK9UJaeD28%3D",
      "tag": 1
-    },
-    {
-     "title": "เขาช้างเผือก…บอกเลยว่าไหม้!",
-     "likes": 69,
-     "date": "2024-01-16",
-     "link": "https://www.lemon8-app.com/@patriciafootprints/7324673285592023554?region=th",
-     "source": "Lemon8 · Patricia",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7324673285592023554&index=0&sign=1e701716db44f8c4cf22f02c9d74bf19",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8GZAgKdgEBTOQIJreb37ntDf9eIOApgANJALL~tplv-sdweummd6v-text-logo-v1:QHBhdHJpY2lhZm9vdHByaW50cw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797940800&x-signature=3KEZ1RjQNWsfIjpCGr6QWq%2Bxm6o%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 35,
+   "reviewCount": 52,
    "districtEn": "Thong Pha Phum",
    "district": "ทองผาภูมิ"
   },
@@ -286521,7 +286732,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 52,
+   "reviewCount": 57,
    "districtEn": "Mueang Kanchanaburi",
    "district": "เมืองกาญจนบุรี",
    "entry": {
