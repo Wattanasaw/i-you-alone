@@ -449,53 +449,32 @@
   "hours": "Mo-Su 11:00-16:00",
   "hoursSrc": "review",
   "menuPrice": {
-   "min": 140,
+   "min": 200,
    "max": 200,
    "items": [
     {
      "name": {
-      "th": "Black sesame matcha latte",
-      "en": "Black sesame matcha latte"
-     },
-     "price": 140
-    },
-    {
-     "name": {
-      "th": "Crème Nuage Thai Tea",
-      "en": "Crème Nuage Thai Tea"
-     },
-     "price": 140
-    },
-    {
-     "name": {
-      "th": "Loaded skillet egg",
-      "en": "Loaded skillet egg"
+      "th": "ไข่กระทะ",
+      "en": "Loaded Skillet Egg"
      },
      "price": 200
     },
     {
      "name": {
-      "th": "Chocolate lava affogato",
-      "en": "Chocolate lava affogato"
+      "th": "ช็อกโกแลตลาวาอัฟโฟกาโต",
+      "en": "Chocolate Lava Affogato"
      },
      "price": 200
     },
     {
      "name": {
-      "th": "Butter honey toast",
-      "en": "Butter honey toast"
-     },
-     "price": 200
-    },
-    {
-     "name": {
-      "th": "Pridiyathorn Set",
-      "en": "Pridiyathorn Set"
+      "th": "บัตเตอร์ฮันนี่โทสต์",
+      "en": "Butter Honey Toast"
      },
      "price": 200
     }
    ],
-   "src": "review"
+   "src": "review1"
   }
  },
  {
@@ -1268,9 +1247,7 @@
   ],
   "fetchedAt": "2026-12-07T05:43:19.950Z",
   "districtEn": "Mueang Chiang Mai",
-  "district": "เมืองเชียงใหม่",
-  "hours": "Mo-Su 09:00-17:30",
-  "hoursSrc": "review"
+  "district": "เมืองเชียงใหม่"
  },
  {
   "id": "l8-22535865297780909",
@@ -1862,44 +1839,7 @@
   ],
   "fetchedAt": "2026-12-07T05:43:21.031Z",
   "districtEn": "Vadhana",
-  "district": "วัฒนา",
-  "hours": "Su-Th 09:00-21:00; Fr-Sa 09:00-00:00",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 80,
-   "max": 350,
-   "items": [
-    {
-     "name": {
-      "th": "Cookie (3 pcs)",
-      "en": "Cookie (3 pcs)"
-     },
-     "price": 80
-    },
-    {
-     "name": {
-      "th": "The Matcha Flight",
-      "en": "The Matcha Flight"
-     },
-     "price": 350
-    },
-    {
-     "name": {
-      "th": "Matcha Mimosa",
-      "en": "Matcha Mimosa"
-     },
-     "price": 350
-    },
-    {
-     "name": {
-      "th": "Cheesecake",
-      "en": "Cheesecake"
-     },
-     "price": 350
-    }
-   ],
-   "src": "review"
-  }
+  "district": "วัฒนา"
  },
  {
   "id": "l8-22535796492038741",
@@ -2305,7 +2245,7 @@
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.130Z",
-  "reviewCount": 80,
+  "reviewCount": 84,
   "districtEn": "Mae Rim",
   "district": "แม่ริม",
   "hours": "Mo-Su 09:00-18:00",
@@ -6479,6 +6419,16 @@
     "tag": 1
    },
    {
+    "title": "Butter Bakery",
+    "likes": 459,
+    "date": "2025-02-21",
+    "link": "https://www.lemon8-app.com/@kankittiya.y/7473860871375913490?region=th",
+    "source": "Lemon8 · Baitoey",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7473860871375913490&index=0&sign=6bb2fb7326c3127d8b55c5d2031b6c1a",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "🥐Butter Bakery คาเฟ่ที่แสงสวยมากกก🥐",
     "likes": 323,
     "date": "2025-03-27",
@@ -6488,25 +6438,63 @@
     "ck": 1,
     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okiikAFzeELABOTAi9aUD2ICQylPI7aAeL9gEB~tplv-sdweummd6v-text-logo-v1:QHBhcGxveTc1:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=BkRWWtd1SrwhLLpdn%2FCPxBS82FE%3D",
     "tag": 1
-   },
-   {
-    "title": "Butter bakery คาเฟ่ที่เหมือนอยู่เกาหลี 🥐🍞",
-    "likes": 307,
-    "date": "2025-06-25",
-    "link": "https://www.lemon8-app.com/@pprrwww/7519908881355588112?region=th",
-    "source": "Lemon8 · Pprrww ⋆.𐙚 ̊",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7519908881355588112&index=0&sign=ca1b877cb7e90547ccf3c5ae740f0810",
-    "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ogABOmohAMt2E1l9FBECrIQD4gfUXAMCEqfP2w~tplv-sdweummd6v-text-logo-v1:QHBwcnJ3d3c=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=7vo5SVnk2Y57hJlbtcNVr8v3xF4%3D",
-    "tag": 1
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.459Z",
-  "reviewCount": 55,
+  "reviewCount": 67,
   "districtEn": "Khlong Toei",
   "district": "คลองเตย",
-  "hours": "Mo-Su 08:00-17:00",
-  "hoursSrc": "review"
+  "hours": "Mo-Su 07:00-17:00",
+  "hoursSrc": "review",
+  "menuPrice": {
+   "min": 70,
+   "max": 100,
+   "items": [
+    {
+     "name": {
+      "th": "คัสตาร์ดบัน",
+      "en": "Custard bun"
+     },
+     "price": 60
+    },
+    {
+     "name": {
+      "th": "ชิโอะปัง",
+      "en": "Shio pan"
+     },
+     "price": 70
+    },
+    {
+     "name": {
+      "th": "อเมริกาโน่เย็น",
+      "en": "Iced Americano"
+     },
+     "price": 80
+    },
+    {
+     "name": {
+      "th": "ลาเต้เย็น",
+      "en": "Iced latte"
+     },
+     "price": 90
+    },
+    {
+     "name": {
+      "th": "เรดเวลเวทครีมชีส",
+      "en": "Red velvet cream cheese"
+     },
+     "price": 95
+    },
+    {
+     "name": {
+      "th": "มัทฉะลาเต้",
+      "en": "Matcha latte"
+     },
+     "price": 100
+    }
+   ],
+   "src": "review"
+  }
  },
  {
   "id": "l8-22535865204520492",
@@ -10069,10 +10057,10 @@
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.453Z",
-  "reviewCount": 47,
+  "reviewCount": 50,
   "districtEn": "Mueang Kanchanaburi",
   "district": "เมืองกาญจนบุรี",
-  "hours": "Mo-Su 09:00-19:00; We off",
+  "hours": "Mo-Tu 09:00-19:00; Th-Su 09:00-19:00",
   "hoursSrc": "review"
  },
  {
@@ -10556,6 +10544,16 @@
     "tag": 1
    },
    {
+    "title": "📍มัดรวมตลาดนัดมือสองรอบกรุงเทพ🤩",
+    "likes": 3610,
+    "date": "2024-08-06",
+    "link": "https://www.lemon8-app.com/@prohubpromotion/7399920579731816977?region=th",
+    "source": "Lemon8 · Prohubpromotion",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7399920579731816977&index=0&sign=9bf6224fdca2f919ef6b90425bc43112",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "พาส่องแหล่งรวมเสื้อผ้ามือสอง! กำตังค์ไป 100 บาท ยังมีทอน",
     "likes": 3337,
     "date": "2022-03-28",
@@ -10589,30 +10587,18 @@
     "tag": 1
    },
    {
-    "title": "ตลาดราคาถูกทำไมเราหมดเป็นพันว้า 😮‍💨💸 #เดมิ #ตลาดปัฐวิกรณ์",
-    "likes": 1030,
-    "date": "2025-08-21",
-    "link": "https://www.lemon8-app.com/@demiumiu_/7540998384481878535?region=th",
-    "source": "Lemon8 · เดมิ ෆ",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7540998384481878535&index=0&sign=fd09ee38eef1865ea5db2d7f6512385c",
+    "title": "ปัฐวิกรณ์2024☀️🔥",
+    "likes": 1031,
+    "date": "2024-03-12",
+    "link": "https://www.lemon8-app.com/@icandoitalone.eiei/7345339103304958465?region=th",
+    "source": "Lemon8 · Panlemon🍅",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7345339103304958465&index=0&sign=8d1de8c31e4d2d227954576a92551666",
     "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-i-sdweummd6v-sg/da206be287a54f10805c449e044cb891~tplv-sdweummd6v-text-logo-v1:QGRlbWl1bWl1Xw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=zW6mX%2FVLJsRcPPtHpCD958cJd4U%3D",
-    "tag": 1
-   },
-   {
-    "title": "✨ส่องตลาดปัฐวิกรณ์| The biggest flea market in Bangkok",
-    "likes": 1011,
-    "date": "2025-02-07",
-    "link": "https://www.lemon8-app.com/@juliesmoment/7468606476261556753?region=th",
-    "source": "Lemon8 · Julie 🪷",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7468606476261556753&index=0&sign=436b8842af253a5b166d22a86d45c570",
-    "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oUnnVtLdAEA6AtiwgEFBp0UDlfetyudEB9CClI~tplv-sdweummd6v-text-logo-v1:QGp1bGllc21vbWVudA==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=N6eZqA1fJNy5jYHsN5rVsPk%2FshU%3D",
     "tag": 1
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.408Z",
-  "reviewCount": 58,
+  "reviewCount": 72,
   "districtEn": "Bueng Kum",
   "district": "บึงกุ่ม",
   "entry": {
@@ -11550,21 +11536,22 @@
      "who": {
       "th": "ค่าเข้า (ไม่จำกัดเวลา)",
       "en": "Entry Fee (No time limit)",
-      "zh": "入场费（不限时间）"
+      "zh": "入场费（不限时）"
      },
      "note": {
-      "th": "ไม่รวมเครื่องดื่ม/อาหาร รวมถุงเท้าและสายรัดข้อมือ เข้า-ออกได้ตลอดวัน",
-      "en": "Excludes food/drinks; includes socks and wristband; all-day access",
-      "zh": "不含餐饮，包含袜子及手环，全天可多次进出"
+      "th": "รวมถุงเท้า ไม่รวมอาหารและเครื่องดื่ม",
+      "en": "Includes socks, excludes food and drinks",
+      "zh": "含袜子，不含餐饮"
      },
      "price": 250,
-     "n": 5,
+     "n": 6,
      "ids": [
       "L1",
       "L2",
-      "L4",
+      "L3",
       "L5",
-      "L6"
+      "L6",
+      "L7"
      ],
      "rv": true
     }
@@ -11577,15 +11564,15 @@
    "items": [
     {
      "name": {
-      "th": "ขนมให้น้องหมา",
-      "en": "Dog Snack"
+      "th": "ขนมหมา / ขนมแมว",
+      "en": "Dog / Cat Snacks"
      },
      "price": 50
     },
     {
      "name": {
-      "th": "Lemon Homemade",
-      "en": "Lemon Homemade"
+      "th": "เลมอนโฮมเมด",
+      "en": "Homemade Lemonade"
      },
      "price": 109
     }
@@ -14137,7 +14124,11 @@
   ],
   "fetchedAt": "2026-12-07T05:43:21.609Z",
   "districtEn": "Mueang Chiang Mai",
-  "district": "เมืองเชียงใหม่"
+  "district": "เมืองเชียงใหม่",
+  "entry": {
+   "free": true,
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535865214994326",
@@ -14872,9 +14863,7 @@
   "fetchedAt": "2026-12-07T05:43:21.065Z",
   "reviewCount": 10,
   "districtEn": "Pak Chong",
-  "district": "ปากช่อง",
-  "hours": "Mo-Fr 09:00-18:00; Sa-Su 08:00-18:00",
-  "hoursSrc": "review1"
+  "district": "ปากช่อง"
  },
  {
   "id": "l8-22535797279806510",
@@ -16595,30 +16584,28 @@
     "tag": 1
    },
    {
-    "title": "อ่างเก็บน้ำบางพระ 🌻🌥️",
-    "likes": 319,
-    "date": "2025-04-06",
-    "link": "https://www.lemon8-app.com/@pipo_pink/7490070256623321607?region=th",
-    "source": "Lemon8 · Pipo Pink",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7490070256623321607&index=0&sign=5abad331379cff8af2aa4177c19151d3",
+    "title": "Workshop✨ ริมน้ำ📍ศรีราชา ชลบุรี",
+    "likes": 521,
+    "date": "2025-07-07",
+    "link": "https://www.lemon8-app.com/@evesjss/7524218393038242321?region=th",
+    "source": "Lemon8 · eve.js",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7524218393038242321&index=0&sign=e9902f40eea286b43e74759c3597b1a6",
     "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o4ywRA6e2InE2UwP8DEAMZBzAcXiiBbICgOTEf~tplv-sdweummd6v-text-logo-v1:QHBpcG9fcGluaw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=%2BVeXZakGaGVmcX9fKADqtgPThos%3D",
     "tag": 1
    },
    {
-    "title": "บางพระหน้าฝนที่คิดถึงกลับมาแล้ว!! มาถ่ายรูปกันทุกคน 🌿💚",
-    "likes": 252,
-    "date": "2025-06-01",
-    "link": "https://www.lemon8-app.com/@raochobpapthai/7511016937305178625?region=th",
-    "source": "Lemon8 · Raochobpapthai",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7511016937305178625&index=0&sign=fc2824d3f91cc327d7522dbc199c2b03",
+    "title": "โลเคชั่นสวยๆ ใกล้กรุงเทพ : อ่างเก็บน้ำบางพระ✨📸🌳",
+    "likes": 426,
+    "date": "2023-08-15",
+    "link": "https://www.lemon8-app.com/@nnmontra/7267502708867842562?region=th",
+    "source": "Lemon8 · nnmontra🌙",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7267502708867842562&index=0&sign=ae844a8bcd9ad717d547ff7d1188fd31",
     "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oID2GIA9QrgAkL2MgJxAnQLAOesefGePg0TBzB~tplv-sdweummd6v-text-logo-v1:QHJhb2Nob2JwYXB0aGFp:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1797681600&x-signature=nFJwMNXMnODYiSgTyfSG41TwIYc%3D",
     "tag": 1
    }
   ],
   "fetchedAt": "2026-12-07T05:43:20.862Z",
-  "reviewCount": 46,
+  "reviewCount": 63,
   "districtEn": "Si Racha",
   "district": "ศรีราชา",
   "hours": "Mo-Fr 06:00-09:00, 16:00-19:00; Sa-Su 06:00-19:00",
@@ -16845,14 +16832,14 @@
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.349Z",
-  "reviewCount": 59,
+  "reviewCount": 72,
   "district": "ลำลูกกา",
   "entry": {
    "free": true,
    "src": "review1"
   },
-  "hours": "08:00-17:00",
-  "hoursSrc": "typical"
+  "hours": "Mo-Su 07:00-18:00",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-21568226260010816",
@@ -16976,6 +16963,16 @@
     "tag": 1
    },
    {
+    "title": "Hi-tea ☕️",
+    "likes": 35,
+    "date": "2025-08-24",
+    "link": "https://www.lemon8-app.com/@shaaa_aishaaa/7542038250123215377?region=th",
+    "source": "Lemon8 · 𝓢𝓱𝓪𝓪 𝓪𝓲𝓼𝓱𝓪𝓪 𐙚 ̊.",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7542038250123215377&index=0&sign=510cd189224c47d5cdc88c2766a8bb6c",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "คาเฟ่อเมซอนสาขาใหญ่ใจกลางอารีย์ ที่ไม่ได้มีแค่กาแฟ ☕️🍫✨",
     "likes": 27,
     "date": "2026-08-23",
@@ -16996,74 +16993,12 @@
     "ck": 1,
     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMqMBm0bQAjmCQl9IIAkUBEkAtFJDUfHeg2DZE~tplv-sdweummd6v-text-logo-v1:QGFsaXouaG9tZQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=DHek3puX%2BPFkcEmu9Y8Onb4k4mo%3D",
     "tag": 1
-   },
-   {
-    "title": "New café amazon Flagship Store อารีย์ ✨✅",
-    "likes": 16,
-    "date": "2026-03-25",
-    "link": "https://www.lemon8-app.com/@panunpanun236/7621186781228909074?region=th",
-    "source": "Lemon8 · PanunPanun",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7621186781228909074&index=0&sign=39c3e7e834e217d78f32c3ed7803ed87",
-    "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oEfTChbD7qDh6DNEj5FQYEABD0AXIAEqenAoeJ~tplv-sdweummd6v-text-logo-v1:QHBhbnVucGFudW4yMzY=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798135200&x-signature=EavD9nh1NTc5q89UMxVHdVLf%2Flk%3D",
-    "tag": 1
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.387Z",
-  "reviewCount": 26,
+  "reviewCount": 35,
   "districtEn": "Phaya Thai",
-  "district": "พญาไท",
-  "hours": "Mo-Su 07:00-20:00",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 135,
-   "max": 220,
-   "items": [
-    {
-     "name": {
-      "th": "ซินนามอน โรล",
-      "en": "Cinnamon Roll"
-     },
-     "price": 100
-    },
-    {
-     "name": {
-      "th": "ครัวซองต์อัลมอนด์",
-      "en": "Almond Croissant"
-     },
-     "price": 135
-    },
-    {
-     "name": {
-      "th": "มัทฉะลาเต้",
-      "en": "Matcha Latte"
-     },
-     "price": 160
-    },
-    {
-     "name": {
-      "th": "ทอฟฟี่ นัท คาราเมล ช็อกโกแลต",
-      "en": "Toffy Nut Caramel Chocolate"
-     },
-     "price": 165
-    },
-    {
-     "name": {
-      "th": "ยูซุ สปาร์คกลิ้ง มัทฉะ",
-      "en": "Yuzu Sparkling Matcha"
-     },
-     "price": 180
-    },
-    {
-     "name": {
-      "th": "สตรอว์เบอร์รี มัทฉะ",
-      "en": "Strawberry Matcha"
-     },
-     "price": 195
-    }
-   ],
-   "src": "review"
-  }
+  "district": "พญาไท"
  },
  {
   "id": "l8-42203861076315530",
@@ -17720,8 +17655,34 @@
   "fetchedAt": "2026-12-07T05:43:20.391Z",
   "districtEn": "Bang Bua Thong",
   "district": "ไทรน้อย",
-  "hours": "Mo-Su 09:00-18:00",
-  "hoursSrc": "review1"
+  "menuPrice": {
+   "min": 120,
+   "max": 199,
+   "items": [
+    {
+     "name": {
+      "th": "มัทฉะ",
+      "en": "Matcha"
+     },
+     "price": 120
+    },
+    {
+     "name": {
+      "th": "กาแฟ",
+      "en": "Coffee"
+     },
+     "price": 120
+    },
+    {
+     "name": {
+      "th": "Corny",
+      "en": "Corny"
+     },
+     "price": 199
+    }
+   ],
+   "src": "review"
+  }
  },
  {
   "id": "l8-22535796482681322",
@@ -18227,8 +18188,6 @@
   "fetchedAt": "2026-12-07T05:43:20.826Z",
   "districtEn": "Mueang Nakhon Pathom",
   "district": "เมืองนครปฐม",
-  "hours": "Mo-Su 12:00-00:00",
-  "hoursSrc": "review",
   "menuPrice": {
    "min": 49,
    "max": 148,
@@ -18250,20 +18209,20 @@
     {
      "name": {
       "th": "ไข่นกกระทาโชยุ",
-      "en": "Shoyu Quail Eggs"
+      "en": "Soy Quail Eggs"
      },
      "price": 69
     },
     {
      "name": {
-      "th": "ยุเกะแซ่บ",
+      "th": "ยูเกะแซ่บ",
       "en": "Spicy Yukhoe"
      },
      "price": 98
     },
     {
      "name": {
-      "th": "ลิ้นวัว Premium",
+      "th": "ลิ้นวัว premium",
       "en": "Premium Beef Tongue"
      },
      "price": 138
@@ -18593,16 +18552,14 @@
   "fetchedAt": "2026-12-07T05:43:20.429Z",
   "districtEn": "Chatuchak",
   "district": "จตุจักร",
-  "hours": "Tu-Su 08:00-17:00; Mo off",
-  "hoursSrc": "review",
   "menuPrice": {
    "min": 110,
    "max": 175,
    "items": [
     {
      "name": {
-      "th": "Red Velvet",
-      "en": "Red Velvet"
+      "th": "RED VELVET",
+      "en": "RED VELVET"
      },
      "price": 110
     },
@@ -19616,11 +19573,9 @@
    }
   ],
   "fetchedAt": "2026-12-07T05:43:21.145Z",
-  "reviewCount": 12,
+  "reviewCount": 13,
   "districtEn": "Pak Phli",
-  "district": "ปากพลี",
-  "hours": "Mo-Su 09:30-17:00",
-  "hoursSrc": "review1"
+  "district": "ปากพลี"
  },
  {
   "id": "l8-22535865958148780",
@@ -23865,9 +23820,7 @@
     }
    ],
    "src": "review1"
-  },
-  "hours": "Mo-Su 09:00-21:00",
-  "hoursSrc": "review1"
+  }
  },
  {
   "id": "l8-22535796487969479",
