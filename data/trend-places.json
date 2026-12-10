@@ -205,7 +205,58 @@
   ],
   "fetchedAt": "2026-12-09T08:53:37.847Z",
   "districtEn": "Bang Rak",
-  "district": "บางรัก"
+  "district": "บางรัก",
+  "menuPrice": {
+   "min": 280,
+   "max": 488,
+   "items": [
+    {
+     "name": {
+      "th": "แซลมอนมากิ (6 ชิ้น)",
+      "en": "Salmon Maki (6 pcs)"
+     },
+     "price": 190
+    },
+    {
+     "name": {
+      "th": "เท็กกะมากิ (6 ชิ้น)",
+      "en": "Tekka Maki (6 pcs)"
+     },
+     "price": 280
+    },
+    {
+     "name": {
+      "th": "ฟุโตะมากิ (6 ชิ้น)",
+      "en": "Futo Maki (6 pcs)"
+     },
+     "price": 320
+    },
+    {
+     "name": {
+      "th": "อูนางิมากิ (6 ชิ้น)",
+      "en": "Unagi Maki (6 pcs)"
+     },
+     "price": 350
+    },
+    {
+     "name": {
+      "th": "อิกุระมากิ (6 ชิ้น)",
+      "en": "Ikura Maki (6 pcs)"
+     },
+     "price": 350
+    },
+    {
+     "name": {
+      "th": "ข้าวหน้าปลาดิบรวม",
+      "en": "Assorted Raw Fish Donburi"
+     },
+     "price": 488
+    }
+   ],
+   "src": "review"
+  },
+  "hours": "Mo-Fr 11:30-14:00, 17:30-21:30; Sa-Su 11:00-15:00, 17:30-21:30",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535865735508569",
@@ -26826,7 +26877,7 @@
    }
   ],
   "fetchedAt": "2026-12-09T08:53:37.636Z",
-  "reviewCount": 35,
+  "reviewCount": 39,
   "districtEn": "Warin Chamrap",
   "district": "วารินชำราบ",
   "hours": "Mo-Su 07:00-18:00",
