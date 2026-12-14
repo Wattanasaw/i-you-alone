@@ -2141,7 +2141,9 @@
   ],
   "fetchedAt": "2026-12-13T11:28:53.332Z",
   "districtEn": "Wang Thonglang",
-  "district": "วังทองหลาง"
+  "district": "วังทองหลาง",
+  "hours": "We-Mo 10:00-17:00; Tu off",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535865303222382",
@@ -9984,54 +9986,54 @@
    }
   ],
   "fetchedAt": "2026-12-13T11:28:55.591Z",
-  "reviewCount": 18,
+  "reviewCount": 20,
   "districtEn": "Mueang Chon Buri",
   "district": "เมืองชลบุรี",
   "hours": "Th-Tu 11:00-21:00; We off",
   "hoursSrc": "review",
   "menuPrice": {
-   "min": 80,
+   "min": 60,
    "max": 170,
    "items": [
     {
      "name": {
-      "th": "ข้าวต้มปลาอินทรีย์",
-      "en": "King Mackerel Rice Soup"
+      "th": "ผัดไทยโบราณ",
+      "en": "Traditional Pad Thai"
      },
      "price": 60
     },
     {
      "name": {
-      "th": "ผัดไทยโบราณ (ใส่ไข่)",
-      "en": "Traditional Pad Thai with Egg"
+      "th": "ข้าวต้มปลาอินทรีย์",
+      "en": "King Mackerel Porridge"
      },
-     "price": 80
+     "price": 60
     },
     {
      "name": {
       "th": "ตำเส้นเล็ก",
-      "en": "Spicy Rice Noodle Salad"
+      "en": "Rice Noodle Salad"
      },
      "price": 125
     },
     {
      "name": {
       "th": "ข้าวยำปู",
-      "en": "Crab Rice Salad"
+      "en": "Crab Rice"
      },
      "price": 170
     },
     {
      "name": {
-      "th": "ยำผักกูดกุ้งสุก",
-      "en": "Paco Fern Salad with Cooked Shrimp"
+      "th": "หมึกผัดน้ำดำ",
+      "en": "Squid in Black Ink"
      },
      "price": 170
     },
     {
      "name": {
-      "th": "ปลาอินทรีย์ทอดราดน้ำปลา",
-      "en": "Fried King Mackerel with Fish Sauce"
+      "th": "ปลาทอดราดพริก",
+      "en": "Fried Fish with Chili"
      },
      "price": 170
     }
@@ -16573,44 +16575,7 @@
   ],
   "fetchedAt": "2026-12-13T11:28:54.842Z",
   "districtEn": "Phra Nakhon",
-  "district": "พระนคร",
-  "hours": "Mo-Su 13:00-01:00",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 159,
-   "max": 170,
-   "items": [
-    {
-     "name": {
-      "th": "ข้าวหมูแดง / Char Siu Rice",
-      "en": "Char Siu Rice"
-     },
-     "price": 159
-    },
-    {
-     "name": {
-      "th": "ซุปผักกาดดองหมูสับหม่าล่า / Pickled Lett",
-      "en": "Pickled Lettuce and Minced Pork Mala Sou"
-     },
-     "price": 159
-    },
-    {
-     "name": {
-      "th": "Coconut White Tea (Non-Alcoholic)",
-      "en": "Coconut White Tea (Non-Alcoholic)"
-     },
-     "price": 160
-    },
-    {
-     "name": {
-      "th": "Rosechee (Non-Alcoholic)",
-      "en": "Rosechee (Non-Alcoholic)"
-     },
-     "price": 170
-    }
-   ],
-   "src": "review1"
-  }
+  "district": "พระนคร"
  },
  {
   "id": "l8-22535797312379562",
@@ -21561,6 +21526,16 @@
     "tag": 1
    },
    {
+    "title": "Paulette Bkk🎀",
+    "likes": 201,
+    "date": "2025-06-11",
+    "link": "https://www.lemon8-app.com/@bambyboop/7514689629635871249?region=th",
+    "source": "Lemon8 · boopby",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7514689629635871249&index=0&sign=74354c3f7b178c9250643a9854c8c5df",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "PAULETTE BKK",
     "likes": 74,
     "date": "2025-02-09",
@@ -21570,21 +21545,10 @@
     "ck": 1,
     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMEAIQ0fDGFEz29tkOqneAFhWA6DzCgBEHyQoC~tplv-sdweummd6v-text-logo-v1:QGtub2tuYWNr:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798632000&x-signature=DcCBDz4QQ7h5g02IZ6%2FrVTXXbDY%3D",
     "tag": 1
-   },
-   {
-    "title": "คาเฟ่ paulette.bkk 😊",
-    "likes": 29,
-    "date": "2025-07-04",
-    "link": "https://www.lemon8-app.com/@teelasaksukjan/7523191873582678544?region=th",
-    "source": "Lemon8 · Teelasak Sukjan",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7523191873582678544&index=0&sign=c918b15f1eff3a326217230b33bcf9d1",
-    "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oQoAQpnVTCWEeEityBVIxCcAAZ9wgzfBTAwBi9~tplv-sdweummd6v-text-logo-v1:QHRlZWxhc2Frc3VramFu:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1798632000&x-signature=ZOsHgKFkphjI7QLnwPFSkHP0ZSE%3D",
-    "tag": 1
    }
   ],
   "fetchedAt": "2026-12-13T11:28:55.604Z",
-  "reviewCount": 8,
+  "reviewCount": 9,
   "districtEn": "Phra Nakhon",
   "district": "พระนคร",
   "hours": "Mo-Su 07:30-18:30",
@@ -27028,42 +26992,7 @@
   "districtEn": "Wang Thonglang",
   "district": "วังทองหลาง",
   "hours": "Mo-Su 10:30-19:30",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 115,
-   "max": 145,
-   "items": [
-    {
-     "name": {
-      "th": "Dirty Berry",
-      "en": "Dirty Berry"
-     },
-     "price": 115
-    },
-    {
-     "name": {
-      "th": "Cocoa",
-      "en": "Cocoa"
-     },
-     "price": 125
-    },
-    {
-     "name": {
-      "th": "Strawberry",
-      "en": "Strawberry"
-     },
-     "price": 125
-    },
-    {
-     "name": {
-      "th": "Molten Chocolate Cake",
-      "en": "Molten Chocolate Cake"
-     },
-     "price": 145
-    }
-   ],
-   "src": "review1"
-  }
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-42203860646035112",
@@ -33671,35 +33600,7 @@
   "fetchedAt": "2026-12-13T11:28:54.096Z",
   "reviewCount": 4,
   "districtEn": "Pathum Wan",
-  "district": "ปทุมวัน",
-  "menuPrice": {
-   "min": 160,
-   "max": 520,
-   "items": [
-    {
-     "name": {
-      "th": "เฟรนช์ฟรายส์",
-      "en": "French Fries"
-     },
-     "price": 160
-    },
-    {
-     "name": {
-      "th": "เมี่ยงปลาช่อนนาฟู",
-      "en": "Crispy Snakehead Fish Miang"
-     },
-     "price": 390
-    },
-    {
-     "name": {
-      "th": "ยำเนื้อพิคานย่า",
-      "en": "Picanha Beef Salad"
-     },
-     "price": 520
-    }
-   ],
-   "src": "review1"
-  }
+  "district": "ปทุมวัน"
  },
  {
   "id": "l8-22535865205359779",
