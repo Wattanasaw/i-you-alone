@@ -29558,7 +29558,11 @@
   ],
   "fetchedAt": "2026-12-17T04:41:00.463Z",
   "districtEn": "Nakhon Chai Si",
-  "district": "นครชัยศรี"
+  "district": "นครชัยศรี",
+  "entry": {
+   "free": true,
+   "src": "review"
+  }
  },
  {
   "id": "l8-22535865206177353",
