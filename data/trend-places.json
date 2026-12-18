@@ -5969,9 +5969,7 @@
   ],
   "fetchedAt": "2026-12-18T03:34:27.589Z",
   "districtEn": "Bang Rak",
-  "district": "บางรัก",
-  "hours": "Mo-Su 11:30-14:00,17:00-22:30",
-  "hoursSrc": "review"
+  "district": "บางรัก"
  },
  {
   "id": "l8-22535797336404029",
@@ -25274,7 +25272,7 @@
   "district": "บางนา",
   "menuPrice": {
    "min": 49,
-   "max": 309,
+   "max": 269,
    "items": [
     {
      "name": {
@@ -25286,14 +25284,14 @@
     {
      "name": {
       "th": "หมูพันมะเขือเทศ",
-      "en": "Grilled Pork Wrapped Tomato"
+      "en": "Pork Wrapped Tomato"
      },
      "price": 49
     },
     {
      "name": {
       "th": "ข้าวห่อสาหร่ายทูน่า",
-      "en": "Tuna Seaweed Roll"
+      "en": "Tuna Maki"
      },
      "price": 109
     },
@@ -25306,17 +25304,17 @@
     },
     {
      "name": {
-      "th": "อโวคาโด้สลัด",
-      "en": "Avocado Salad"
+      "th": "หมูตุ๋น",
+      "en": "Stewed Pork"
      },
      "price": 159
     },
     {
      "name": {
-      "th": "หมูตุ๋น",
-      "en": "Braised Stewed Pork"
+      "th": "เซตไก่ย่างเสียบไม้",
+      "en": "Grilled Chicken Skewers Set"
      },
-     "price": 159
+     "price": 199
     }
    ],
    "src": "review"
