@@ -846,35 +846,28 @@
   "hoursSrc": "review",
   "menuPrice": {
    "min": 125,
-   "max": 345,
+   "max": 165,
    "items": [
     {
      "name": {
-      "th": "บลูเบอร์รี ครีมชีส คัพ",
+      "th": "Blueberry Cream Cheese Cup",
       "en": "Blueberry Cream Cheese Cup"
      },
      "price": 125
     },
     {
      "name": {
-      "th": "เดซี่ มัจฉะ ลาเต้",
+      "th": "Daisy Matcha Latte",
       "en": "Daisy Matcha Latte"
      },
      "price": 165
     },
     {
      "name": {
-      "th": "เฟรช โคโค่นัท ยาเมะ มัจฉะ",
+      "th": "Fresh Coconut Yame Matcha",
       "en": "Fresh Coconut Yame Matcha"
      },
      "price": 165
-    },
-    {
-     "name": {
-      "th": "เค้กโบราณ",
-      "en": "Boran Cake"
-     },
-     "price": 345
     }
    ],
    "src": "review"
