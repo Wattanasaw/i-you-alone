@@ -23489,15 +23489,15 @@
     "tiers": [
      {
       "who": {
-       "th": "ชาวไทย",
-       "en": "Thai citizen",
-       "zh": "泰国公民"
+       "th": "ผู้ใหญ่ (คนไทย)",
+       "en": "Adult (Thai)",
+       "zh": "成人（泰国人）"
       },
       "price": 20,
       "n": 2,
       "ids": [
        "L1",
-       "L2"
+       "L3"
       ],
       "rv": true
      }
@@ -254997,7 +254997,20 @@
    "summary": {},
    "fetchedAt": "2026-12-14T10:49:21.490Z",
    "districtEn": "Mueang Chiang Mai",
-   "district": "เมืองเชียงใหม่"
+   "district": "เมืองเชียงใหม่",
+   "posts": [
+    {
+     "title": "หมู่บ้านม้งดอยปุย…สวนดอกไม้ที่พิพิธภัณฑ์หมู่บ้านชาวเขา 🌸🌿",
+     "likes": 0,
+     "date": "2025-10-06",
+     "link": "https://www.lemon8-app.com/@babiegob/7558025804676992264?region=th",
+     "source": "Lemon8 · กอบอ",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7558025804676992264&index=0&sign=74a002429cd258f6fbfcf6c1b17ccf7b",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 1
   },
   {
    "id": "osm-n3485752756",
