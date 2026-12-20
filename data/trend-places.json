@@ -2477,7 +2477,7 @@
   "districtEn": "Phaya Thai",
   "district": "พญาไท",
   "hours": "Mo-Su 10:00-00:00",
-  "hoursSrc": "review1"
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535797144603587",
@@ -19621,7 +19621,7 @@
   "districtEn": "Sathon",
   "district": "สาทร",
   "hours": "Mo-Fr 07:30-16:30; Sa-Su 08:00-17:00",
-  "hoursSrc": "review1"
+  "hoursSrc": "review"
  },
  {
   "id": "l8-42203860624339027",
@@ -23079,35 +23079,61 @@
   "trend": 4,
   "posts": [
    {
+    "title": "แพรี่ด็อกที่ติดสกินชิพที่สุดอยู่ที่ Little Den Cafe แล้ววว 🫠💕",
+    "likes": 443,
+    "date": "2024-08-15",
+    "link": "https://www.lemon8-app.com/@littleden.cafe/7403278591053595152?region=th",
+    "source": "Lemon8 · littleden.cafe",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7403278591053595152&index=0&sign=3ca124959ff8334af00e9d7630d45987",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "🐾 คาเฟ่สัตว์ Exotic เลียบทางด่วน รามอินทรา 🦫☕️",
+    "likes": 302,
+    "date": "2024-09-02",
+    "link": "https://www.lemon8-app.com/@bunniebearr/7410056718228701712?region=th",
+    "source": "Lemon8 · hawaii",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7410056718228701712&index=0&sign=139b8115127d1506839152afe67a119b",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "คาเฟ่สัตว์ Exotic เปิดใหม่ little den cafe",
+    "likes": 122,
+    "date": "2024-07-27",
+    "link": "https://www.lemon8-app.com/@goodtimetrip/7396187467583472145?region=th",
+    "source": "Lemon8 · Goodtimetrip",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7396187467583472145&index=0&sign=9f949fc9a109bea0e6b7cef080644346",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "Little Den Cafe คาเฟ่สัตว์สุดน่ารัก ในกรุงเทพฯ 💗",
+    "likes": 90,
+    "date": "2024-12-22",
+    "link": "https://www.lemon8-app.com/@littleden.cafe/7451086833561289223?region=th",
+    "source": "Lemon8 · littleden.cafe",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7451086833561289223&index=0&sign=6cf1639c4970bff6ce7818c0cbda3ee5",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "วันแม่นี้ จูงมือลูกมาเล่นกับน้องสัตว์ Exotic ที่ Little Den Cafe",
+    "likes": 87,
+    "date": "2024-08-09",
+    "link": "https://www.lemon8-app.com/@littleden.cafe/7401037692911223312?region=th",
+    "source": "Lemon8 · littleden.cafe",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7401037692911223312&index=0&sign=7cdb1f4c2ee68aad93aeca0ea88aef52",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "คาเฟ่สัตว์แปลกในกรุงเทพพพ",
     "likes": 49,
     "date": "2026-07-28",
     "link": "https://www.lemon8-app.com/@pnuak/7667576999698907666?region=th",
     "source": "Lemon8 · Pukky",
-    "tag": 1
-   },
-   {
-    "title": "พาไปคาเฟ่สัตว์แปลกในกรุงเทพ !! 🐾💖",
-    "likes": 32,
-    "date": "2026-08-17",
-    "link": "https://www.lemon8-app.com/@jormorcute/7674950025151365639?region=th",
-    "source": "Lemon8 · จอมอคิวตี้ 🌸",
-    "tag": 1
-   },
-   {
-    "title": "คาเฟ่สัตว์แปลกกลางกรุงเทพฯ ใกล้ชิดได้แบบเต็มๆ กับสัตว์ถึง 12 สายพันธุ์",
-    "likes": 10,
-    "date": "2026-06-24",
-    "link": "https://www.lemon8-app.com/@bonus.a/7654797986802844167?region=th",
-    "source": "Lemon8 · โบนัสไปรีวิว",
-    "tag": 1
-   },
-   {
-    "title": "🐾 วาร์ปมาเสพความน่ารัก คาเฟ่สัตว์ในกรุงเทพ Little Den Cafe🦊🦝",
-    "likes": 3,
-    "date": "2026-06-28",
-    "link": "https://www.lemon8-app.com/@pinpointplace/7656393505878704657?region=th",
-    "source": "Lemon8 · ไปปักหมุด",
     "tag": 1
    }
   ],
@@ -23150,8 +23176,9 @@
    ],
    "src": "review1"
   },
-  "hours": "Mo-We,Fr 11:00-20:00; Th 13:00-19:00; Sa-Su 10:00-20:00",
-  "hoursSrc": "review1"
+  "reviewCount": 28,
+  "hours": "Mo-Fr 11:00-20:00; Sa-Su 10:00-20:00",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535796482515827",
@@ -32261,49 +32288,49 @@
   "hoursSrc": "review",
   "menuPrice": {
    "min": 20,
-   "max": 60,
+   "max": 70,
    "items": [
     {
      "name": {
-      "th": "กาแฟดำ",
-      "en": "Black coffee"
-     },
-     "price": 20
-    },
-    {
-     "name": {
-      "th": "โอวัลติน",
-      "en": "Ovaltine"
-     },
-     "price": 20
-    },
-    {
-     "name": {
       "th": "ปาท่องโก๋",
-      "en": "Chinese cruller"
+      "en": "Deep-fried Dough Stick"
      },
      "price": 20
     },
     {
      "name": {
-      "th": "กาแฟโบราณ",
-      "en": "Traditional coffee"
+      "th": "ไข่ลวก",
+      "en": "Soft-boiled Egg"
      },
      "price": 20
     },
     {
      "name": {
-      "th": "โอเลี้ยง",
-      "en": "Oliang"
+      "th": "โอวัลติน (ร้อน)",
+      "en": "Hot Ovaltine"
+     },
+     "price": 20
+    },
+    {
+     "name": {
+      "th": "กาแฟโบราณ (โกปี๊)",
+      "en": "Traditional Thai Coffee"
+     },
+     "price": 20
+    },
+    {
+     "name": {
+      "th": "โอวัลติน (เย็น)",
+      "en": "Iced Ovaltine"
      },
      "price": 25
     },
     {
      "name": {
-      "th": "ไข่กระทะ",
-      "en": "Pan-fried eggs"
+      "th": "ชาเก๊กฮวย",
+      "en": "Chrysanthemum Tea"
      },
-     "price": 35
+     "price": 25
     }
    ],
    "src": "review"
@@ -32959,13 +32986,13 @@
     {
      "name": {
       "th": "AZUKI ดังโงะ",
-      "en": "AZUKI Dango"
+      "en": "Azuki Dango"
      },
      "price": 110
     },
     {
      "name": {
-      "th": "ดังโงะ",
+      "th": "Dango",
       "en": "Dango"
      },
      "price": 110
@@ -32994,7 +33021,7 @@
     {
      "name": {
       "th": "Tenryu okumidori",
-      "en": "Tenryu okumidori"
+      "en": "Tenryu Okumidori"
      },
      "price": 190
     }
