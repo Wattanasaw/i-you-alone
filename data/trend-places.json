@@ -25956,8 +25956,6 @@
   "fetchedAt": "2026-12-20T03:20:14.280Z",
   "districtEn": "Bangkok Noi",
   "district": "บางกอกน้อย",
-  "hours": "Mo-Su 16:00-00:00",
-  "hoursSrc": "review",
   "menuPrice": {
    "min": 100,
    "max": 890,
@@ -25972,20 +25970,22 @@
     {
      "name": {
       "th": "เนื้อริบอาย",
-      "en": "Ribeye"
+      "en": "Ribeye Beef"
      },
      "price": 250
     },
     {
      "name": {
-      "th": "สิงห์เบียร์ทาวเวอร์",
-      "en": "Singha Beer Tower"
+      "th": "สิงห์ทาวเวอร์",
+      "en": "Singha Beer (Tower)"
      },
      "price": 890
     }
    ],
    "src": "review"
-  }
+  },
+  "hours": "Mo-Su 16:00-24:00",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535797301637779",
