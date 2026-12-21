@@ -22675,10 +22675,10 @@
   "reviewCount": 12,
   "districtEn": "Ban Lat",
   "district": "บ้านแหลม",
-  "hours": "Mo-Su 10:00-22:00",
+  "hours": "Mo-Su 10:00-23:00",
   "hoursSrc": "review",
   "menuPrice": {
-   "min": 159,
+   "min": 189,
    "max": 359,
    "items": [
     {
@@ -22690,38 +22690,38 @@
     },
     {
      "name": {
-      "th": "แตงโม",
-      "en": "Watermelon"
-     },
-     "price": 159
-    },
-    {
-     "name": {
-      "th": "ปูม้า",
-      "en": "Blue Crab"
-     },
-     "price": 169
-    },
-    {
-     "name": {
-      "th": "ห่อหมกุ้ง",
-      "en": "Steamed Seafood Curry / Shrimp"
+      "th": "ทอดมันกุ้ง",
+      "en": "Deep-Fried Shrimp Cakes"
      },
      "price": 189
     },
     {
      "name": {
       "th": "ต้มยำทะเล",
-      "en": "Spicy Seafood Soup"
+      "en": "Tom Yum Seafood"
      },
      "price": 199
     },
     {
      "name": {
-      "th": "ปลา",
-      "en": "Fish"
+      "th": "แกงส้มพริกสด",
+      "en": "Sour Curry with Fresh Chili"
      },
      "price": 259
+    },
+    {
+     "name": {
+      "th": "ปลากระพงยำแซ่บ",
+      "en": "Spicy Seabass Salad"
+     },
+     "price": 259
+    },
+    {
+     "name": {
+      "th": "หอยนางรมเปิดฝา",
+      "en": "Fresh Oysters"
+     },
+     "price": 299
     }
    ],
    "src": "review"
