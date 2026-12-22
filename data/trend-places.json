@@ -2514,50 +2514,8 @@
   "fetchedAt": "2026-12-22T05:18:33.952Z",
   "districtEn": "Vadhana",
   "district": "วัฒนา",
-  "hours": "Mo-Su 09:00-00:00",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 160,
-   "max": 350,
-   "items": [
-    {
-     "name": {
-      "th": "Masala Shandy",
-      "en": "Masala Shandy"
-     },
-     "price": 160
-    },
-    {
-     "name": {
-      "th": "Vanilla Chai Latte",
-      "en": "Vanilla Chai Latte"
-     },
-     "price": 190
-    },
-    {
-     "name": {
-      "th": "Masala Pear-Suit",
-      "en": "Masala Pear-Suit"
-     },
-     "price": 220
-    },
-    {
-     "name": {
-      "th": "Carrot Cake",
-      "en": "Carrot Cake"
-     },
-     "price": 250
-    },
-    {
-     "name": {
-      "th": "Matcha Flight (เซตมัทฉะ 5 รสชาติ)",
-      "en": "Matcha Flight (5 flavors set)"
-     },
-     "price": 350
-    }
-   ],
-   "src": "review"
-  }
+  "hours": "Su-Th 09:00-21:00; Fr-Sa 09:00-00:00",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535796492038741",
@@ -3298,8 +3256,8 @@
   "fetchedAt": "2026-12-22T05:18:34.906Z",
   "districtEn": "Bueng Kum",
   "district": "บึงกุ่ม",
-  "hours": "Mo-Th,Su 10:00-22:00; Fr-Sa 10:00-00:00",
-  "hoursSrc": "review"
+  "hours": "Su-Th 10:00-22:00; Fr-Sa 10:00-00:00",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535797338755987",
@@ -5733,14 +5691,14 @@
     {
      "name": {
       "th": "ข้าวคะน้า",
-      "en": "Rice with Kale"
+      "en": "Stir-Fried Kale with Rice"
      },
      "price": 150
     },
     {
      "name": {
       "th": "ยำวุ้นเส้น",
-      "en": "Glass Noodle Salad"
+      "en": "Spicy Glass Noodle Salad"
      },
      "price": 180
     }
@@ -10430,12 +10388,12 @@
   "fetchedAt": "2026-12-22T05:18:34.900Z",
   "districtEn": "Saraphi",
   "district": "สารภี",
+  "hours": "Mo-Su 08:00-17:00",
+  "hoursSrc": "review1",
   "entry": {
    "free": true,
-   "src": "review"
-  },
-  "hours": "Mo-Su 08:00-17:00",
-  "hoursSrc": "review1"
+   "src": "review1"
+  }
  },
  {
   "id": "l8-22535865219436221",
@@ -20348,7 +20306,7 @@
   "districtEn": "Bang Bua Thong",
   "district": "บางบัวทอง",
   "hours": "Mo-Su 09:00-18:00",
-  "hoursSrc": "review1"
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535796482681322",
@@ -20368,61 +20326,70 @@
   "trend": 9,
   "posts": [
    {
-    "title": "วันชิลล์ที่อยุธยาในสวนคาเฟ่🍃ฟิลญี่ปุ่น",
-    "likes": 7,
-    "date": "2026-07-29",
-    "link": "https://www.lemon8-app.com/@g.r.a.c.e_pairueay/7667938463466947090?region=th",
-    "source": "Lemon8 · G R A C E_Pairueay",
-    "tag": 1,
-    "image": "https://p16-lemon8-cross-sign.tiktokcdn.com/tos-alisg-v-a3e477-sg/oIT7EXLAAfohPCQUDAGJIpqfbPTA3ED7AbIKe8~tplv-sdweummd6v-shrinkf:640:0:q50.webp?lk3s=66c60501&source=seo_middle_feed_list&x-expires=1826107200&x-signature=Dwv4vo%2BvUM51vW1qaRJqneMgYo4%3D",
-    "th": "data/thumbs/ck8s1qk.webp"
-   },
-   {
-    "title": "คาเฟ่ที่อยุธยา ถ้ามีโอกาสต้องแวะไปทุกที",
-    "likes": 3,
-    "date": "2026-07-08",
-    "link": "https://www.lemon8-app.com/@amonlongduu/7660166050960425480?region=th",
-    "source": "Lemon8 · Amonlongduu",
-    "tag": 1,
-    "image": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/osHOjSAneJEFHMB4AGbUHZEeYIDgL7AYVMAItf~tplv-tej9nj120t-wap-logo:QGFtb25sb25nZHV1:1080:0.webp?lk3s=66c60501&source=wap_large_logo_image&x-expires=1798286400&x-signature=x3odurscJ%2Bev1E9b6Scy9GNLolc%3D",
-    "th": "data/thumbs/c1hhowx6.webp"
-   },
-   {
-    "title": "พิกัดร้านยามหิว บวกนั่งทำงานในอยุธยา Chirp cafe and chat space",
-    "likes": 2,
-    "date": "2026-08-27",
-    "link": "https://www.lemon8-app.com/@lingkading/7678744367617917461?region=th",
-    "source": "Lemon8 · lingkading",
+    "title": "1Day อยุธยาคาเฟ่ญี่ปุ่นผสม อโยธยา 🏡🌤️",
+    "likes": 770,
+    "date": "2025-08-09",
+    "link": "https://www.lemon8-app.com/@kanghanlom.26/7536568190680269330?region=th",
+    "source": "Lemon8 · กังหันลม",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7536568190680269330&index=0&sign=a9ef16af3d3d62e6129ec717da5292c8",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "\"Chirp Cafe\" พระนครศรีอยุธยา#คาเฟ่โดนๆ",
-    "likes": 2,
-    "date": "2026-07-26",
-    "link": "https://www.lemon8-app.com/@btiya30/7666805643541627408?region=th",
-    "source": "Lemon8 · bbtiya30",
+    "title": "1 Day คาเฟ่อยุธยา สไตล์ญี่ปุ่นแบบอโยธยา 🏡⛅️",
+    "likes": 765,
+    "date": "2025-12-23",
+    "link": "https://www.lemon8-app.com/@kanghanlom.26/7587038962305335815?region=th",
+    "source": "Lemon8 · กังหันลม",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7587038962305335815&index=0&sign=ff9096d1c8bff2ae9a34b50605e66283",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "8 ร้านมัทฉะ ไปต่อหรือพอแค่นี้ ?",
-    "likes": 2,
-    "date": "2026-07-05",
-    "link": "https://www.lemon8-app.com/@littlebeegoodgirl/7658999687776682514?region=th",
-    "source": "Lemon8 · Chatphat",
+    "title": "คาเฟ่มู้ดดีฟีลญี่ปุ่นที่อยุธยา🍡🥣⛩️🌳",
+    "likes": 194,
+    "date": "2025-07-03",
+    "link": "https://www.lemon8-app.com/@belleapo/7522812448009732629?region=th",
+    "source": "Lemon8 · Jabchaith",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7522812448009732629&index=0&sign=9a85fa44bfda33051d7592b8ab48e491",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "Chirp Cafe and Chat Space",
-    "likes": 1,
-    "date": "2026-08-04",
-    "link": "https://www.lemon8-app.com/@snook8866/7670136592828236295?region=th",
-    "source": "Lemon8 · Nook (นุ๊ก)",
+    "title": "CHIRP – คาเฟ่อยุธยา ใกล้วัดมหาธาตุ🙏🏻✨",
+    "likes": 103,
+    "date": "2022-11-30",
+    "link": "https://www.lemon8-app.com/@eibonass/7171816094091510274?region=th",
+    "source": "Lemon8 · JNCY.",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7171816094091510274&index=0&sign=6cd36dd9d2ba8109b1b6caa9ff6734bb",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "Chirp Cafe | อยุธยา 🇯🇵🌿",
+    "likes": 86,
+    "date": "2026-03-11",
+    "link": "https://www.lemon8-app.com/@chaoatc/7615931733556478480?region=th",
+    "source": "Lemon8 · ไปเที่ยวกันมั้ย ❤️",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7615931733556478480&index=0&sign=0cc5ef5502d9be411f36c05ff84ba8ae",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "Chirp cafe & chat space อยุธยา ต้อนรับเทศกาลแห่งความสุข",
+    "likes": 66,
+    "date": "2023-12-10",
+    "link": "https://www.lemon8-app.com/@rattomarty/7310780431459287553?region=th",
+    "source": "Lemon8 · Rattomarty",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7310780431459287553&index=0&sign=bdcb257383be99979c84813d4201fcec",
+    "ck": 1,
     "tag": 1
    }
   ],
   "fetchedAt": "2026-12-22T05:18:33.566Z",
   "districtEn": "Phra Nakhon Si Ayutthaya",
   "district": "พระนครศรีอยุธยา",
+  "reviewCount": 51,
   "menuPrice": {
    "min": 135,
    "max": 200,
@@ -20443,7 +20410,9 @@
     }
    ],
    "src": "review"
-  }
+  },
+  "hours": "Mo-Su 09:00-18:00",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535865209320648",
@@ -21181,61 +21150,70 @@
   "trend": 8,
   "posts": [
    {
-    "title": "🌺🐚ชอบคาเฟ่ที่ภูเก็ตฟีลนี้มากๆ⛱️",
-    "likes": 5,
-    "date": "2026-07-07",
-    "link": "https://www.lemon8-app.com/@pomnatpaphat124/7659696696699421192?region=th",
-    "source": "Lemon8 · pomnatph",
-    "tag": 1,
-    "image": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oYQ27JiBAAjOVMULelpatRgEBfE6iBAsrCA1lI~tplv-tej9nj120t-wap-logo:QHBvbW5hdHBhcGhhdDEyNA==:1080:0.webp?lk3s=66c60501&source=wap_large_logo_image&x-expires=1798372800&x-signature=KFGCsm3TOgPFBDo%2FXFJurVz5DII%3D",
-    "th": "data/thumbs/cyrpzhe.webp"
-   },
-   {
-    "title": "The Reef Cafe 🌊⛴️🌸",
-    "likes": 4,
-    "date": "2026-06-23",
-    "link": "https://www.lemon8-app.com/@howtoshop_629/7654445691044971015?region=th",
-    "source": "Lemon8 · itsNun",
-    "tag": 1,
-    "image": "https://p16-lemon8-cross-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/okitv0I6xAODAxBWCgfGiqEUAeE40AGgBgOqD9~tplv-tej9nj120t-wap-logo:QGhvd3Rvc2hvcF82Mjk=:1080:0.webp?lk3s=66c60501&source=wap_large_logo_image&x-expires=1798372800&x-signature=Vd%2FwtdcvtrhwJHOSuro6jNBT5pI%3D",
-    "th": "data/thumbs/c1d7ikux.webp"
-   },
-   {
-    "title": "The Reef Cafe🌊",
-    "likes": 3,
-    "date": "2026-06-10",
-    "link": "https://www.lemon8-app.com/@mx_.niiii/7649740490815980049?region=th",
-    "source": "Lemon8 · mx_.niiii",
+    "title": "คาเฟ่ในโรงแรมภูเก็ต",
+    "likes": 67,
+    "date": "2025-04-10",
+    "link": "https://www.lemon8-app.com/@pinapril/7491747170513879569?region=th",
+    "source": "Lemon8 · ปิ่นเอพริล",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7491747170513879569&index=0&sign=e8acc35fae5c3ea6b3980adc8a2eb395",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "The reef cafe @phuket 🌊",
-    "likes": 2,
-    "date": "2026-06-16",
-    "link": "https://www.lemon8-app.com/@bbeamnatta/7651994585283740176?region=th",
-    "source": "Lemon8 · beam",
+    "title": "The Reef Cafe | คาเฟ่ภูเก็ตที่เหมือนอยู่ต่างประเทศ 🌊🌴",
+    "likes": 40,
+    "date": "2025-10-25",
+    "link": "https://www.lemon8-app.com/@getnuengtida/7564996551739769361?region=th",
+    "source": "Lemon8 · Get.jee",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7564996551739769361&index=0&sign=d2ab67bd3d54deb24c060c6ef634b0eb",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "The Reef Phuket 🌊",
-    "likes": 1,
-    "date": "2026-06-23",
-    "link": "https://www.lemon8-app.com/@_maytida/7654604664935924232?region=th",
-    "source": "Lemon8 · M",
+    "title": "The reef cafe คาเฟ่ติดทะเล ภูเก็ต 🏝️🩵",
+    "likes": 30,
+    "date": "2026-05-04",
+    "link": "https://www.lemon8-app.com/@vvsalmon/7636062856064975368?region=th",
+    "source": "Lemon8 · salmonmm🍎👀⭐️ ⋆˚✿˖°",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7636062856064975368&index=0&sign=150dd38fba7ea9d882ccb29d8c6f10c0",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "สายชิลต้องแวะ 🌿🌊 คาเฟ่ภูเก็ต",
-    "likes": 1,
-    "date": "2026-06-21",
-    "link": "https://www.lemon8-app.com/@seazyne/7653860128815219208?region=th",
-    "source": "Lemon8 · Seazyne",
+    "title": "PHUKET~ ทะเลภูเก็ต🩵🌊🍋",
+    "likes": 28,
+    "date": "2025-06-01",
+    "link": "https://www.lemon8-app.com/@sirikanya.10/7510968256165888519?region=th",
+    "source": "Lemon8 · Siri♡",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7510968256165888519&index=0&sign=679970be2a5ce2109c64b175c5d5a7d2",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "OOTD at >> The Reef Cafe Phuket",
+    "likes": 26,
+    "date": "2026-04-19",
+    "link": "https://www.lemon8-app.com/@tonkhawsanan/7630436961399996946?region=th",
+    "source": "Lemon8 · Khawsanan",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7630436961399996946&index=0&sign=8f1a693a0f61aadd5bd3f6727cac3cef",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "The Reef Cafeคาเฟ่ติดทะเล ภูเก็ต",
+    "likes": 22,
+    "date": "2025-05-05",
+    "link": "https://www.lemon8-app.com/@best07_bb/7500934752053084692?region=th",
+    "source": "Lemon8 · ชอบถ่ายรูป",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7500934752053084692&index=0&sign=5befa88d3fa25b1bda838c521e078994",
+    "ck": 1,
     "tag": 1
    }
   ],
   "fetchedAt": "2026-12-22T05:18:34.085Z",
   "districtEn": "Kathu",
   "district": "กะทู้",
+  "reviewCount": 34,
   "hours": "Mo-Su 10:00-19:00",
   "hoursSrc": "review1"
  },
@@ -28817,8 +28795,8 @@
   "fetchedAt": "2026-12-22T05:18:33.568Z",
   "districtEn": "Sam Chuk",
   "district": "สามชุก",
-  "hours": "Mo-Tu 09:30-17:30; Th-Su 09:30-17:30; We off",
-  "hoursSrc": "review1"
+  "hours": "Th-Tu 09:30-17:30; We off",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-42203861117351640",
@@ -29031,7 +29009,9 @@
   ],
   "fetchedAt": "2026-12-22T05:18:33.337Z",
   "districtEn": "Chatuchak",
-  "district": "จตุจักร"
+  "district": "จตุจักร",
+  "hours": "Tu-Su 08:00-17:00; Mo off",
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535865204865279",
@@ -33412,14 +33392,14 @@
    "items": [
     {
      "name": {
-      "th": "ชา Silk",
-      "en": "Silk Tea"
+      "th": "ชา Silk (Cold Brew)",
+      "en": "Silk Cold Brew Tea"
      },
      "price": 135
     },
     {
      "name": {
-      "th": "เลมอนเมอแรงค์ทาร์ต",
+      "th": "Lemon Meringue Tart",
       "en": "Lemon Meringue Tart"
      },
      "price": 180
