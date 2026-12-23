@@ -25485,7 +25485,7 @@
    }
   ],
   "fetchedAt": "2026-12-23T04:42:59.668Z",
-  "hours": "Sa-Su,PH 08:00-17:00",
+  "hours": "Sa-Su 08:00-17:00; PH 08:00-17:00",
   "hoursSrc": "review"
  },
  {
@@ -33107,7 +33107,7 @@
   "fetchedAt": "2026-12-23T04:43:01.532Z",
   "reviewCount": 3,
   "hours": "Mo-Su 11:30-22:00",
-  "hoursSrc": "review1"
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535797307914947",
@@ -35926,7 +35926,7 @@
   "fetchedAt": "2026-12-23T04:43:02.746Z",
   "reviewCount": 14,
   "hours": "Mo-Su 07:30-17:30",
-  "hoursSrc": "review"
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535797318600046",
