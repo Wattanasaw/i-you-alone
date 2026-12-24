@@ -8504,9 +8504,9 @@
    }
   ],
   "fetchedAt": "2026-12-23T04:43:02.839Z",
-  "reviewCount": 50,
-  "hours": "Mo-Su 08:00-18:00",
-  "hoursSrc": "review"
+  "reviewCount": 56,
+  "hours": "Mo-Su 08:30-19:00",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-22535797320356920",
@@ -14367,6 +14367,16 @@
     "tag": 1
    },
    {
+    "title": "ไปร้อยสร้อยคอเส้นเดียวในโลก ที่บ้านศิลปินคลองบางหลวง 🎨🪡🧡",
+    "likes": 1423,
+    "date": "2023-03-19",
+    "link": "https://www.lemon8-app.com/@cattji_/7212243641132204546?region=th",
+    "source": "Lemon8 · CattJi",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7212243641132204546&index=0&sign=b0b34e795a9f9553ba39f94d97036d04",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "บ้านศิลปินคลองบางหลวง ✨💗",
     "likes": 1077,
     "date": "2023-03-21",
@@ -14398,21 +14408,10 @@
     "ck": 1,
     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oMKCzJ87egAz5EQPEMFfDEALczeAYGIvbADu7W~tplv-sdweummd6v-text-logo-v1:QGxhbGFsYWxlbmEuZg==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799517600&x-signature=CPw%2FZ5GGm7JpCcdbgVymT80kAp0%3D",
     "tag": 1
-   },
-   {
-    "title": "บ้านศิลปินคลองบางหลวง📿✨💕 | พร้อมค่าใช้จ่าย🌻",
-    "likes": 881,
-    "date": "2023-05-08",
-    "link": "https://www.lemon8-app.com/@liftlypapangkii/7230659480394957314?region=th",
-    "source": "Lemon8 · liftlypapang",
-    "image": "https://www.lemon8-app.com/seo/image?item_id=7230659480394957314&index=0&sign=5dcaf2b8b0f74c2748cc13189e897605",
-    "ck": 1,
-    "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/e349cd9d52ee46539d3b6d14fbb0e99d~tplv-sdweummd6v-text-logo-v1:QGxpZnRseXBhcGFuZ2tpaQ==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799517600&x-signature=ml%2BfemlEVty1veeX0M7153sAd%2FM%3D",
-    "tag": 1
    }
   ],
   "fetchedAt": "2026-12-23T04:43:01.812Z",
-  "reviewCount": 39,
+  "reviewCount": 44,
   "hours": "Mo-Su 10:00-18:00",
   "hoursSrc": "review"
  },
@@ -28963,7 +28962,7 @@
    }
   ],
   "fetchedAt": "2026-12-23T04:43:02.260Z",
-  "reviewCount": 39,
+  "reviewCount": 40,
   "hours": "Mo-Su 07:00-18:00",
   "hoursSrc": "review"
  },

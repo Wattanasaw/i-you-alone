@@ -7210,7 +7210,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 57,
+   "reviewCount": 60,
    "entry": {
     "free": true,
     "src": "typical"
@@ -8665,14 +8665,14 @@
      "tag": 1
     }
    ],
-   "reviewCount": 68,
+   "reviewCount": 71,
    "entry": {
     "tiers": [
      {
       "who": {
        "th": "ค่าเข้าชมถ้ำ",
-       "en": "Cave admission",
-       "zh": "洞穴门票"
+       "en": "Cave entrance fee",
+       "zh": "门票"
       },
       "price": 10,
       "n": 3,
@@ -14298,7 +14298,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 73,
+   "reviewCount": 75,
    "entry": {
     "free": true,
     "src": "typical"
@@ -21899,14 +21899,14 @@
      "tag": 1
     }
    ],
-   "reviewCount": 101,
+   "reviewCount": 106,
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "มอเตอร์ไซค์",
-       "en": "Motorcycle",
-       "zh": "摩托车"
+       "th": "ผู้ใหญ่",
+       "en": "Adult",
+       "zh": "成人"
       },
       "price": 20,
       "n": 1,
@@ -21920,11 +21920,6 @@
        "th": "ผู้ใหญ่",
        "en": "Adult",
        "zh": "成人"
-      },
-      "note": {
-       "th": "ค่าเข้าอุทยาน",
-       "en": "National park admission",
-       "zh": "国家公园门票"
       },
       "price": 60,
       "n": 2,
@@ -22964,7 +22959,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 8,
+   "reviewCount": 9,
    "entry": {
     "free": true,
     "src": "web"
@@ -23150,6 +23145,16 @@
      "tag": 1
     },
     {
+     "title": "ตลาดน้ำดอนหวาย",
+     "likes": 115,
+     "date": "2023-11-22",
+     "link": "https://www.lemon8-app.com/@thailandmarket15/7304120081649254913?region=th",
+     "source": "Lemon8 · คนวารินชาแนล",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7304120081649254913&index=0&sign=b9be79e4c9b8b7a3c52820d2b53f19c7",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "💥 อัปเดตตลาดน้ำดอนหวาย 2026 ของกินจุกๆ ใกล้กรุงเทพฯ แค่เอื้อม 🚗💨",
      "likes": 109,
      "date": "2026-05-10",
@@ -23181,20 +23186,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8EBA17aihmIfCRAgDDteEYLQ22tEtFgAFi9C2~tplv-sdweummd6v-text-logo-v1:QHBsb3lrdW5z:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=q%2FhbDSUy1KUBSMXo34lGLi80s2w%3D",
      "tag": 1
-    },
-    {
-     "title": "กินเที่ยว 1 วัน ที่จังหวัดนครปฐมทำอะไรดี❓",
-     "likes": 69,
-     "date": "2024-03-05",
-     "link": "https://www.lemon8-app.com/@arrayeejourney/7342775866310705665?region=th",
-     "source": "Lemon8 · ArrayeeJourney🌷",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7342775866310705665&index=0&sign=4e6e3c3a257e769832a1a3332d7991aa",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8DEGyhHEf09QM5CBmqDfBwth6EFAAsgAcvlIu~tplv-sdweummd6v-text-logo-v1:QGFycmF5ZWVqb3VybmV5:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=8EXVsoEIuBcZE3mYDXJ1p79ZBJg%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 52,
+   "reviewCount": 53,
    "entry": {
     "free": true,
     "src": "typical"
@@ -33929,7 +33923,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 29
+   "reviewCount": 31
   },
   {
    "id": "wd-Q549717",
@@ -40198,7 +40192,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 22,
+   "reviewCount": 24,
    "entry": {
     "thai": 40,
     "foreign": 200,
@@ -40323,11 +40317,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 33,
-   "entry": {
-    "free": true,
-    "src": "review"
-   }
+   "reviewCount": 34
   },
   {
    "id": "wd-Q13024422",
@@ -40614,7 +40604,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 53
+   "reviewCount": 54
   },
   {
    "id": "wd-Q49646699",
@@ -40770,7 +40760,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 39
+   "reviewCount": 40
   },
   {
    "id": "wd-Q1740652",
@@ -47304,7 +47294,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 11
+   "reviewCount": 12
   },
   {
    "id": "wd-Q41592689",
@@ -47502,7 +47492,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 31
+   "reviewCount": 32
   },
   {
    "id": "wd-Q49646651",
@@ -47679,7 +47669,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 56,
+   "reviewCount": 58,
    "entry": {
     "free": true,
     "src": "review1"
@@ -86795,7 +86785,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 37
+   "reviewCount": 40
   },
   {
    "id": "osm-n4467179689",
@@ -125080,23 +125070,23 @@
      "tag": 1
     }
    ],
-   "reviewCount": 50,
+   "reviewCount": 51,
    "nameEn": true,
    "menuPrice": {
     "min": 65,
-    "max": 95,
+    "max": 110,
     "items": [
      {
       "name": {
-       "th": "Hot chocolate",
+       "th": "ช็อกโกแลตร้อน",
        "en": "Hot chocolate"
       },
       "price": 65
      },
      {
       "name": {
-       "th": "Japanese Tea",
-       "en": "Japanese Tea"
+       "th": "ชาญี่ปุ่นร้อน",
+       "en": "Hot Japanese Tea"
       },
       "price": 65
      },
@@ -125109,21 +125099,21 @@
      },
      {
       "name": {
-       "th": "Chocolate Banana Bread",
+       "th": "ช็อกโกแลตบานาน่าเบรด",
        "en": "Chocolate Banana Bread"
       },
       "price": 70
      },
      {
       "name": {
-       "th": "Carrot Cake",
+       "th": "เค้กแครอท",
        "en": "Carrot Cake"
       },
       "price": 75
      },
      {
       "name": {
-       "th": "Ham & cheese Croissant",
+       "th": "ครัวซองต์แฮมชีส",
        "en": "Ham & cheese Croissant"
       },
       "price": 82
@@ -125975,7 +125965,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 28
+   "reviewCount": 33
   },
   {
    "id": "osm-n13148970212",
@@ -126580,56 +126570,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 26,
-   "menuPrice": {
-    "min": 60,
-    "max": 105,
-    "items": [
-     {
-      "name": {
-       "th": "maito (latte)",
-       "en": "Maito (Latte)"
-      },
-      "price": 60
-     },
-     {
-      "name": {
-       "th": "blondie (cappuccino)",
-       "en": "Blondie (Cappuccino)"
-      },
-      "price": 60
-     },
-     {
-      "name": {
-       "th": "tan (es-yen)",
-       "en": "Tan (Es-Yen)"
-      },
-      "price": 60
-     },
-     {
-      "name": {
-       "th": "dalgo",
-       "en": "Dalgo"
-      },
-      "price": 60
-     },
-     {
-      "name": {
-       "th": "Coconut Amber",
-       "en": "Coconut Amber"
-      },
-      "price": 90
-     },
-     {
-      "name": {
-       "th": "Honeycomb",
-       "en": "Honeycomb"
-      },
-      "price": 105
-     }
-    ],
-    "src": "review"
-   }
+   "reviewCount": 27
   },
   {
    "id": "osm-w751960765",
@@ -126751,7 +126692,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 37,
+   "reviewCount": 38,
    "nameEn": true
   },
   {
@@ -128500,6 +128441,16 @@
      "tag": 1
     },
     {
+     "title": "คาเฟ่สนามบินภูเก็ต 🛫",
+     "likes": 6,
+     "date": "2024-12-06",
+     "link": "https://www.lemon8-app.com/@kedsayaphak/7445240857009144337?region=th",
+     "source": "Lemon8 · Kedsayaphak",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7445240857009144337&index=0&sign=c6717c6d6c3c4c25a5307226a560f45f",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "8/5Runway Cafe",
      "likes": 3,
      "date": "2025-09-08",
@@ -128544,7 +128495,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 5
+   "reviewCount": 6
   },
   {
    "id": "osm-n13637593801",
@@ -129925,18 +129876,17 @@
      "tag": 1
     },
     {
-     "title": "🌿✨ ครัวบ้านสวน สไตล์อบอุ่น ดิบ เท่",
-     "likes": 228,
-     "date": "2025-02-22",
-     "link": "https://www.lemon8-app.com/@banbanideamiban/7474064512086245905?region=th",
-     "source": "Lemon8 · บ้านบ้าน ไอเดียไม่บ้าน",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7474064512086245905&index=0&sign=26949435fd180234a98d67ae69f7e0a9",
+     "title": "ครัวบ้านสวน🌾☘️",
+     "likes": 235,
+     "date": "2026-08-26",
+     "link": "https://www.lemon8-app.com/@p.praew2124/7678325204044481045?region=th",
+     "source": "Lemon8 · •แพรว (แพรวนภา)",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7678325204044481045&index=0&sign=b55e77955a1551966251aed6a3e4a1be",
      "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oAvbjAAoPFDP3EdyEqFEA4Df7cJbXfAQIrfNom~tplv-sdweummd6v-text-logo-v1:QGJhbmJhbmlkZWFtaWJhbg==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799344800&x-signature=ha0GzRmlboY0ujjwLhj%2BqPF8Bgs%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 24
+   "reviewCount": 27
   },
   {
    "id": "osm-w1306994421",
@@ -130149,6 +130099,16 @@
    "fetchedAt": "2026-12-22T04:06:06.582Z",
    "posts": [
     {
+     "title": "สูตรชาเกลือทะเลมะพร้าว starbucks! 🏝️🍯พี่คนสวยชอบที่สุด!",
+     "likes": 3204,
+     "date": "2026-02-24",
+     "link": "https://www.lemon8-app.com/@chinesesisterlala/7610410946154856967?region=th",
+     "source": "Lemon8 · Sunny_sissy",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7610410946154856967&index=0&sign=65b79088bbcf274f064308647331d162",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "แจกพิกัด! ถ่ายรูปพระอาทิตย์ตกที่ภูเก็ต 🧡✨",
      "likes": 407,
      "date": "2023-03-21",
@@ -130157,6 +130117,16 @@
      "image": "https://www.lemon8-app.com/seo/image?item_id=7212871257224724993&index=0&sign=9744d8c7f70a1bd35e62af8ba7b961de",
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/cd5ef7ac59d548b08f25e9a6ecdb1c17~tplv-sdweummd6v-text-logo-v1:QG5vb25ub25naw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799344800&x-signature=0kvNjXZnjRDqE8H%2FHryP%2FbNSH6E%3D",
+     "tag": 1
+    },
+    {
+     "title": "ต้นตำรับ sea salt milk tea ที่ขายไปแล้วกว่า 250 ล้านแก้ว 🌊🧂🧋💙 นัวได้ใจมาก 555",
+     "likes": 155,
+     "date": "2026-07-23",
+     "link": "https://www.lemon8-app.com/@phployy/7665595219248693777?region=th",
+     "source": "Lemon8 · phployy",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7665595219248693777&index=0&sign=cefca9010ff22e52670e8afdf09e7ed3",
+     "ck": 1,
      "tag": 1
     },
     {
@@ -130191,31 +130161,9 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/owf2Ee75j2VbAA7uYECtI063gAiaBzE2lwBQAi~tplv-sdweummd6v-text-logo-v1:QG1vbmF0YWNo:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799344800&x-signature=UUao8e3%2BQGwlnZkh%2FQqwFGFPTnA%3D",
      "tag": 1
-    },
-    {
-     "title": "ตัวตายตัวแทน jomalone sea salt wood sage ในงบ279บาท✨",
-     "likes": 46,
-     "date": "2024-02-05",
-     "link": "https://www.lemon8-app.com/@j.pytd/7332069385697493505?region=th",
-     "source": "Lemon8 · ᴛɪᴄʜᴀ.",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7332069385697493505&index=0&sign=478d42e59fd45c3a99ce15d29ff94301",
-     "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/ooLAMygIiIBE4QLiFlCCDyvfwAuB2eAAEmyJvb~tplv-sdweummd6v-text-logo-v1:QGoucHl0ZA==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799344800&x-signature=EFRGfI%2Bq5h8YmsF6vSj6TtB5zIY%3D",
-     "tag": 1
-    },
-    {
-     "title": "พาคู่หูหมาแมวไปทะเล 🐶🐱🏖️",
-     "likes": 38,
-     "date": "2023-07-11",
-     "link": "https://www.lemon8-app.com/@pimdaopluto/7254471870265836033?region=th",
-     "source": "Lemon8 · pimdao",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7254471870265836033&index=0&sign=88a70f292fcc2cc203bd27f8bc744d4b",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oUANofiyETb2pzN0I0EBdwA4CIheVyKQgACtE5~tplv-sdweummd6v-text-logo-v1:QHBpbWRhb3BsdXRv:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799344800&x-signature=k7oM8z3iEYmKsOnztWXCobHb%2BIA%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 32
+   "reviewCount": 36
   },
   {
    "id": "osm-n4201532390",
@@ -131817,6 +131765,16 @@
      "tag": 1
     },
     {
+     "title": "สั่งสุกี้จินดามากินที่บ้านแบบจุกๆๆๆ ให้น้ำซุปเยอะมากแม่",
+     "likes": 613,
+     "date": "2023-07-24",
+     "link": "https://www.lemon8-app.com/@the.oichyzchan.official/7259308598692479490?region=th",
+     "source": "Lemon8 · กินเที่ยวทุกที่โออิชิจัง",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7259308598692479490&index=0&sign=a7c039e2851c6907d880ee9cadcc30a1",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "กินสุกี้จินดา งบประหยัด 149 จบ",
      "likes": 468,
      "date": "2024-05-22",
@@ -131826,64 +131784,53 @@
      "ck": 1,
      "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oIQGTeptcE1m9l9BEmZgAQDgFKfAECAABI0NA1~tplv-sdweummd6v-text-logo-v1:QHRoYW5pLm5u:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=FYCDh5MYbC0bSEfQNbBOZ8F9%2BdM%3D",
      "tag": 1
-    },
-    {
-     "title": "‘สุกี้จินดา’ ร้านดังตามกระแส จนต้องมาตามรอยย‼️🥹",
-     "likes": 429,
-     "date": "2022-09-23",
-     "link": "https://www.lemon8-app.com/@justeatandburn/7146462217137963522?region=th",
-     "source": "Lemon8 · justeatandburn",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7146462217137963522&index=0&sign=8e5df8ebabdee722d63d457e1e0e9d73",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/28ecf6275c67484ea2f64bba7b05d39f~tplv-sdweummd6v-text-logo-v1:QGp1c3RlYXRhbmRidXJu:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=ZNIhSCkr5JWZUtDB1WPKlSXHkLY%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 84,
+   "reviewCount": 90,
    "nameEn": true,
    "menuPrice": {
     "min": 15,
-    "max": 50,
+    "max": 49,
     "items": [
      {
       "name": {
        "th": "วัตถุดิบไม้สีเขียว",
-       "en": "Green Skewer"
+       "en": "Green skewer"
       },
       "price": 10
      },
      {
       "name": {
        "th": "น้ำเปล่า",
-       "en": "Drinking Water"
+       "en": "Drinking water"
       },
       "price": 15
      },
      {
       "name": {
-       "th": "วัตถุดิบไม้สีส้ม/เหลือง",
-       "en": "Yellow Skewer"
+       "th": "วัตถุดิบไม้สีส้ม / ถาดเหลือง",
+       "en": "Orange skewer / Yellow tray"
       },
       "price": 20
      },
      {
       "name": {
        "th": "น้ำจิ้ม (เติมไม่อั้น)",
-       "en": "Dipping Sauce (Unlimited)"
+       "en": "Refillable dipping sauce"
       },
       "price": 30
      },
      {
       "name": {
        "th": "วัตถุดิบถาดแดง",
-       "en": "Red Tray"
+       "en": "Red tray"
       },
       "price": 30
      },
      {
       "name": {
-       "th": "น้ำซุป",
-       "en": "Soup Base"
+       "th": "ซุปต้นตำรับ (หม้อเดี่ยว)",
+       "en": "Original soup base"
       },
       "price": 49
      }
@@ -133211,7 +133158,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 35
+   "reviewCount": 37
   },
   {
    "id": "osm-n14087623913",
@@ -134313,7 +134260,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 41
+   "reviewCount": 47
   },
   {
    "id": "osm-n4920521125",
@@ -136533,7 +136480,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 32,
    "entry": {
     "free": true,
     "src": "typical"
@@ -137772,6 +137719,26 @@
      "tag": 1
     },
     {
+     "title": "Sriayuthaya Lion Park สวนสัตว์ใกล้กรุงเทพ",
+     "likes": 458,
+     "date": "2023-09-03",
+     "link": "https://www.lemon8-app.com/@ladyice3/7274637297063461377?region=th",
+     "source": "Lemon8 · Hellangel Ice",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7274637297063461377&index=0&sign=783a400e849916caf5453141bc89fafe",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "⚠️โดนลิงรุม ที่สวนสัตว์อยุธยา ⚠️ 🐒💗🌈",
+     "likes": 444,
+     "date": "2023-09-24",
+     "link": "https://www.lemon8-app.com/@papichayanat/7282407283064062465?region=th",
+     "source": "Lemon8 · 𝑵𝒂𝒕♡🍒👀💗🧤",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7282407283064062465&index=0&sign=ecfa35baee2a55e8f7029691edd459f1",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "อยุธยาก็มีสวนสัตว์นะ!! 😳 บุกเมืองกรุงเก่า ให้อาหารน้องยีราฟ 🦒💕",
      "likes": 443,
      "date": "2023-02-13",
@@ -137792,31 +137759,9 @@
      "ck": 1,
      "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/o8CytADuiEVf0Ad1Skf2Q12EAkqFI9l9BQgEmr~tplv-sdweummd6v-text-logo-v1:QGtvb2tra2lrX2ts:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1800532800&x-signature=HpY2c9E8OOHyI6NjS0xqy3DrSAA%3D",
      "tag": 1
-    },
-    {
-     "title": "สวนสัตว์ใกล้กทม.เดินทาง 2 ชม.ถึง🫧🚗💨",
-     "likes": 330,
-     "date": "2025-03-24",
-     "link": "https://www.lemon8-app.com/@xoyxoi_/7485304571762328065?region=th",
-     "source": "Lemon8 · 𝑺.",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7485304571762328065&index=0&sign=d22666d12de3a244ad620129f1891ca7",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oY4njpOuAEAqAtWDgEFM4IcDofer96SEB9CDhI~tplv-sdweummd6v-text-logo-v1:QHhveXhvaV8=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=732HH5A%2FMDAH31%2BpdubQ5%2F%2FDZNs%3D",
-     "tag": 1
-    },
-    {
-     "title": "ศรีอยุธยาไลอ้อนปาร์ค สวนสัตว์อยุธยา~~✨🐅🦒",
-     "likes": 244,
-     "date": "2025-04-07",
-     "link": "https://www.lemon8-app.com/@uarnaj_/7490520624499655175?region=th",
-     "source": "Lemon8 · 🌟",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7490520624499655175&index=0&sign=525da3ed1af90af3d89381a768dac587",
-     "ck": 1,
-     "thumb": "https://p16-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oc5A0BPi9gf8zwhURICv2cELAlEBiCeAB5DOrz~tplv-sdweummd6v-text-logo-v1:QHVhcm5hal8=:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1799431200&x-signature=Xt825p%2BME%2B%2FePyEFfriN6Sa5e2Y%3D",
-     "tag": 1
     }
    ],
-   "reviewCount": 47,
+   "reviewCount": 55,
    "nameEn": true
   },
   {
@@ -138009,7 +137954,48 @@
      "tag": 1
     }
    ],
-   "reviewCount": 46
+   "reviewCount": 49,
+   "entry": {
+    "tiers": [
+     {
+      "who": {
+       "th": "ตั๋วออนไลน์ (โปร Shopee)",
+       "en": "Online ticket (Shopee promo)",
+       "zh": "线上门票（Shopee促销）"
+      },
+      "note": {
+       "th": "โปรโมชั่น 2.2 บน Shopee",
+       "en": "Promo 2.2 on Shopee",
+       "zh": "Shopee 2.2 促销活动价"
+      },
+      "price": 199,
+      "n": 1,
+      "ids": [
+       "L5"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ตั๋วออนไลน์ (โปร Klook)",
+       "en": "Online ticket (Klook promo)",
+       "zh": "线上门票（Klook优惠）"
+      },
+      "note": {
+       "th": "จองผ่านแอป Klook",
+       "en": "Booked via Klook app",
+       "zh": "通过Klook购买"
+      },
+      "price": 440,
+      "n": 1,
+      "ids": [
+       "L4"
+      ],
+      "rv": true
+     }
+    ],
+    "src": "review1"
+   }
   },
   {
    "id": "osm-w1425301277",
@@ -138706,99 +138692,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 47,
-   "entry": {
-    "tiers": [
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (เฉพาะบัตรเข้าชม)",
-       "en": "Adult (Admission Ticket Only)",
-       "zh": "成人（仅门票）"
-      },
-      "price": 2100,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     },
-     {
-      "who": {
-       "th": "เด็ก (เฉพาะบัตรเข้าชม)",
-       "en": "Child (Admission Ticket Only)",
-       "zh": "儿童（仅门票）"
-      },
-      "note": {
-       "th": "ส่วนสูง 101-140 ซม.",
-       "en": "Height between 101-140 cm",
-       "zh": "身高 101-140 厘米"
-      },
-      "price": 2100,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     },
-     {
-      "who": {
-       "th": "เด็ก (บัตรเข้าชม + บุฟเฟต์มื้อค่ำ)",
-       "en": "Child (Admission Ticket + Buffet Dinner)",
-       "zh": "儿童（门票+自助晚餐）"
-      },
-      "note": {
-       "th": "ส่วนสูง 101-140 ซม.",
-       "en": "Height between 101-140 cm",
-       "zh": "身高 101-140 厘米"
-      },
-      "price": 2500,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (บัตรเข้าชม + บุฟเฟต์มื้อค่ำ)",
-       "en": "Adult (Admission Ticket + Buffet Dinner)",
-       "zh": "成人（门票+自助晚餐）"
-      },
-      "price": 2600,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     },
-     {
-      "who": {
-       "th": "เด็ก (แพ็กเกจ 2 สวนสนุก: คาร์นิวัล เมจิก และ ภูเก็",
-       "en": "Child (2-Park Combo Package)",
-       "zh": "儿童（双园套票）"
-      },
-      "note": {
-       "th": "ส่วนสูง 101-140 ซม.",
-       "en": "Height between 101-140 cm",
-       "zh": "身高 101-140 厘米"
-      },
-      "price": 3700,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     },
-     {
-      "who": {
-       "th": "ผู้ใหญ่ (แพ็กเกจ 2 สวนสนุก: คาร์นิวัล เมจิก และ ภู",
-       "en": "Adult (2-Park Combo Package)",
-       "zh": "成人（双园套票）"
-      },
-      "price": 3800,
-      "n": 1,
-      "ids": [
-       "W"
-      ]
-     }
-    ],
-    "src": "web"
-   }
+   "reviewCount": 55
   },
   {
    "id": "osm-n1696984912",
@@ -139558,7 +139452,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 30,
+   "reviewCount": 32,
    "entry": {
     "tiers": [
      {
@@ -139568,10 +139462,11 @@
        "zh": "成人"
       },
       "price": 200,
-      "n": 2,
+      "n": 3,
       "ids": [
        "L2",
-       "L5"
+       "L5",
+       "L8"
       ],
       "rv": true
      }
@@ -140217,14 +140112,14 @@
      "tag": 1
     }
    ],
-   "reviewCount": 49,
+   "reviewCount": 50,
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "เด็ก (คนไทย)",
-       "en": "Child (Thai)",
-       "zh": "儿童（泰国人）"
+       "th": "เด็ก / นักเรียน / นักศึกษา (ชาวไทย)",
+       "en": "Thai Child / Student",
+       "zh": "泰国儿童/学生"
       },
       "price": 20,
       "n": 2,
@@ -140236,9 +140131,9 @@
      },
      {
       "who": {
-       "th": "ผู้ใหญ่ (คนไทย)",
-       "en": "Adult (Thai)",
-       "zh": "成人（泰国人）"
+       "th": "ผู้ใหญ่ (ชาวไทย)",
+       "en": "Thai Adult",
+       "zh": "泰国成人"
       },
       "price": 40,
       "n": 2,
@@ -140251,8 +140146,8 @@
      {
       "who": {
        "th": "เด็ก (ชาวต่างชาติ)",
-       "en": "Child (Foreigner)",
-       "zh": "儿童（外国人）"
+       "en": "Foreign Child",
+       "zh": "外籍儿童"
       },
       "price": 100,
       "n": 1,
@@ -140264,8 +140159,8 @@
      {
       "who": {
        "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
-       "en": "Adult (Foreigner)",
-       "zh": "成人（外国人）"
+       "en": "Foreign Adult",
+       "zh": "外籍成人"
       },
       "price": 200,
       "n": 1,
@@ -140647,13 +140542,13 @@
      "tag": 1
     }
    ],
-   "reviewCount": 103,
+   "reviewCount": 108,
    "entry": {
     "tiers": [
      {
       "who": {
-       "th": "คนไทย",
-       "en": "Thai citizen",
+       "th": "ชาวไทย",
+       "en": "Thai Citizen",
        "zh": "泰国公民"
       },
       "price": 10,
@@ -140669,7 +140564,7 @@
       "who": {
        "th": "ชาวต่างชาติ",
        "en": "Foreigner",
-       "zh": "外国人"
+       "zh": "外籍游客"
       },
       "price": 50,
       "n": 2,
@@ -141547,6 +141442,16 @@
      "tag": 1
     },
     {
+     "title": "ASMR Vlog พามาเติมชาไทยขูดฟิน ๆ ที่บ้านอาม่าคาเฟ่ 🏠🧡",
+     "likes": 12,
+     "date": "2026-01-19",
+     "link": "https://www.lemon8-app.com/@ban_ar_ma/7597009972941095432?region=th",
+     "source": "Lemon8 · BAN AR-MA(บ้านอาม่าชลบุรี)",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7597009972941095432&index=0&sign=a400e33ff158a01ff88c677c61f05424",
+     "ck": 1,
+     "tag": 1
+    },
+    {
      "title": "แนะนำคาเฟ่นครนายกเปิดใหม่!🦋🌳🍂",
      "likes": 7,
      "date": "2025-08-23",
@@ -141569,7 +141474,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 4
+   "reviewCount": 5
   },
   {
    "id": "osm-w415442666",
@@ -141911,18 +141816,17 @@
      "tag": 1
     },
     {
-     "title": "กาดกองต้า จ.ลำปาง",
-     "likes": 38,
-     "date": "2024-06-07",
-     "link": "https://www.lemon8-app.com/@bowling.pakamas/7377592906363847185?region=th",
-     "source": "Lemon8 · โบลิ่งรีวิว",
-     "image": "https://www.lemon8-app.com/seo/image?item_id=7377592906363847185&index=0&sign=7146a78b348d29900abd95b8c4cbb427",
+     "title": "ถนนคนเดินที่ลำปาง ฟิลย้อนวันวาน ✨💕",
+     "likes": 46,
+     "date": "2024-10-25",
+     "link": "https://www.lemon8-app.com/@bellbrw/7429536454453281297?region=th",
+     "source": "Lemon8 · bellrtnwd",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7429536454453281297&index=0&sign=e614363a697d20dedb0acbeada8d31ac",
      "ck": 1,
-     "thumb": "https://p19-lemon8-sg-sign.tiktokcdn-us.com/tos-alisg-v-a3e477-sg/oAHgIgCmBgAQHDtYAELpfApEER6DYF6qnQ9ez9~tplv-sdweummd6v-text-logo-v1:QGJvd2xpbmcucGFrYW1hcw==:q75.jpeg?lk3s=c7f08e79&source=lemon8_seo&x-expires=1800532800&x-signature=u2QtD%2FbTjieNMKWtqwj1oehsxNk%3D",
      "tag": 1
     }
    ],
-   "reviewCount": 46,
+   "reviewCount": 48,
    "entry": {
     "free": true,
     "src": "typical"
@@ -143219,7 +143123,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 32,
+   "reviewCount": 33,
    "nameEn": true,
    "websiteDead": "http://www.camel-republic.com/"
   },
@@ -143950,7 +143854,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 29,
+   "reviewCount": 32,
    "entry": {
     "free": true,
     "src": "typical"
@@ -144246,7 +144150,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 35,
+   "reviewCount": 36,
    "entry": {
     "free": true,
     "src": "typical"
@@ -173084,8 +172988,6 @@
     }
    ],
    "reviewCount": 31,
-   "hours": "Mo-Su 06:00-18:00",
-   "hoursSrc": "review1",
    "entry": {
     "tiers": [
      {
@@ -173116,7 +173018,9 @@
      }
     ],
     "src": "review1"
-   }
+   },
+   "hours": "Mo-Su 06:00-18:00",
+   "hoursSrc": "review1"
   },
   {
    "id": "osm-n1539444748",
@@ -191927,12 +191831,12 @@
     }
    ],
    "reviewCount": 75,
-   "hours": "Mo-Su 08:30-16:30",
-   "hoursSrc": "review1",
    "entry": {
     "free": true,
     "src": "review1"
-   }
+   },
+   "hours": "Mo-Su 08:30-16:30",
+   "hoursSrc": "review1"
   },
   {
    "id": "osm-w50196580",
@@ -268699,7 +268603,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 67,
+   "reviewCount": 69,
    "entry": {
     "tiers": [
      {
@@ -269101,7 +269005,7 @@
      "tag": 1
     }
    ],
-   "reviewCount": 67,
+   "reviewCount": 69,
    "entry": {
     "tiers": [
      {
