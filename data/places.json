@@ -308739,7 +308739,119 @@
    "summary": {},
    "fetchedAt": "2026-12-23T03:30:38.634Z",
    "districtEn": "Hat Yai",
-   "district": "หาดใหญ่"
+   "district": "หาดใหญ่",
+   "posts": [
+    {
+     "title": "✨พาชิม ꒰ซาลาเปาโกอ้วน꒱ 🥟🍴 ซาลาเปาขึ้นห้างที่มีสาขาเยอะมาก!",
+     "likes": 108,
+     "date": "2022-11-23",
+     "link": "https://www.lemon8-app.com/@pagingko/7169183379479429633?region=th",
+     "source": "Lemon8 · PagingKo🦦🫧",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7169183379479429633&index=0&sign=57f228c12c03940cf1bbe57bab6af198",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ซาลาเปาโกอ้วน' ความอร่อยที่ไม่ใช่แค่ซาลาเปา!!",
+     "likes": 52,
+     "date": "2023-02-10",
+     "link": "https://www.lemon8-app.com/@soyisalittlebusy/7198663440703980033?region=th",
+     "source": "Lemon8 · S o y a.",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7198663440703980033&index=0&sign=5751199146f2d520e36b069a3c53bca4",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "#รีวิวซาลาเปาโกอ้วน",
+     "likes": 19,
+     "date": "2023-07-16",
+     "link": "https://www.lemon8-app.com/@stang_48/7256328429530776065?region=th",
+     "source": "Lemon8 · StangPu",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7256328429530776065&index=0&sign=6506b9065e509bbac8c7834d7d24dfea",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ซาลาเปาทอด ต้องโกอ้วน เท่านั้น!!",
+     "likes": 13,
+     "date": "2026-02-27",
+     "link": "https://www.lemon8-app.com/@bhtonhom/7611457104053895698?region=th",
+     "source": "Lemon8 · ต้นหอมบอกต่อ",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7611457104053895698&index=0&sign=549f638c2db92077ba86dc583d042cef",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ซาลาเปาโกอ้วน",
+     "likes": 13,
+     "date": "2024-01-12",
+     "link": "https://www.lemon8-app.com/@arna..ks/7323147514591445505?region=th",
+     "source": "Lemon8 · ArnaPK",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7323147514591445505&index=0&sign=fce8adc01f1d99e4861c1f3fada8ff4c",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "\"ซาลาเปาโกอ้วน\"ต้นตำหรับ 🥢🥠🥟",
+     "likes": 13,
+     "date": "2023-06-15",
+     "link": "https://www.lemon8-app.com/@kormamalaew/7244697334896951809?region=th",
+     "source": "Lemon8 · tong_sg84",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7244697334896951809&index=0&sign=0d318df93c4268ab0b99b2c339f5c33a",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 29,
+   "menuPrice": {
+    "min": 35,
+    "max": 60,
+    "items": [
+     {
+      "name": {
+       "th": "ซาลาเปาทอดถั่วแดงไข่เค็ม",
+       "en": "Fried Red Bean and Salted Egg Bun"
+      },
+      "price": 34
+     },
+     {
+      "name": {
+       "th": "ซาลาเปาหมูย่างชาโคล",
+       "en": "Charcoal Grilled Pork Bun"
+      },
+      "price": 35
+     },
+     {
+      "name": {
+       "th": "ซาลาเปาทอดครีมคัสตาร์ด",
+       "en": "Fried Custard Bun"
+      },
+      "price": 42
+     },
+     {
+      "name": {
+       "th": "ซาลาเปาทอดเผือกไข่เค็ม",
+       "en": "Fried Taro and Salted Egg Bun"
+      },
+      "price": 42
+     },
+     {
+      "name": {
+       "th": "หมั่นโถวปิ้งเนยนม",
+       "en": "Grilled Mantou with Butter and Condensed"
+      },
+      "price": 45
+     },
+     {
+      "name": {
+       "th": "ขนมจีบกุ้ง+หมู",
+       "en": "Shrimp and Pork Dumplings"
+      },
+      "price": 60
+     }
+    ],
+    "src": "review"
+   }
   },
   {
    "id": "osm-n6793032375",
