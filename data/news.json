@@ -1,12 +1,460 @@
 {
-  "updatedAt": "2026-12-23T03:18:07.238Z",
+  "updatedAt": "2026-12-24T03:10:03.524Z",
   "items": [
+    {
+      "title": "ไม่มีใครคิดว่าคุณทำได้ จนกว่าคุณจะเริ่มลงมือทำจริงๆ",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY0hnOXBndElOYmxvcTlpLXdCZXBUWHB3WHpobmtRZ1Vab2tHWGpvX2VzVms0RkIwMTJsNjE1VF9seVRKT3RQeDYzdTZ1dlNtYTJZRk9FM3NZZWhnYk1NQ0J0dUZqWElZN1d4aFlfMXBqWHl3MFFuOVlqMDV1MVBMVklpMW8yWUl3SW1ESg?oc=5",
+      "pubDate": "2026-12-24T02:16:48.000Z",
+      "source": "Vietnam.vn",
+      "category": "social"
+    },
+    {
+      "title": "10 ปี เถื่อนทราเวล จากออนไลน์สู่พื้นที่ศิลปะ",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzcUhVTmhqeUJFNWN6Wm1iclptM0ZwanA1YUxUd1VNREw5cV9keTFpZkg0TVc0VGhmQkcxRnRzQ3hRMXF0bFJwVzcxRFZDOVJYdlp4TV9VcnhfS3c3cVZ0aENR?oc=5",
+      "pubDate": "2026-12-24T02:14:38.000Z",
+      "source": "TrueID Entertainment",
+      "category": "exhibition"
+    },
+    {
+      "title": "ศิลปินรุ่นใหม่",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4T2Y0dTFheFJxZ2V2NFFuZWJGdmk3dU1nVlZlRlA0ZDVUZEpYWks2V3lYck1uanNUNmliOTFvRFN0OUZMS1d3UlhNUS1NV1hCcGZmU3VyaWhDZW42NDlSY0hUTEpRQ0d5VzJ3?oc=5",
+      "pubDate": "2026-12-24T01:50:33.000Z",
+      "source": "Sortir à Paris",
+      "category": "exhibition"
+    },
+    {
+      "title": "สยามพารากอน ชวนสัมผัส “รอยประทับแห่งมูลค่า” (IMPRINTED VALUE) นิทรรศการเดี่ยวโดย วิษณุพงษ์ หนูนันท์ ถ่ายทอดร่องรอยชีวิต ความทรงจำ และความหมายของ “ธนบัตร” ผ่านงานศิลปะร่วมสมั",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TN0RkVXg5LU9IY0Y3YnJIdkw2Q2Qwd0RSdkVia0xZWFJkZ3pvTEZ1dEFVOVowMHJHSXh4NmdNdHpQYUNwRzdYSmVYMW5aQzBX?oc=5",
+      "pubDate": "2026-12-24T00:53:46.000Z",
+      "source": "สยามรัฐ",
+      "category": "exhibition"
+    },
+    {
+      "title": "กิจกรรมในปารีสที่ไม่ควรพลาดในสุดสัปดาห์นี้!",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeVdrTWNWOHU2Zk1XZWlIYk9NU3REVVNJd2V0V2RnVXVYcVRsbHc2RHE1S2J0Q0FtYmxZdW9oTW96YVJUYVZjd05WeXVrVVF0MUJLcDNWSk8zbnVua0I1ZElwcVVKcnBqMnZOUmpTRWpNWHVYY29JRzJieUJMNmRIWFM5R1FCTUJtUlJES1lIZUkzdXVKZVpYOWU5NTBleFRpMUJ2ZXQwaXAxUkwzUHNjTDdrb3JzRERXZUY5a25SczhPdTRBRl9fa3VLdDF6UVRtQXZMWldVcWpTcHpkYTZreS1ydHUzbXg2R0V6VVgzY05KOGc3MU5EX1B1S1VjUldGZWR2b3lwMTJsYl9KTUgzbkFCSQ?oc=5",
+      "pubDate": "2026-12-24T00:09:24.000Z",
+      "source": "Sortir à Paris",
+      "category": "nightlife"
+    },
+    {
+      "title": "เทศกาลกีเยน ณ วัดชุมชนเก่าแก่ 200 ปี ในนครโฮจิมินห์: ประชาชนตั้งแท่นบูชาหน้าบ้านของตน",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmN0X0lhNWcyYi1VcHJ4SHcxM0FhZjBZX29SaFBIa2lmNHhUVV80Y1F6a0x2bnJVY0pRZXVkRFBWdXB2Ry1udFNJZXN6TndnTkJlRDdmbHJiZmI0T0NYNWNWT2RpT3NDN2hRbjlkLTRwV2E0V29uRzg2SFRqR3pyWml5U0lNM3FiYUVjd0k1aHB2Y2xtdVJLdkFaLUdueHBVYUEwZmpOQUVQa3dQ?oc=5",
+      "pubDate": "2026-12-23T23:17:08.000Z",
+      "source": "Vietnam.vn",
+      "category": "festival"
+    },
+    {
+      "title": "จากเส้นทางในรั้วสู่ก้าวแห่งสุขภาพ มฟล.ชวนวิ่งรับลมหนาว ‘MFU NIGHT RUN 2027’",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GcTkyeVRfVHNVVUF1N3pHMXdtQks3WURjOWxiazdfR3k0THJnV3c2ZzRsMm5obHlMRjFhQ0c3YjFkMnFDYzJlRmxYOUlGR0MwdXNfaDl6Sl9sZmllcjhSVQ?oc=5",
+      "pubDate": "2026-12-23T23:09:02.000Z",
+      "source": "แนวหน้า",
+      "category": "run"
+    },
+    {
+      "title": "รุสตัม ยูนูซอฟ ดาวรุ่งไร้พ่ายท้าชนจอมบู๊เจ้าถิ่น ป้อมเพชร ป๋องสุพรรณ พีเค. ศึก ONE ลุมพินี 184",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hMjZYbDRfZmlndkhKVGFuYll3QTJ0WkhDTm5kTzQtNVRWaVdjUF9PdEhxekVHUVE5MnRVVUE3bjZQZWhWdHVtNWJoMHBsQks3ZFpzOXI3TnNHNDFSQ3RrZ3hR?oc=5",
+      "pubDate": "2026-12-23T21:00:44.000Z",
+      "source": "มติชนออนไลน์",
+      "category": "outdoor"
+    },
+    {
+      "title": "ดูONE ลุมพินี HEROES | คู่มวยเดือดจาก ONE ลุมพินี 180 ย้อนหลัง | CH7ON ช่อง 7HD",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wZXpKN2d4ajkxR3dHYjNCcUs5Y2xVS29DTFhBYWdTQWR0UDV3YW5PY1gxc205Y1ZlNEUtdmN6UjR0UzFFaUJKZV91M1hoVi1lQnZRVVdhY3lWN1o5Z3lMaWp6T21UUGtkVG12Q1FiWVB6R28?oc=5",
+      "pubDate": "2026-12-23T18:39:39.000Z",
+      "source": "www.ch7.com",
+      "category": "outdoor"
+    },
+    {
+      "title": "ภาพถ่ายศิลปะเกือบ 100 ภาพที่ depicting Lao Cai ถูกนำมาจัดแสดงในกรุงฮานอย",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDBITnA3LXNkZWNMVzNJWi0tSXJ6TnBnLTRwYW5yVnpKNUVvcmNldUdHaWpsN2pkcW9rdnNydGVwZ3N1aTFQMEU0WktMd0k3NllmZWhFYXU4U19LWDhhRVQxUjRVOWpZWXU1c2JDaFRFa19obEw5dkRzeEtwaHRvbzcxZ2lPcG1GRWl0eTh2RUtVMGlneXZwcnM0bw?oc=5",
+      "pubDate": "2026-12-23T18:19:12.000Z",
+      "source": "Vietnam.vn",
+      "category": "exhibition"
+    },
+    {
+      "title": "แค่สวยก็ผิด!? คอสเพลเยอร์เกาหลี Rodol โดนหาว่าเป็น AI เพราะเนียนเกินมนุษย์ ทำแฟนคลับแห่ปกป้อง",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nek5NR2NjZTZYa1BqNlZwTUU2WnhWMjNYczdoa2ZuUGh3b19rMFNROHVXRy1IdU1BZld0d19xZ2s1T3ZzeTRmMDRrNUpaeWtQMHh5c2d1TG9DMVZNdTQtWWVn?oc=5",
+      "pubDate": "2026-12-23T17:21:00.000Z",
+      "source": "Online Station",
+      "category": "anime"
+    },
+    {
+      "title": "ตรวจสอบให้แน่ใจว่ามีหนังสือเรียนครบถ้วนก่อนวันที่ 15 สิงหาคม 2560",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMG9pOWlVTE9KbS02Njl5bEFYSmNBUDY0ajVDX0llWXlWd25zWGxVRlZpZDJvcjdlNmVkLWw2dHZxak91YXc4QWt1b3hnVVVKUEY3OVYxMkFEOTVkTFBwZ3ZIbGwwYnl5dG1tU044S3JaR0dSM3c3b3A2RDQ4UDNycGRiamlDZFlVQWlmQktR?oc=5",
+      "pubDate": "2026-12-23T16:06:53.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "Nowhere Train เกมสยองขวัญแนวจับผิดผู้โดยสาร ได้แรงบันดาลใจจาก The Last Elevator",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSE05VDRzb3R3MTVQLV9ZQ0VBSnFwYW1JX2VaZXo2a0lXcE43VEZnVzBYN0E4ZmMxNFp4U0pCLTdLU3UybFlEVmdWaU5DR2RlQnpZTDgxY2pzYnJQZklDcVZxS2J4QXhwM0lqNGZOMVhkU2FsU0ZUalZUSFZtNDRfRGZKbWRYalVWcXc?oc=5",
+      "pubDate": "2026-12-23T16:03:55.000Z",
+      "source": "Thisisgame Thailand",
+      "category": "anime"
+    },
+    {
+      "title": "เอคิเด็น สตาด ฟรองเซส์ 2027 เปิดรับสมัครวิ่งมาราธอนผลัดที่สนามสตาด ฌ็อง บูแอง",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVHdrbXRUUEFWTzExbHFFQklRemZQZWxVajFqeWM1dVJ4UDhuMGZaX0QxdFZ4ZTgwcXQ2WXp1d1g2RmZBaG9FTG9JM2ZNdFBpeDVfLXVQTWs0bXV6YWdlLWN6bGVWM1pUeVFKUm9vS2pzT01nUFRVZi04cVZ5eUFGczdQaHVHZ2pNUldmVjVkaWZfd0had1JvRmhydUJjT3VzNjcyeGY1RWRlc3lOYkVYdzRXUk82cDgxZjJuZGZJZGdkUTFQbGN3MXNOaElDMUx4M2JpR1ZYVG0zSzl3cFpFMUhXaXFBOXVTbW5maV92dlRnM0xfOEFERQ?oc=5",
+      "pubDate": "2026-12-23T15:34:24.000Z",
+      "source": "Sortir à Paris",
+      "category": "run"
+    },
+    {
+      "title": "ข้อเสนอเพื่อปฏิรูปโรงเรียนมัธยมปลายเฉพาะทาง โดยคงเกณฑ์การรับนักเรียนตามชั้นเรียนเฉพาะทางไว้",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXR6a0NLdXNHZFhTcF8xR1FlR2RmZkN0U2JBb1VTMllMem8yTGNQbnRzUHh5UnZ6MWZmcGM0Y0lveXhqZFRjRVd1NUZqTmRBaUJfdk9mWmg0SklYekctcmcyMzVHRTBGcFZYZGpqS2RWLUZPSWlDaWRHLU1haUVGaTExODQwNmtwaXpicGR6UDJoemRucGFxNWJMRXo?oc=5",
+      "pubDate": "2026-12-23T15:19:30.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "JAY B เตรียมพาอากาเซออกจากกรอบเดิม สู่ฤดูหนาวบทใหม่ในแฟนคอนครั้งแรกที่ไทย 6-7 มี.ค. 2027 ณ อิมแพ็ค อารีน่า",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrZmZDUWI0WEJwNDNEZjREUEJrRlF5TlZBczZxN1k1SmhZVmRlbmJhZVhEQ1I4WjFOS3FPY0k2Sk5xQUpyRl9IYXFvZFYzODN1anlGa3VUa29xb2VQYjNLOUF5UFlMMWNWVnh0YTVjV3B2TzA?oc=5",
+      "pubDate": "2026-12-23T15:06:42.000Z",
+      "source": "Korseries",
+      "category": "fanmeet"
+    },
+    {
+      "title": "ปารีส : 20 คอนเสิร์ตใหญ่ที่ห้ามพลาดในปี 2027",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNamI2dGtSNldQYnlsZVdXRXV6czRMV0Nnd09zTzVjVzV0N0dzaHRDZi1TMUJ4VURHTm9yd3lNQld4X3N1Y2F0QTItVi04WFpBX2RGQUU3d0VYTXdRbWM1cGpPVlVTUU91QnlTZFEwNEdnRjc5V1JBXzBVTEdWWFZ4QmNxVTRUdS1fZFZuNFcxbDNPcDdOZHVEcGRGbXozUi1XX0NJMVBmbXJBT2pSZUdvQy1jTFBLUjZYZC1NUkVaVm5iQlhnNk1fWGtqa2lTTXZpODl4TXlKYmFNbllOUHlsNzBza0ZjaU9fNUFlWTVtajBfZw?oc=5",
+      "pubDate": "2026-12-23T14:39:32.000Z",
+      "source": "Sortir à Paris",
+      "category": "concert",
+      "draft": {
+        "title": "ปารีส : 20 คอนเสิร์ตใหญ่ที่ห้ามพลาดในปี 2027",
+        "category": "concert",
+        "startDate": null,
+        "endDate": null,
+        "summary": "บทความรวบรวมรายชื่อคอนเสิร์ตใหญ่จำนวน 20 งานที่มีกำหนดจัดขึ้นในกรุงปารีส ประเทศฝรั่งเศส ตลอดปี 2027"
+      }
+    },
+    {
+      "title": "สถานีตำรวจไล่เจา: เพิ่มขีดความสามารถในการรับเรื่องร้องเรียนจากประชาชน การจัดการข้อร้องเรียนและคำร้อง และการป้องกันและปราบปรามการทุจริต",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeGpWdFhIblZJYXZGTmhWeEpPX3Y2UE5TTGVuZTYxVDM4OTU4RWtSeDR0Z25WOUlVdlc0ZmJ5eE5zcVNuOXRMWlJ0NGVGak8yYzlQa3ZieVFMNTloMHpsbmFKTE1uQ08xUWF6bXpZOEpwbFBpRGNmTGJlZ3ZWZDZxalRhbm5oMkNOMGlSNlVva2FQWnhEQUVWVV9NU0RDRkYzdm9MZDdSVWx4a19oczhhcnlJQjU?oc=5",
+      "pubDate": "2026-12-23T14:12:59.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "The Second Law เถื่อนทราเวล ยกฟุตเทจมาโชว์",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WZUt4aVVrZENWRmVjWXhJaUFFTGtxa2RINGVFengzWTZXMGdVNC1lSHlUTWRfWnp1ajVNV2pUTmMwWGw2WHVHUXFjVVdtcnJBMnhwVlJSN0s?oc=5",
+      "pubDate": "2026-12-23T14:05:22.000Z",
+      "source": "TrueID",
+      "category": "exhibition"
+    },
+    {
+      "title": "คนหนุ่มสาวมักเร่งรีบเพื่อให้ทันกำหนดส่งงาน ในขณะที่พ่อแม่สูงวัยต้องการเพื่อนคุย",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMFliTzZhXzhMUjljdlM3ZWtwRzFESmhnbW9oTGxHUnI1T2FCdFpJN2dvWEJEV3Buc3lxd0hUYTJUTkZsRk5Dd1dvOWo2YVE1ajBpdV9PQkFLRzA4bEs0QmhOQTIwYjZEQ3U3MnVfalVWTC1TbjZFUWNDTG15cUhNWlhCcDd0bkE?oc=5",
+      "pubDate": "2026-12-23T14:01:53.000Z",
+      "source": "Vietnam.vn",
+      "category": "social"
+    },
+    {
+      "title": "งามไส้! ทนายอั๋นแฉไลน์กลุ่ม อสม.บุรีรัมย์ อ้างถูกระดมลงชื่อหนุนแก้กฎหมายบัตรทอง จับตาปูทางให้ประชาชนร่วมจ่าย!",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14Z1hXeWI5dkNraVNxOG94UnYxeUdQU0NGVi00OHUxanpmZ090MTJqczBfU1dKMXBuM1p6THZjTm1RN29MRzdDRE5iWVpmeUN2Um1xcg?oc=5",
+      "pubDate": "2026-12-23T13:05:00.000Z",
+      "source": "News1Live",
+      "category": "motor"
+    },
+    {
+      "title": "นครโฮจิมินห์: พิธีเปิดงานเทศกาลกีเยนครั้งยิ่งใหญ่ ณ ศาลาประชาคมโบราณอายุ 300 ปี",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVVJZTGpHN2owYXJaLW9QVFY2bGJmMV9uN1EwaFVYblZSSnBGWDg2OEdpYkdRWVpmb3J4VEpRc3BWRjZmWnhPWTJTMkQxS2h6WklXRTJsa25yWjFfT1c2YjF4dTdCOWNWZjEtUmFjTDBQV0M1UG5POTlxcDBvVmVKNTZxSExjOU5OVm8tLW9wenVMU3hqVERPaA?oc=5",
+      "pubDate": "2026-12-23T13:04:23.000Z",
+      "source": "Vietnam.vn",
+      "category": "festival"
+    },
+    {
+      "title": "IU ปักหมุดกรุงเทพฯ ที่แรก ส่งคลิปถึงแฟนไทย เตรียมเปิดฉากเวิลด์ทัวร์ 2027 IU WORLD TOUR CONCERT IN BANGKOK 16-17 ม.ค. 2027 ณ ราชมังคลากีฬาสถาน",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12Vjk4TXppZzluWndVazVpMTAzb191czZSUTVqbXNHSHo4d0xhbUVUdVpyU2x4VlBILU1TcnlyRm83VnB4NmZ3ZENQaXh3bmw2NFgtVEdkcw?oc=5",
+      "pubDate": "2026-12-23T12:54:07.000Z",
+      "source": "สำนักข่าวบริคอินโฟ",
+      "category": "fanmeet"
+    },
+    {
+      "title": "“รุสตัม ยูนูซอฟ” ชิงชัย “ป้อมเพชร ป๋องสุพรรณ พีเค.” ลุ้นคว้าสัญญา ONE ศึก ONE ลุมพินี 184",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTVqRlBCd25oNXhtbTItLXBYR3dSeWI5STVOLXhuekZvY2pGOEM3VkhSU3c2bERaanJvMHd0VlBqSlhXY0VqVUxpclpvaXpId0RSUWlKaW9UZlRmMWNQRk5pQlhpY2JjRUdhMTBVYVRRLVotenpWZldzeWl1NmhfVg?oc=5",
+      "pubDate": "2026-12-23T12:31:20.000Z",
+      "source": "ONE Championship",
+      "category": "outdoor"
+    },
+    {
+      "title": "เปิดลิสต์ 7 จุดหมายปลายทางสุดพิเศษ ที่ควรค่าแก่การออกเดินทางในปี 2570",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKR1pQcGpHVkFmbFBoel8tMWpnUjhVNmtRRmhMd0M2Um55eXpvem84ODJhcTFCMVdKZmJmeXh6YTlBUmZ2Z3pZdjF0R1pYSjh6d25Rbw?oc=5",
+      "pubDate": "2026-12-23T11:48:32.000Z",
+      "source": "News1Live",
+      "category": "book"
+    },
+    {
+      "title": "มาราธอนเทียนฟง - เดียนเบียนดิสคัฟเวอรี 2026: หนึ่งการแข่งขัน ประสบการณ์นับไม่ถ้วน",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZFNjM3NnNjNVVERfUy1kMnBEd3lYQVNXRWcwTlBTR3F0RUhxUFByOGFxWGt5LU5fSmR4VHkwbHRYZ2xESzlQT2phNTY4QU0yazNpckZDU2xjSnBQb29idlpFdmhrelh1UjRrcThxS0JUdXpra25FX3NROGtDdEJ6YW1OVWx5N1J2SXdBbnZfUTNhTEZUSW0xWmRkanVNRDRiV1VFZVlCTWg1Zw?oc=5",
+      "pubDate": "2026-12-23T11:18:32.000Z",
+      "source": "Vietnam.vn",
+      "category": "social"
+    },
+    {
+      "title": "อบจ.ภูเก็ต เปิดตัว \"THE TAKEOFF RUN 2027 : LOVE EDITION\"ชวนวิ่งรับวาเลนไทน์ ณ หาดไม้ขาว",
+      "link": "https://news.google.com/rss/articles/CBMipgVBVV95cUxPU1lKRGNtd0lTTlVXVmhMX05FdXRUNU9iUk5fTGlld0RkOHI4cWhNZFFWZ1hxUDlLN2tIdWhGX2lnb1dvT1pzWTZwVXJyVEFXSmZzQXVORUJiVDY0N0tmTkxYVDIzaVN1MDBQOGdkMXpKblFNOHZ3dTcwY2FTOEotckxwaE1pdzh3RE5kZzNWVjdBQ1hGWmZxZm1zQTNYOEV4d29ZZm5kRlJtTVlTTUp5XzVyNTZha25XbDI2aWhDY2EzN0ZpeVVPRzRxcHViNjFYQ2s0MHFCLWlCVjlOOUtwekJFU3F3MWdkVFYtdFpqRDhETVFIRnBKdWhZZ19OdWlPcXRvT1NRV29jcGhQREJ6Vng1cXhlellneGlMaWJjY3lEaU9hOFBDaV9BQ2QyQlItbnFBSnUzS2NqUXpSbmZQM244VWxDY0dxUG5XTEJNZ0ZfMlhNREFHb1dIOVVYdWszdVduY0xMU0ZjeWxKYkxPZXczZExQb2ZHV29VOFYtTDRCVTc4d2hsdTlJVE1vMUhhRFBhTmtUVkczZTBSX3JBSHVMMG1LMXFlNTZVc0ExY3BNU293ZVhJQlZsWUFNRlRESDRWcElqM2Y1M1Uza3pldkEtLWRxYnhOMzh5cTVpVlFrMEdLSDJlMFFrTk95eEs5dUFVVUtRZnVQT0ZEODk5TXNSbzlDUWdnTENZTU4xcV9IU05NNG4zOUJybk80WmsyNXE1UTRldFAxRzRnRlVKX2FVWlR5N0VhN00tTVJLV3Vhb3VXdDdiZjdKM290ZHVHaXFWSXVIZFlBWXktZnlRd3dIUHUwMWJHNE5wSVBmeGQ2S3VSaEgxa0RGc083WXdSWFFGSmF0WFNQTlJZNFJISTAzVlpyd1dDRjFnd29Ua2dfRVpPZkE?oc=5",
+      "pubDate": "2026-12-23T10:44:14.000Z",
+      "source": "Facebook",
+      "category": "run"
+    },
+    {
+      "title": "ปอร์เช่ ประเทศไทย โชว์การเติบโต-แข็งแกร่งขึ้นในทุกมิติ",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nRGlIejJXM3A5SWV0WWU1NmRHWGpIekFYZW5ZZVZ3a3JOX3ZsaEJZMEhodTh1WGE1dC13RG9LZmRXQmNqcE5HYjNUd1FYZ2I2cHdzTVp4Znlfd0ZJNktoZFR5Y0VtbmlCc3Z2UjFB?oc=5",
+      "pubDate": "2026-12-23T10:34:00.000Z",
+      "source": "Head Topics",
+      "category": "motor"
+    },
+    {
+      "title": "เปิดมุมมองศิลปิน ภัณฑารักษ์ และสถาปนิก จาก TERRA ABSTRACTA ถอดแรงบันดาลใจจากธรรมชาติสู่ศิลปะ",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGRTdKai1oRzRqZFZaM2ViSkVMbHBDb2U3azRlVG1aMlUtRFJvdi11a1I5SUpGUmdMUjBka3h5NmUxT01HbTdiQlU3aw?oc=5",
+      "pubDate": "2026-12-23T10:31:00.000Z",
+      "source": "RYT9",
+      "category": "exhibition"
+    },
+    {
+      "title": "“Singha Countdown on the Beach” จัดบีชปาร์ตี้-เคานต์ดาวน์สุดเอ็กซ์คลูซีฟครั้งแรกที่หัวหิน",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JOG5waF9JY0pDd3ZhZWRMX3QxTGZwbTMwVjZ2a1pJWVBIcWJGajlmUVNhZE9QX1RUY3JXMC03eFk2elprbUFULWdsdVNyMXlmR29ZajlDR2ZmX1VJakFZUktzSldBZkY1cnp0TA?oc=5",
+      "pubDate": "2026-12-23T10:26:00.000Z",
+      "source": "Head Topics",
+      "category": "nightlife"
+    },
+    {
+      "title": "เกมเมอร์ต้องจับตา! realme เปิดตัว AceFPS เทคโนโลยีเกมมิ่งใหม่ ดันเฟรมเรตสูงสุด พร้อมความเสถียรขั้นสุด",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CUHZGTk5QbUxUUW1TVWdpWFlMNFFGbmMtOC1Mc21NaEFGd3JQelBtVklsT09pQ3daQ29qLV9WQTZxeWJKX0pEVmhqekIyQ1VEM2pNcUp2OWhFQ3hKclE?oc=5",
+      "pubDate": "2026-12-23T10:23:00.000Z",
+      "source": "Online Station",
+      "category": "anime"
+    },
+    {
+      "title": "Art Emergence 2027: ยกย่องศิลปินรุ่นใหม่ในงานเบียนนาเล่ที่จัดขึ้น ณ 104 Paris",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbWo3TG1vNEpwWGV6aDRPbWxTcXRObkcwcVVRbUtnUllGOU5MTVl5amxQcmNjaDZReElFUmxsR0dvOXotREF0bFRPdEFfeVZpbWZoMUxGeXRpWG5RTFlseHVDUUFMMzl2bXB6dDFQeGNBcWVESklDMlRLVlZLRWtxbUI3QzZxODZWbzMzMk5ybHNtOXhVV3ExbDZkamF2a2V6SGN2d3YxbHpaSndsQVZOY2FCNy1vU0ctV0R3ZVhUdm45NjZIOFZCRnNYeDBMOUZKWEJ2Z3RRRmFaUDNvdEh1dHRsb0N3Yzd4R0t6SmpvZkxVYnM2M1ZLVnBiMC1WajQ?oc=5",
+      "pubDate": "2026-12-23T10:07:13.000Z",
+      "source": "Sortir à Paris",
+      "category": "exhibition"
+    },
+    {
+      "title": "จังหวัดลำดงจะดำเนินการลงทะเบียนสั่งซื้อตำราเรียนให้แล้วเสร็จก่อนวันที่ 24 ธันวาคม",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU3dyUTRzcmwyaWNHUnJHOWJDU3NVSERrVmNCbXMzTDhnbUdZb3hnQTgtOWxwbGJhN1E4d3lFM1k4a3E2TlkxQkpYaFhFNUROZUZUQjNYZ1l2SUtBZld4c0xaUFhjVzVOM05oQnlyZnpqVFJETE9yYkJmZHpIRldIdGVrS1hsWWptMUNv?oc=5",
+      "pubDate": "2026-12-23T09:55:53.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "สุพรรณบุรี กาชาดสุพรรณฯจับมือศรีประจันต์วัฒนยนต์รับบริจาคโลหิตเตรียมรับมืออุบัติเหตุเทศกาลปีใหม่",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ucFlpYUlfUExneVJxOUdwQTRfZmpPUHJFS3ZDNzJjVXB5MVN1ZEpNdldMQW9JM0daM0oyTkUtX1hXemdEQ0pUbUE3MTZaVDQ?oc=5",
+      "pubDate": "2026-12-23T09:54:06.000Z",
+      "source": "www.topnews.co.th",
+      "category": "social"
+    },
+    {
+      "title": "อบจ.ภูเก็ต เปิดตัว “THE TAKEOFF RUN 2027 : LOVE EDITION” ชวนวิ่งรับวาเลนไทน์ ณ หาดไม้ขาว\n\nวันนี้( 23 ธันวาคม 2569) นายเรวัต อารีรอบ นายกองค์การบริหารส่วนจังหวัดภูเก็ต เป็นประธานแถลงข่าวเปิดตัวกิจกรรมวิ่ง “THE TAKEOFF RUN 2027 : LOVE EDITION” ภายใต้แนวคิด “รันเวย์แห่งความรัก” กำหนดจัดการแข่งขันในวันอาทิตย์ที่ 14 กุมภาพันธ์ 2570 ณ หาดไม้ขาว อำเภอถลาง จังหวัดภูเก็ต เพื่อส่งเสริมการท่องเที่ยวเชิงกีฬา (Sport Tourism) ควบคู่กับการส่งเสริมสุขภาพ กระตุ้นเศรษฐกิจชุมชน และสร้างจิตสำนึกในการอนุรักษ์สิ่งแวดล้อม\n\nการจัดงานครั้งนี้นำเสนอความรักใน 5 มิติ ได้แก่ รักสุขภาพ ส่งเสริมการออกกำลังกายและการดูแลสุขภาพ รักการวิ่ง สร้างแรงบันดาลใจและความสุขจากกิจกรรมกีฬา รักกันและกัน เชื่อมโยงความสัมพันธ์ของคู่รัก เพื่อน และครอบครัว รักธรรมชาติและสิ่งแวดล้อม ผ่านกิจกรรม Plogging Run และ Green Event และรักภูเก็ต เพื่อส่งเสริมการท่องเที่ยว กระตุ้นเศรษฐกิจชุมชน และสร้างความภาคภูมิใจในท้องถิ่น\n\nการแข่งขันแบ่งเป็นระยะทาง 11 กิโลเมตร และ 6 กิโลเมตร ทั้งประเภทเดี่ยวและประเภทคู่ รวมถึงกิจกรรม Plogging Run ระยะทาง 6 กิโ",
+      "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxORzhiYjZrZnIzUURtOUpGRjRPd25BRFZHUjNvenpLTUxRczIxWmphdDdmbEExZFZSV255cld1d3I4RVJNS0ZUQkloS002MjU0TXJudnVkakRLZU5Bc3F1dkc1ci1SYjdQdnZEb2tCTTBfaDZqZnh4MlFjX1FmTjdyZDNiSnV5bXRodi14d3FWUTBULXBUNFg4eHJCVjZEOHJ6Mkd4Qkk0NlAxa00wM083M3ZkdXBLeE9VVGtuRTlBU2phZFN4WjI2dmUxVnA0cjFkV3l0T2ZSRzg0LUtxc2s3V21yQ19rQ3B1dWZRSjRMN29sZVpRNnJZc1ljajhUY3Q1SEJTX2loaHBTeXVxRFVDOTBHc2RpTExVd2EtY0I5b0wzWTFEaFFEOGc5SC15NUZzTmZVSEJ0MXpuQ1dzc0Uwdl9DZndQelZqZ2dIcHgyOXpHLU5nN3NqMmhEa3p2ZlNiU0x5eXNWYmJyTjNwbF9DR05oNzJmLW9jbDN5TU8xaTVmV2lTSzNhaVR4ZnQ0VlNJM3IzTGxZN1ZyaGd6UlRsZGUzSldHeHNUcVBmTnNOQnRDTThGZEY2R2sxNDdZdmYydlJETjNmU3A5bVRvSzN4Z1pNU0kzY0xINmJCSzdpREJYaWNJWW9VTTRVeUdyeFZfNDh4T0J3V0k1dm9iZU5kWEVrMF9WN290TndPNEFHNGdKX3hJS2NhUUtqeV9rRm1HZ1prcFFZRjA1aGtOUURkUFVGTGEzYnBXRDR6dEpWNmE5WTI0UGpvQUgxR0g4VkF5My1SSHM3RTdMQW8yWmw2U05SUWdwSEptblJaZHAtb1l3REd2djZsaU4xN3F3TlR3TG80aUxGNGh6dnRZVlQzb3Q3alVIaTRCcmc?oc=5",
+      "pubDate": "2026-12-23T09:31:45.000Z",
+      "source": "Facebook",
+      "category": "run"
+    },
+    {
+      "title": "ของขวัญปีใหม่ของคนรักดาว ท้องฟ้าจำลองฯ ปรับโฉม ฉายภาพ 8K-เกม AR",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10Mm9IMDhNaFluUmx1a0h2YUxBRUF2cUtqVHNsZldsa3p1VVMwUjhiUGpwWTBPd1g1QUVOUEpRNnB3NlhFYXlCNkZ3eFVwWFlISmZaSzFmZ1VfY2RrMU5oQVRFUkhReXZodk5ueVh3?oc=5",
+      "pubDate": "2026-12-23T09:09:00.000Z",
+      "source": "Head Topics",
+      "category": "exhibition"
+    },
+    {
+      "title": "ชาวเสนางคนิคม จัดประเพณีแห่ดาว เทศกาลคริสต์มาส ยิ่งใหญ่",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50U2xqUjNrOEtyN21NS1pBS2RFUnJSSm9QRFpRcncwekU2WEx4Zms4TU45ZGM2THFOYkVNZ1paekhIUFJlTG9VMm9IREZwbzRsNF9tRzhSaXY?oc=5",
+      "pubDate": "2026-12-23T08:54:00.000Z",
+      "source": "banmuang.co.th",
+      "category": "festival"
+    },
+    {
+      "title": "การประชุมครั้งที่สามของสภาวิทยาศาสตร์และการฝึกอบรมแห่งมหาวิทยาลัยเทคโนโลยี วาระปี 2025-2030",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbHNIZTdPUzJkWThkSFNicl82azQzQTVkLXVtVWluc0g0MHNnUTR2bEpzWjNNWkdaRlhscXVrUTZPZlFld2g0bkpBRGFDT25TeWVfdm1tMFlydnV4UXBVdlRMVE9Cb2IzMUp5cl9TTlNQV1pfM2NxcVRYRWY4cnNyNDJLMkxxOUZFUFF2dkpkaER6Q2dMaklrekdralB1UmY2dmhqYW91TUdKMHIzWXpUc3BTTlY?oc=5",
+      "pubDate": "2026-12-23T08:28:37.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "ของขวัญปีใหม่จาก 5 รัฐบาลในช่วง 12 ปี ที่ผ่านมา งานประจำเกือบครึ่งกลายเป็นของขวัญ",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kQm5ZSHl5NFMtTDBvQTVhMVVxUXp4WVhUYXJjdGo5SXo5ZzRLMXJOdkxOZGZtRlpzV0NyVkQ2bFlfM3lGenNQakR2NzFzbFFzNHhxRjFRdw?oc=5",
+      "pubDate": "2026-12-23T08:11:47.000Z",
+      "source": "ประชาไท Prachatai.com",
+      "category": "festival"
+    },
+    {
+      "title": "สภากาชาดเมืองบั๊กนิญสรุปผลงานและเปิดตัวแคมเปญ \"ตรุษจีนแห่งความเมตตา\" ประจำปี 2027",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0xJYmNfQkhiUkhGeWJqMFNUMlpqNFk5OTB0X2xnXzA0d2tmSE5rZi1EeWhfR2YtcmxXSjRONk84aHp5TlBLZVVWZFZBWWtiUWVUTzJfbUV0RzlucVFaWkhxN01zeTZ4Wmp1c1ZBdVZzaDJYVTVXeXJBeXd1LVRScGVpQVVqQWcyY2xpVUpCMTZTZGFSTDM5ZHVtVjM3R0xOajZFOVE4VkV1ODJhUU1EMUpxQnFzQmxxUmpiUG9qUFJLVFc1Rnc0?oc=5",
+      "pubDate": "2026-12-23T07:59:09.000Z",
+      "source": "Vietnam.vn",
+      "category": "anime"
+    },
+    {
+      "title": "Bang Di และ Cao Ba Hung เป็นทูตของพื้นที่วัฒนธรรมวัด An Khanh ในช่วงเทศกาล Ky Yen",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTkzd3RIZFVOdG1hc3dBeEg4ZU82NmpJczA3YnkwVUdpVkQ1TERVQ01wenQtMXNrNmpjYTJoazJnOVJPZmw3QkZMYy0yQkF5eTROeHpUN0RzMFdhd2ZlWGhpMEdsbDVLcVhDYmlZdm5MZWZLbFNWSU1OZmRVdE12SVFDSEtSSTZINGNwQjlqZWNtYjVJMzA4Y21oZUE5OEtqemEtTDMwaDBkMHZyNDAxT1lB?oc=5",
+      "pubDate": "2026-12-23T07:55:26.000Z",
+      "source": "Vietnam.vn",
+      "category": "festival"
+    },
+    {
+      "title": "รวมโค้ดแจกไอเทมฟรีล่าสุดใน CookieRun Classic (อัปเดต ธ.ค. 2026)",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56N29zZlcweVFZM0JlMHBNZmtKZEl5TnpRbWt1dFNHbU9UUUFCdDVkdUhuYlN5MzVGOEFDWDJaMDJnWk9TdjdicnpGczJmazQtRmtzYzJUZDNVU25leld6dHEwWklOYXh5cXFTNFlB?oc=5",
+      "pubDate": "2026-12-23T07:35:49.000Z",
+      "source": "Thisisgame Thailand",
+      "category": "anime"
+    },
+    {
+      "title": "การประชุมมหาวิทยาลัยและวิทยาลัย ปี 2026",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TNUs4QTFFWE5JWmhmUWdKZEJ5OWdfYUE2dzdSTjBubnBaWldIb1oxazZuYVAxRXlGX1l2QXV1UlJIblJjQlBlelZVMk40bTF1djh5LVpSREZPWjRBV1c3LUpqd2dzZXlieVljZUIwMFFxZHhveUljUm1YRQ?oc=5",
+      "pubDate": "2026-12-23T07:13:32.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "20 Wellness Movement ในไทยปี 2026: เมื่อ ‘สุขภาพดี’ กลายเป็นสกุลเงินทางสังคมใหม่",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9td1Y1OVgxa2lVSjBic1QwMWdRcWRVZVNZMi0zcEFRU0lTR1VLUTVLbkRhMFVBZnJjRjFsSXZoUkR5SjVYaF82M0x0RlFEWkVGbTBoY0FGNVd5SF8zNXQtTEZqdTQtRWY2V040SFVEcUdsck56aHc?oc=5",
+      "pubDate": "2026-12-23T07:00:00.000Z",
+      "source": "thestandard.co",
+      "category": "outdoor"
+    },
+    {
+      "title": "นายกฯ สวมชุดนักบิน ลงพื้นที่ชายแดนไทย-กัมพูชา จังหวัดตราด ดูหลักเขตแดนที่ 73 - เขื่อนดักตะกอน กองทัพเรือ จัดทหาร นย. ถือโล่ ยืนอารักขาใกล้ชิด \n.\n#TheStandardNewsMoments",
+      "link": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxQaG9VMkk4LUhYaWNrZ3VNRkQycUh3R1hPajd6WDd0aVhUMUJqdk1LTVZXcm1RelR2OEw2UkF2NW4tMUVDcXZsdElDQ3JOcUJ2VE9vNTYwbUpVTHYtRTFWcDU5TjhmYzFFQjlTd1NnZ044T0NGTVpxd1JTTFA2QXo0cUJYMmpjdXlLX1hURG9PNmVnOUZhQ0xCSTFOZ2NzVEJjS0Q2REszRmViSy1lT2JiUlAtQ3o5MTB6RmVkTnZjdkpXdGdoemJaTm1laG5icVNoQkdCdm9QRUsyU29rM0I4SWdFeEJIVW1iUFBfNWtKcF9oZE5BT0Z4bTIxYlY4aFdBNTNXb0xUZGVEQThtbUhQRndET1AzM1ZDY1hiNkNTbmhNTjEya0dndUg5NWZqOE9COEVKNllzUEVBbTFjdkFQbXFxMVZ1X01ic09lOUx5QzFTbkNDdmc5WERqODU0am9VbVZ2cVdUWDJ3WFdhOFpiSy1OTUEyclBRMHc0RjRMWG80ZEdxallST0hDWnEyVU02cHlFZFV4TTlpUEstZ1dQVm9BbFFSQXdYYzFoTEhQRUx3bnVYVm9qeGYzdWl6M1lYTnZYSTc3Ti1uSzRoeS1TQ1JvUnZiVzNIWUxMWGJKS0tBUFpuVnluOFpfVnpIMUFuVzlxOVR3R3VXRXZfMmVWenZCckVrLVVQdDhSc1VyWkdOV2ZOU3hfWWt0Z2hzZlhUZ25uSWhtUGVoSjVINDRoU180Vl8yRy15X2xfLXN1dDRydVpoSUlSMHdtZzVJUlZ1OFpaU25vcS04eDl1Q1ItUWRBMnQzOEtKa0FUdHFxUGdsNE4xbTBEVWMzOTV0YUVRdTBXb3dwcmczOWIzZUZyeS16VDV2Vk52aWd4VnVlMDR5NUhSS090ZG1DNTZqMnBuX2ZxbV9YeGR1SVFLejN6RUFTOUg4LW5la0YzWnk2X0IydERERHlIQVp1X0czM2hSeUc0UzQ1XzRON2NSWXkyaVdXSENId3lVRUdsYnNoc3JSME1lbUZHZW1OWC1zZkpiT04xaVNpZG5GQmVmY1R6M2EydGE5dUVwY3RMcWNlaWRuUGZ6eE5Fa2t0bDVXdC1JLVR2QjJCY0p0QjFQMHJxY21ha1ZPRk9SS0ZScHduTVFZOE1LSmNBU2daRnVUVnZaa2trREFhOU1jZm5SaFM3Nm1wRi1PUUhOMVliZHpuMkR6dG04b211YWZoOFd3bzQ4Vk80cUgtYy1OYkltYlRJaDZaX2taZWt4bnJiaDZmWEhrMUZ6dk55WUpOc3FXaGhBeVE?oc=5",
+      "pubDate": "2026-12-23T06:30:38.000Z",
+      "source": "Facebook",
+      "category": "anime"
+    },
+    {
+      "title": "ราคาเมล็ดกาแฟโรบัสต้าปรับตัวสูงขึ้นต่อเนื่องเป็นวันที่หกแล้ว",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xRlpVbDBPc3VERTJZTTFabEl1ZTFRamlUNUpGeV93dnhnRGd6MVE4NmdTOHRKTUd5aTNxYy1mdjQxRV93V3JTZlpFczdWbnhSN3FBSVliaEpwWTM2U0ZLazVBaVZIX21HU0QtQVg4SUVwR2ZYTFhGOU9rRVFVUQ?oc=5",
+      "pubDate": "2026-12-23T06:14:33.000Z",
+      "source": "Vietnam.vn",
+      "category": "food"
+    },
+    {
+      "title": "ศาลาประชาคมอายุ 300 ปีในพื้นที่ทูเทียม-อันคานห์ เป็นสถานที่จัดงานเทศกาลกีเยน",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkdTdHd0NXlHdk5XM1lmbEpfeDNDQVZUMnUtMVR4dFhtdTFqSm5WUGpNR21rMktCd0FFeEdxZ3VvOVVwc0FPb0JzcXF5Vzg1UEh2Wi1BTkJaN3JfcEdTeW9kcmlPVnp4Z05rMnBibkEzM0RLcDFEZVd0VnZGdGhHYWRnYUJnVTZWZ3JKSlVuZk1naWlxcGE3Y25BMzM?oc=5",
+      "pubDate": "2026-12-23T05:55:14.000Z",
+      "source": "Vietnam.vn",
+      "category": "festival"
+    },
+    {
+      "title": "ข่าวประชาสัมพันธ์ ช่วงบ่ายของวันที่ 23 ธันวาคม 2569",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vX19rOUI1b05MODlwWTIzci1Db2tXa1d5VHlLRWhtYnR3VlFNbjFMVWg2VTdicnZGQ1VER1l1d1dnV05HTlp3OVpqM2dTTkVRT2F0cHZQVnlHV0VJeHJSUnBLaDdWYl9icXJuYw?oc=5",
+      "pubDate": "2026-12-23T05:39:38.000Z",
+      "source": "Vietnam.vn",
+      "category": "book"
+    },
+    {
+      "title": "Festive Marketing เกมเชนกาแฟส่งท้ายปี งัดคอลแลบ-ของขวัญดันยอด",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhd25nRGpra2xObHNQTFNnWlNLQ2F2UVNrcVIzR1VPWDZteXh2Rk9rRThIamhJZnlmNzg1SEVlVEZzOFhrUVJZLWxSMGNjZFdQNlVNQg?oc=5",
+      "pubDate": "2026-12-23T05:21:14.000Z",
+      "source": "Marketeer Online",
+      "category": "food"
+    },
+    {
+      "title": "สภาคึกคัก! สส. แห่ต่อคิวแต่เช้า ลงทะเบียนกระทู้ถาม ‘พริษฐ์’ ฝาก 2 ประเด็น | Khaosod",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcUpFOGVoZHNwajV4SjJlVGczVVlhRC1McURxMGhRU1pNT3BxTFBuTm1WUUVMQzdKdUZVSTZqTFlwVVRVZldVLTlKemFyc3ppZmk3ajY1MHVKMm5oSGRFOXYzaGVxTnczVjJUTVlIR2RuQVVlYnc4U2xCcHNUZWxPejY0TzJvaEh4?oc=5",
+      "pubDate": "2026-12-23T05:03:46.000Z",
+      "source": "LINE TODAY",
+      "category": "seminar"
+    },
+    {
+      "title": "ฝ่ายจัด 'บางแสน21' แบนนักวิ่งหัวหมอ ถูกตัดจากอีเวนต์แต่แอบกลับเข้าสนาม",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXN0J2bGY4YmJfYXV6UTdQc3Z4bkExVDFrd2p4cGM5ZlpNRDlLRG9qVHp3Sjd4a0hkVTZfT1Rac3RqSEZOb05pR0pYVnNTNk5KcG90YnNNZw?oc=5",
+      "pubDate": "2026-12-23T05:01:58.000Z",
+      "source": "thaipost.net",
+      "category": "motor"
+    },
+    {
+      "title": "YAMAHA จัดแคมเปญ “คุ้มชัวร์” ตรวจเช็กสภาพรถฟรี 10 รายการ",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WODdoZmpqbWpiM19vT1FKS1MyZ25keW1iUVFicGY1Tmo1X0RDblh0SldlZEV6VjJ1TGk2d2FOeDg3UFhQTEJDZUZmVUltSkhyaEp3S0hfeGN4SlBsTFE?oc=5",
+      "pubDate": "2026-12-23T05:00:00.000Z",
+      "source": "Thairath.co.th",
+      "category": "motor"
+    },
+    {
+      "title": "คริสต์มาสนี้อบอุ่นกว่าที่เคย! เดอะ ปาร์ค ชวนครอบครัวชิบะและเพื่อนสี่ขาสายพันธุ์ญี่ปุ่น สร้างทรงจำดีๆ ร่วมกันในงาน“Santa Paws: Japanese Inu Day”",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50ZFotbHRWNGpCYWlkU0xpT3d6RUE1emZKeExRU2xoWDBxZXJ6cGE0NUV1cFdLWVgwbUpDNlVKWGVmQXJuMWMwQnVHanVuaE40eUx2SnlKTnFuV3pkM0x0ME5BbkdDTTRG?oc=5",
+      "pubDate": "2026-12-23T04:36:25.000Z",
+      "source": "workpointtoday.com",
+      "category": "social"
+    },
+    {
+      "title": "บทบรรณาธิการ: SPORT in 2026: The Year We Got Out",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Zbm8yZFQyUDdYb1NGYjliNS11dF9tZXZMM0h5bWRibGZicVVPSzd6MFFZdFpVbGw1YTNXT1h1TGFlZ3Q4SjQwZkNMck9OU3M2YkdHaE9vQmFYQ04yMjZ1T3EwcU01U3hkWHJrdg?oc=5",
+      "pubDate": "2026-12-23T04:27:00.000Z",
+      "source": "Head Topics",
+      "category": "outdoor"
+    },
+    {
+      "title": "ซื้อ Yakuza Kiwami และ Yakuza Kiwami 2 ได้ในราคาสุดคุ้ม! ลดราคาสูงสุดเป็นประวัติการณ์ถึง 90%",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDF4WkN2SVBFUFNvSXRETS1URkwwNGFuaHRWREpVNHNXNGZzOWgyWE1rRlFlRXN6dHhMYzVqcXB2VXlmY1FXb3h1TVRibVY3ZHA3Vkg4MXdpZzVJV3prQTJ5UWhVaGxFZXpCQWNvWUluMGdNY21ZcDdPck11bnVTLWE1YlhYQjBfUUtOalQ4RnNUcjFqMFdwamtjLWZ0RXFVdWtPbV9tRUtTYkhHYWVBTzlaRVc1SUZHMXc?oc=5",
+      "pubDate": "2026-12-23T04:16:19.000Z",
+      "source": "Thisisgame Thailand",
+      "category": "anime"
+    },
+    {
+      "title": "ดักหลักเชื่อมโยงกับธุรกิจไทยในด้านการแปรรูปทางการเกษตร โลจิสติกส์ การท่องเที่ยว และการแลกเปลี่ยนระหว่างประชาชน",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXN6Mk9ldVQwaWR2OWhrTjYyWEpZa0QzX1dzSGcxbjlpTkJkX0JPYmR0SlhlLW5sUWx0bVV2ZFp0dDFxUmc0YTJ5anpadThLUExLTHFtMi12QXZOTl9IbFNITEN0akdRdWJNLXlIODdGYjNvRFBlQXltWkRMS0RYc0xTbTl0RVBEQVJCMllpdWE2VmlUZUtEb1NER2VmT3dURTJsV1pCT1RwWWthbk45cVBoZWNoZUtxTUVpU1V3eVM1eUJHS1F2MTFB?oc=5",
+      "pubDate": "2026-12-23T04:10:26.000Z",
+      "source": "Vietnam.vn",
+      "category": "food"
+    },
+    {
+      "title": "ของขวัญปีใหม่ 2570 ทอท.เปิด 6 สนามบินให้จอดรถฟรี CAAT ผนึกสายการบินของไทย ลดค่าตั๋ว 20%",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DT3puVEVXOVV0dWllX0ZrdFFHVHQzM2paUUlndk9aVnF6UEMxVXNXSUh5UjZsTVM1ZmpmdzhEdU5yeGptQi04WUs3NDVNOWdhZFJ1OFdlbS1sZEdybXoxcmVB?oc=5",
+      "pubDate": "2026-12-23T04:10:00.000Z",
+      "source": "thansettakij",
+      "category": "seminar"
+    },
+    {
+      "title": "งานพระเจ้าตาก 2569 วงเวียนใหญ่ เริ่มวันไหน มีอะไรบ้าง พร้อมวิธีเดินทาง",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Jdmk0YlhLelQ2MDVtZVgyWTZDT1NINFlZQm91dGI2VmgzZkwxMXIyYXI0MFZFdWFrSXVGal91NVBPZ3R1ajVQNTJKS0d5Y00?oc=5",
+      "pubDate": "2026-12-23T03:50:26.000Z",
+      "source": "Sanook",
+      "category": "market"
+    },
+    {
+      "title": "เปิดรับสมัครแล้ว! \"Bangkok Vertical Run Series 2027\" กลุ่มบริษัท เฟรเซอร์ส พร็อพเพอร์ตี้ ชวนสายวิ่งแนวตั้งพิชิต 3 ยอดตึกใจกลางกรุงเทพฯ",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBZWZPMzBsT29JSWZDLTZLcGZ2THdJRTlMQ1BrbWFsTzBvVUxnNzYwR0xpY2NIcE0zUjZTLXk3N3VxUW9sQ25MYjc5WQ?oc=5",
+      "pubDate": "2026-12-23T03:39:00.000Z",
+      "source": "ThaiPR.NET",
+      "category": "run"
+    },
+    {
+      "title": "'ช่อง 7HD' เสิร์ฟความมันส่งท้ายปี 'ONE ลุมพินี'มัดรวมคู่เดือด 'มวยไทย 7 สี' เปิดศึกชิงแชมเปียนว่าง'รุ่นซูเปอร์แบนตัมเวต'",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWEZLVWR2clI3aDE2d0Fick9XS1hEdHpNSkh2am52ckVJVlR2LVNsYW1BeGRCN0NUbzZHaGFjMjFkYlhHOGlVWG9iWGpkakZkZmd5UVFUZWRRQ1I5YWVwS2NoR2ljaERFelZB?oc=5",
+      "pubDate": "2026-12-23T03:15:04.000Z",
+      "source": "แนวหน้า",
+      "category": "outdoor"
+    },
+    {
+      "title": "การท่องเที่ยวในเมืองดานังคึกคักเป็นพิเศษในช่วงเทศกาลส่งท้ายปี",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uVU1pZmQtaEEzemRMUFRzTEc4dG9SRnR4Q1Q1ZGM3REtwenZINTlrajF2NFFObWlrdDEtbVNDak5Rdno5V1prOGxMb3QxaWUtSUJfN21rN3dzZ0RiRGZodV9fSDRVcWUyNGNxczFNZTBlRnRtblZKeDBR?oc=5",
+      "pubDate": "2026-12-23T03:14:39.000Z",
+      "source": "Vietnam.vn",
+      "category": "anime"
+    },
+    {
+      "title": "งานศิลปะเกือบ 11,500 ชิ้น บอกเล่าเรื่องราวของเวียดนามที่มีความสุข",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTDBDZ0lLcWJmVVFuZ0FTTTJQb1RNMFNFaVUzUkRHNXRaZmhmMjM2UEVFek01cUQzVGNrYmtObHh6YksxSVU3OWo2NzhZZ3hBNDhrV0tLMU1ETDJ4aWF5V1BITUJVdzlRNGs4bHM5Y1kzM0NTeGpSVUdMY2ZqMjZabnQtdS1Xa3dn?oc=5",
+      "pubDate": "2026-12-23T02:47:11.000Z",
+      "source": "Vietnam.vn",
+      "category": "exhibition"
+    },
     {
       "title": "“ภาพสวยจนน่ากลัว” “แค่ดูวิดีโอนี้ก็รู้ได้เลย” แฟนๆ ตื่นเต้นสุดขีดกับการเปิดวิดีโอ เวิลด์ทริกเกอร์ เวอร์ชันรีบูต ซีซันที่ 1 ตอนการแย่งชิงแบล็กทริกเกอร์ | ข่าวอนิเมะ | ANIME FREAKS",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oSkZZaURjQm5Gd1ktSk4wN2VyTDZoUkhmcEZxS2t0UW9Hd0JtTS1vYVFqMXE2d2UzSS0wUW9YakJVa3R6d01GX3E5RDFWRXd1dTBCMk81dGE?oc=5",
       "pubDate": "2026-12-23T02:22:00.000Z",
       "source": "ABEMA TIMES",
       "category": "anime"
+    },
+    {
+      "title": "งานมหกรรมหนังสือปีใหม่เมืองดานัง 2570",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KQXJIVzRodzIzRzhLZW03a0VTOEZNemFTblNvT1VrV2lUXy1xOEN4Ujk2OXRtTmRZRHZPUXNsMG5Vc1BVckU5WXBlN0pqeFBmRnFFUVVWTFBTSE9XQThrTzQxcm92bkc4TkU2VQ?oc=5",
+      "pubDate": "2026-12-23T02:13:53.000Z",
+      "source": "Vietnam.vn",
+      "category": "book"
     },
     {
       "title": "นักธุรกิจหญิง เหงียน ถิ ตุยเอ็ต ไม: เย็บความสุขและเติมความรักลงในเครื่องแบบ",
@@ -21,6 +469,20 @@
       "pubDate": "2026-12-23T01:00:04.000Z",
       "source": "Facebook",
       "category": "social"
+    },
+    {
+      "title": "การแลกเปลี่ยนทางศิลปะช่วยขยายสะพานแห่งความร่วมมือระหว่างเวียดนามและไทยให้กว้างขวางยิ่งขึ้น",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1A4Nk5Fb01sem44c0RKZWh1MWlFSXlObjZYWjI5RHI4akR1MnhRRDlJZnNwLXVyYl9fNVRfb282ZDBhMzlqTzlrbG5RQ3B4WEtoaDdXaXNlNFVzQWRkWXpDYXptTVpnMGpMMkNPMmdVUTlwalVSbjRNOFZrRmZfT1RjVVNNeExOMzV4c2NHcktKUQ?oc=5",
+      "pubDate": "2026-12-23T00:50:55.000Z",
+      "source": "Vietnam.vn",
+      "category": "exhibition"
+    },
+    {
+      "title": "‘ยิ่งแก่ ยิ่งขี้แง’ นิทรรศการใหม่จาก SUNTUR",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pQ1M2VVFfY01sVmpIbHlOT2F6T1p1aklVaFZEUjhEUHFnaks0WGs4WmRkcVVLc0hIMlYwb0N6d0hKYmVabnhVSXBTNlVJd2RVNl9ZNFpBUXk0ODFRTEdwVlZ5dw?oc=5",
+      "pubDate": "2026-12-23T00:46:00.000Z",
+      "source": "Time Out Worldwide",
+      "category": "exhibition"
     },
     {
       "title": "นักศึกษาหญิงจากมหาวิทยาลัยการค้าต่างประเทศที่มีผลการเรียนดีเยี่ยมในระดับนานาชาติ และมีความสนใจในการเป็นพิธีกรสองภาษา",
@@ -94,6 +556,13 @@
       "category": "nightlife"
     },
     {
+      "title": "ดูONE ลุมพินี HEROES | เปิดเส้นทาง ทอม คีโอ กำปั้นวัย 26 จากไอร์แลนด์ ย้อนหลัง | CH7ON ช่อง 7HD",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZUm93NTBoOWhFXzJIMzZSeHZkWGM2V2VCYUIyVGZfbHFDa1NEajJ1dEVKU05EcGo5bzkweDd6R1d6MXg3QUprOHMtdmhxZXhreF9xX2xBLUtONG9WQkZtZm5qb1hodUFoWEJ3bUlFb1pYbkU?oc=5",
+      "pubDate": "2026-12-22T17:06:10.000Z",
+      "source": "www.ch7.com",
+      "category": "outdoor"
+    },
+    {
       "title": "พรีเมียร์ลีกสุดสัปดาห์นี้มีการยิง 2 ประตูในเกมเดียวถึง 8 ครั้ง เทียบเท่าสถิติสูงสุดของลีก",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wdC1WRnRKOFpmd2xKazdMeTFsa2FyQ1BHWlV3SVVTWnZoVUo0SFhybnVIbktTRFUwaHVxRFRRNUg5UGFmcHdwV2xPMWQwYTg?oc=5",
       "pubDate": "2026-12-22T17:02:35.000Z",
@@ -111,6 +580,13 @@
       "title": "ปรับแผนงานปฏิรูปโรงเรียนเฉพาะทาง: การรับรองสิทธิของนักเรียน",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOGhaYWRHS1JUdFFHaUl3MGVlV3pKMUtDYnVZaFlTamFLVlN3VjdoOGVsR3RzYmEzbFctTVBPcGZGd1kwT1lBX0x0QjZsT2MtWEtlUl9qdU9ZN1NEb1BEZUpEVzcwWkNrd2hZZG93UXBGM2dTRy1kRHJYZU04SzhDUE8tbThGTUpCdEUtZFJMd18yNXdhOFdUdkln?oc=5",
       "pubDate": "2026-12-22T16:23:46.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
+      "title": "จำเป็นต้องมีการควบคุมอย่างเข้มงวดเพื่อป้องกันการใช้ประโยชน์จากนโยบายยกเว้นวีซ่าแบบมีเงื่อนไขในทางที่ผิด",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUVUV3NpcG10LXJpNXhGOGxyV3ZibmtVUTJGQUcwNUJFczdNNThpdDNDdTMycTlMTS1HSU04MFVLek95WHgzZTNwbzhNUnNHRzBMclhmbmRjRGxtbEZmU3AtdDhlRzZRQWZKN1RpY1R0OW53VURlT240YWFienFXeDF2MTZ3OW9JNF9LRkJwaEh3UEJSOXAwNHBXSEtZZFp3ZkE?oc=5",
+      "pubDate": "2026-12-22T16:01:40.000Z",
       "source": "Vietnam.vn",
       "category": "seminar"
     },
@@ -157,6 +633,13 @@
       "category": "food"
     },
     {
+      "title": "อาการออกชัด เปิดสีหน้า ท็อป ทศพล หลังเห็นชุด แจ็คกี้ ถึงกับหลุดพูดคำชวนสะดุ้ง | News In Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03SDBCZUNIeWt1aEFnMDZDVnRGLWVhRDY0ckJVaHcyamNkeGRLSlA5Rmk5RkFqb1dwRVQ5bDFaSXYwOTZNcjQ5NDBGWkpHZHdvV2xKd1ZB?oc=5",
+      "pubDate": "2026-12-22T13:38:30.000Z",
+      "source": "LINE TODAY",
+      "category": "social"
+    },
+    {
       "title": "งานประกาศรางวัล Asia Top Awards 2026 ซึ่งจัดขึ้นเป็นครั้งแรกในเวียดนาม ได้มอบรางวัลให้แก่บุคคลและผลงานจำนวน 38 รายการ",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSzdQdE5QY20xUmR4RldvaXhyUFlWY0ZmSmNhaVBYZUJsSFZiNWd1U0lGZGtnVlM2OHBycXVGTkdUM1NSNHJZYldmT2hmNlM0b2hNV2hmVkxtNnZtMGVSODlfYWZucTkwVG56OWNCTDJ0LVRXcE1aZGttaGJkNVFwaU1kcEZwU1h4SWRrZHVLT1ZPaWpReFB4WUZsODlNa2Fva0praWtmak9JV3FY?oc=5",
       "pubDate": "2026-12-22T13:20:57.000Z",
@@ -183,6 +666,13 @@
       "pubDate": "2026-12-22T12:15:19.000Z",
       "source": "ONE Championship",
       "category": "outdoor"
+    },
+    {
+      "title": "เจียไลอนุญาตให้จัดตั้งสมาคมกาแฟได้",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52eVV5S0ZPNUl1SDNrRU9LSTNwcmo1WHNUWGswaTdEX1NMSlgtUTVYMUxoMlJXbE9UT0FEVnVCX1BGMTJ5QUk0b1Q4cHd5bm9ENFhVMmRoVnBVRWYtdmtXWlpVNi10TG9RMTBBTGpkZDZSMW1nYnlB?oc=5",
+      "pubDate": "2026-12-22T12:08:58.000Z",
+      "source": "Vietnam.vn",
+      "category": "food"
     },
     {
       "title": "รวม 10 เกมลดราคาน่าซื้อบน Nintendo eShop ประเทศไทย บอกเลยต้องจัด!",
@@ -220,6 +710,13 @@
       "category": "social"
     },
     {
+      "title": "เร่งแก้ไขอุปสรรคและรับรองสิทธิอันชอบธรรมของอดีตอาสาสมัครเยาวชน",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRTNnLVJpQXV2RXVQekZjdjFVTncyWkRjSm5qalhxN0VWd0lQYllYMURtWWRFeGt6QjhtOHItOHhnLUNvY1dJd2NWVXlHd2FEYmJEZ2w2N0Q2TkpvNWpFVnFnSkRPQUJMTEhoY3dIMlg3RTJMS2o5NV9CU19BdE5qS1lMSVJhZldLSTZqYzNOZUx6dkdvVTQ3cUkycFl6b1FkUWRfdDM0VWZxSFhlbjVOdC1wUk0?oc=5",
+      "pubDate": "2026-12-22T11:55:27.000Z",
+      "source": "Vietnam.vn",
+      "category": "seminar"
+    },
+    {
       "title": "อาการออกชัด เปิดสีหน้า ท็อป ทศพล หลังเห็นชุด แจ็คกี้ ถึงกับหลุดพูดคำชวนสะดุ้ง",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkUDlwc1hDNkJGTDkxQmtzN0hybzRLcjdqVEg2b3RyT0t6WXF4c3VmMHNTTGN6Q0l2YU55UkRkcVdab0djUTlVZ2c1bjZoZ01kcHpzNVFreGNFOUVMS09ISzY0QkdlMlNTSng0VTJLak1LNUNPeE4w?oc=5",
       "pubDate": "2026-12-22T11:45:55.000Z",
@@ -239,6 +736,13 @@
       "pubDate": "2026-12-22T11:01:17.000Z",
       "source": "Vietnam.vn",
       "category": "exhibition"
+    },
+    {
+      "title": "ประสิทธิภาพของการลาดตระเวนในเวลากลางคืนของตำรวจตำบลดักซอง",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNFdXSEluaWZBN00tNUY2QjdWYkRna2xkdDVDbFdzRzJnNDRCMVNZOEI4V1VoWWRqOUZ0WXlCVzRhZ3ZWNjhpcmpLclNsTHIzWVl0UTZzVS1fcU1QeG9kSkFzRjZTc1V3ZTRJQ092MEJRWGNUaGFxTWpFMnA2WXliOWhPMWZsTUlJNW80?oc=5",
+      "pubDate": "2026-12-22T10:52:16.000Z",
+      "source": "Vietnam.vn",
+      "category": "food"
     },
     {
       "title": "Tan Da Show - สถานที่ส่งเสริมบทบาทของศิลปะในพื้นที่สาธารณะ",
@@ -318,6 +822,13 @@
       "category": "exhibition"
     },
     {
+      "title": "การประชุมแถลงผลประกอบการไตรมาส 3/2026 ของ Primerica (PRI): ยอดขายผลิตภัณฑ์การลงทุนเพิ่มขึ้น 19%",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JWkdfdWFRUEMwekUyblAyVmtmYkZHSWg2Y1VmbUlVOUtfYXE1cHJYZzlMUkdZb3BCZDhpelpTTmZUeFJNcGNiMXVMWnVpeGRlQnlIdTUyaDYxTi1seWUzQ1pIX09HRVE?oc=5",
+      "pubDate": "2026-12-22T09:05:50.000Z",
+      "source": "TradingKey",
+      "category": "seminar"
+    },
+    {
       "title": "ตลาดตรุษจีนสหภาพแรงงานปี 2027: จังหวัดดงไนได้ออกบัตรกำนัลสำหรับซื้อสินค้าไปแล้ว 8,600 ใบ",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOUJBR3NpeE9OMnVoVWNDQ1VpTW51ejh5V1BuREZvbVBXOVNyX1luUnRXaEwwUk9kcjNYMU1Ic1ltenlqb1E4eS1odktMZ2tlZDFfcWxqX0FKMVpZMFY1Q01HdHVTU25mYWtiRHBITXgtckp0c3V1REpBVVUzanFDYXpqUUc4anEtTEphdGp3R3FQbVpKM3ROMHVVYVMwaHpQaUtN?oc=5",
       "pubDate": "2026-12-22T09:05:21.000Z",
@@ -344,550 +855,6 @@
       "pubDate": "2026-12-22T08:42:46.000Z",
       "source": "Vietnam.vn",
       "category": "social"
-    },
-    {
-      "title": "นับถอยหลัง! เข้างาน Thailand Coffee Fest ‘Year End’ 2026 และ Thailand Rice Fest 2026 เช็กวัน เซฟแผนผัง ล็อกร้านโปรดให้พร้อม 24-27 ธันวาคมนี้",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RclMzNDRCZjhDU1NfclpEeFBnTjRrRHNWeDFQN2lYNVplaWFPaDl1Ni01Zl9wSGYzVUt0VU56NW55M1E5NjF0Z1gzSGtVNENLVV9z?oc=5",
-      "pubDate": "2026-12-22T08:39:00.000Z",
-      "source": "ThaiPR.NET",
-      "category": "food"
-    },
-    {
-      "title": "POLITICS: ‘อัครนันท์’ เปิด “ท้องฟ้าจำลองกรุงเทพโฉมใหม่” ยกเครื่องระบบ 8K แห่งแรกของไทย ปลุกความฝันเด็กไทย\n\nวันนี้ (22 ธ.ค. 69) นายอัครนันท์ กัณณ์กิตตินันท์ รัฐมนตรีช่วยว่าการกระทรวงศึกษาธิการ เป็นประธานในพิธีเปิด “ท้องฟ้าจำลองกรุงเทพโฉมใหม่” โดยมี ดร.เกศทิพย์ ศุภวานิช อธิบดีกรมส่งเสริมการเรียนรู้ (สกร.) ให้การต้อนรับและกล่าวรายงาน ภายใต้ 2 โครงการหลักของ สกร. คือ นิทรรศการดาราศาสตร์รอบโดม “Astro Trail เปิดประตูสู่ดวงดาว” และระบบฉายดาวภายในโดม “BEYOND THE LEGACY จักรวาลอันยิ่งใหญ่ ใต้โดมเดิม” ณ อาคารท้องฟ้าจำลองกรุงเทพ\n\nนายอัครนันท์ กล่าวว่า ท้องฟ้าจำลองกรุงเทพเป็นความทรงจำวัยเด็กและแหล่งจุดประกายความฝันของคนไทยมากว่า 60 ปี การปรับโฉมครั้งนี้ได้นำระบบดิจิทัล 8K พร้อมซอฟต์แวร์ Digistar 2026 เข้ามาเปลี่ยนประสบการณ์การเรียนรู้ เพื่อให้เด็กไทยได้คิด ตั้งคำถาม และค้นหาคำตอบด้วยตัวเอง โดยไม่ต้องปล่อยให้แหล่งเรียนรู้สำคัญทรุดโทรมเหมือนในอดีต พร้อมย้ำว่าดวงดาวบนท้องฟ้าอาจอยู่ห่างไกล แต่โอกาสในการเรียนรู้และความฝันของเด็กไทยต้องอยู่ใกล้มือที่สุด\n\nรมช.ศธ. ยังได้ฝาก สกร. เดินหน้าต่อยอดและเชื่อมโยง",
-      "link": "https://news.google.com/rss/articles/CBMihwdBVV95cUxPZUN0NmNZVGEtd3dDdTM0allWdFZSWmpFTDczaHZXSzdoT21HbVNTdGhJY2Z2eTVRenZhZUpBSzVJMlVCUm4yY2lOSTEydGhyeXowbTVUZHdlZU5MMGJPSnBvOFpNNEIzLXRpVVlVa010NUdtZkhPb3hyX0Vxak0xdERYMnBNV0QtaXZ1UE8zQUIwYXNNQ2U4LXBsbWJBMnRIb2tHMEZfNmZSbVVBYkZpS3JqZXlRRi1YLXlTcHhlUGJScG9aS05LbDkxSU44dHNPbmJvck9HV0wxamoyVzZrb1F2aXM2Mm9VTkdVY3BDYkZJSGkwaUxDb3dRZEN1bEtzUXVvdHotdXBnYjVIMkZGTTg4YkxoSmR4SHhNRUQtX19YZzBPSEpyWVVKYm10VDJudmhtX3FlcDd0SG1pM0tRdzRFWEJBV1Y2c0ZYSERkQ0VXYThkVlhsMjIwWUFmOFdCa2xtUEZiYzhQRUpkTlVBTzl1bHF4ZnhCM2FKR1daRzZpM05mOXZ2MDh1WnhHb1F1Tlh4R1AzZW0tWTJuLVUzVHlMOVJYTThEZmRjUlIxM0ZDaHo2cjFfdENERTZBcnljZUE2N1BwbWFQTjhaNm5vXzhEYVdsX1NQU1BVLUpWT1dPNjh3R1RlYV81NEdNdjRjRG1DWVM4N2lfamd5QWNRcGk0b1VmX2lhZ2NhTEN6ZDY3SXBYTURhWndsRGJ3RmFaejlFSzh4eUg1dEMzYlJIZEtJTThoRmdDdzBPa3NsNFlfMzltS0VxRjFUei04MGx6MkItb3dvV2dtQWJ5Q0dWbHZLUmN1YVRCTGJvX2FQY19Ra0N4UUhKR2FyTjZNQ0h0SWRfWThodVdjN011am94em56MWNhX19UTjU5cFBjcHRvNmgwYWFveGpkNGF1cGxVRHMySklFeTFzMWF0Wmo0RVlPRUlvb0hzbjFYY2tnVVFDOXFhZjV3V2ZCNWw3V0cwdHE0MFdMeV9tRGtYMDI5Uk4xeGNhc1pmcE1qRmFING1XQklwMmZxdFg2blVBV19ON3NJTU5ZZWQwVGw3eEdaeU5mTlo4bmZHUElOVjJFNFVFeWFoRWRteTF5NVRKNGRHb0tPUXIzTV9RWWQwdTZlZVJTY2RDX1E1U0N3MVQ5STJLOEJVdmRxTTJTem1YVDE2WHB4ZWhBWjFwdDAxbjNPV2tnRkFUZkU?oc=5",
-      "pubDate": "2026-12-22T08:38:47.000Z",
-      "source": "Facebook",
-      "category": "exhibition"
-    },
-    {
-      "title": "AssetWise บริษัทขายคอนโด ที่หลายคนรู้จักจากการฟังเพลง",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqdm5iLW9EN3ZTYmlGNVVVMlJlZEdCYzBFNC1mVlE1WG1CUWIxS3NpZFhUdjc2WGVoSzhBT3hJNHZ0UFNWTUZ3VmJLOXpScVJQa2g2eA?oc=5",
-      "pubDate": "2026-12-22T08:29:23.000Z",
-      "source": "Marketeer Online",
-      "category": "nightlife"
-    },
-    {
-      "title": "สมาคมนักข่าวเวียดนาม ซึ่งอยู่ในวาระที่ 12 ได้เลือกคณะกรรมการบริหารจำนวน 51 คน",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYTliWk5ma3doV0dkRUFIamxWM2ZvZVFLYzc3ajJqeFhnd0s4Q2trOWVldUp0emFOVi1qd25QNnJ4WlJIVGFUV0NnWi1JRk5wT3oxZWtzSHdyTFNaaXprWlM3RDdrLUNjMHFEaFBCanFtMXNQSVZ1MnpMX05UajVtMHdpbl9MNi15VGFmMlVsckE?oc=5",
-      "pubDate": "2026-12-22T08:26:05.000Z",
-      "source": "Vietnam.vn",
-      "category": "anime"
-    },
-    {
-      "title": "ผู้ว่าราชการจังหวัดแม่ฮ่องสอน เยี่ยมชมบูธจัดแสดงและจำหน่ายผลิตภัณฑ์ของจังหวัดแม่ฮ่องสอน พร้อมมอบกำลังใจอย่างใกล้ชิดแก่กลุ่มผู้ผลิตและผู้ประกอบการ OTOP ในงานมหกรรมแสดงและจำหน่ายสินค้า",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15Zkg3MmZiaG9LU0NwUFdwTVZVVUlWUHBDblNjazlaTXZseW9OaTZHd3piLUk0RS1aQW92LTBYWFRMbGhxeGFJVWNyX2pzRExOTEtCb0RpWk5jUEZwcUEzRkNCZTVjM0N2NWpEblR6T0hYdENxS0Iwa0Z2QQ?oc=5",
-      "pubDate": "2026-12-22T08:15:00.000Z",
-      "source": "สำนักงานประชาสัมพันธ์ที่ 3",
-      "category": "market"
-    },
-    {
-      "title": "เมื่อศิลปะบรรจบเรือนเวลา ณ Patek Philippe WATCH ART™ Grand Exhibition – Milan 2026",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XbFBSejZEc1R6QXd0T0VLR2E2MXc2NWlrWTBjTFhySFpIRUtIRVVBYjVTUzNTMlBGb1pKaHktWTdtNHZDZUp6Q0lmX0pPSGhJeGZqeTFlaHNqQkdwbUxZTmpCb0l6QUlQS2N2N2dObjV6RmJKRFE?oc=5",
-      "pubDate": "2026-12-22T07:55:39.000Z",
-      "source": "ELLE Thailand",
-      "category": "exhibition"
-    },
-    {
-      "title": "งานปีใหม่บริษัท ไม่อยากไปก็ต้องไป ‘ความสนุกภาคบังคับ’ ปฏิเสธไม่ดี",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80UmpzRXdNTnBPenp5MktadDI2akxPX2FUUFZ1WGQzeloxenpZaV91NWZua3gtU2RMVjVBR1BxNVNlRk40RGEtTHBHd0NUZ2cyTFRDWTMzTXN0V3Bz?oc=5",
-      "pubDate": "2026-12-22T07:50:00.000Z",
-      "source": "bangkokbiznews",
-      "category": "social"
-    },
-    {
-      "title": "การซ้อมใหญ่สำหรับพิธีมอบรางวัลภาพถ่ายและวิดีโอ Happy Vietnam",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa0x5Tlh6cHdTaWFTLWEyOW5GM0JwU0FMZmRVdXJDRWhpUm93RVpPQzRESWY3SWlsbDhlQ0ZpQlp4UF8xb0NCalNreEdXVURsOWRxOVNGZkxYYVF5TFBINTdoS3M1bGQ5RGxDVEljdE9rMWRTcTFSSmNiSVkzX2ZtTmtpc3FZenRhZWdndWkyOXg?oc=5",
-      "pubDate": "2026-12-22T07:49:14.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "ทรู ดีแทค จับมือ จีเอ็มเอ็ม มิวสิค พาผู้โชคดีเปิดประสบการณ์ใหม่ ตะลุยญี่ปุ่นเที่ยวญี่ปุ่นแบบเอ็กซ์คลูซีฟ ในทริป \"ทรู ดีแทค และ จีเอ็มเอ็ม มิวสิค เสริมดวงปัง รับพลังมู อินเจแปน ซีซั่น 3\"",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XWHROUEFqYWhTYkRDdVJ5cldmcXd4YXhITHZaTWJUejNRVWE1SWR2RGMyMzZkdFhjcm1VZlFJakhPMk1xY2ZCTTUwOE5qLXhsdnZISmF2VElQbHctLWVYSTh5d3JmNFVRZWQw?oc=5",
-      "pubDate": "2026-12-22T07:46:57.000Z",
-      "source": "newswit",
-      "category": "anime"
-    },
-    {
-      "title": "สีสันสดใสของเทศกาลคริสต์มาสแต่งแต้มท้องถนนในเมืองกาบ็อง",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaX3p3Wm9rdWI5eE1fS0RiemZTYWtTQ19QenJtUTgxdWx1dGJuenFGWXdLMWo4Ym5rMzBuNGx3c1ltQUxYLTJ6SFlZdFVuaThHYzlkbFhpc0RFdTZIRkIzVFlQMGY1MXl2Um84YmhmTklBcHo3?oc=5",
-      "pubDate": "2026-12-22T07:15:44.000Z",
-      "source": "Vietnam.vn",
-      "category": "food"
-    },
-    {
-      "title": "ถนนหนังสือโฮจิมินห์เปิดตัว 'รถไฟปีใหม่' พร้อมตู้โดยสารพิเศษ 5 ตู้",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOWZlbkl3N1M0MkdmMHJFaC1CdmZpcjZjd3VmZmQ2a1BjcWNlSVdyZG1mR2Vtd3FqQlNJT2hZWnNCWENmRUFrTnVKS3E5SjBLblZGYkZ1TkRuUU90OTFRLUx0MW9mTjFkdjZMLXlZRHBNSHQwYzJ3VERUcXV0LThoNXVIVldOTldjTGVBLXdjR0pCUQ?oc=5",
-      "pubDate": "2026-12-22T07:13:47.000Z",
-      "source": "Vietnam.vn",
-      "category": "book"
-    },
-    {
-      "title": "เปิดรับสมัครแล้ว! “Bangkok Vertical Run Series 2027” กลุ่ม FPT ชวนสายวิ่งแนวตั้งพิชิต 3 ยอดตึกใจกลางกรุงเทพฯ",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tN3hTbnZxeUpSZUtCVFJQNkJBa2tFUjZqNlBDSmJfeTYtVnEwY05ZQUY2NWVDWURXMEY5WlBoYkdOZkp0bFdCWk1rTzVoTjd1VEphN0ZB?oc=5",
-      "pubDate": "2026-12-22T06:29:50.000Z",
-      "source": "มิติหุ้น",
-      "category": "run"
-    },
-    {
-      "title": "ปีใหม่ไม่อยู่บ้าน 'ลงทะเบียนฝากบ้านกับตำรวจ 2570' ฟรี เช็กวิธีสมัคร",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IUU5CVHE5MjFjVEdxWGVNR20wNXZaZXlJQWVfRmVYVkQ2MDhTenVjNXRYdkpiVk4zaTdVemNwcjN2enZtMlhqV0pTZzhQd2kxT0NOWmhfeTF4T3RFbHdLdFNFY2lwQQ?oc=5",
-      "pubDate": "2026-12-22T06:02:00.000Z",
-      "source": "bangkokbiznews",
-      "category": "seminar"
-    },
-    {
-      "title": "เบทาโกรชู Intelligent Sustainovation ขับเคลื่อนฟาร์มอัจฉริยะ สู่ปศุสัตว์แห่งอนาคต",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGZld093YjZnNXdmU2Nwa2xOa21YR3NfYkNNeUdCZ1d3MUU4alNrZ0l2ZG0xcEN3dUgwcVhtUzR2cG5SNUNlWlNPVEZ5RnBpdFhMUHdWU3RzTXRoaVBuSHhPZW14OE1JbkEwZnZZc3ZiZmFKTTViYkM2TWxFRTBSWHBzVldsVWNBTjBDOHllRnRVbm9pa2ZFYkwxTFMwSmZSeUoxQ1dCT2M2Qkk?oc=5",
-      "pubDate": "2026-12-22T05:56:10.000Z",
-      "source": "ThaiPublica",
-      "category": "seminar"
-    },
-    {
-      "title": "วธ.จัดใหญ่ \"สวดมนต์ข้ามปี\" ต้อนรับปีใหม่ จัดกิจกรรมร่วมกับประเทศเพื่อนบ้านและเชื่อมโยงวัดไทยทั่วโลก!!",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5hMkR4Z0pnU3hBX3d0RUtlSXIxV2I0cUszcl9QdU5BV0x5SVF6N1NGZEtVS0ctb09aU21WNXdvNG1EMlU?oc=5",
-      "pubDate": "2026-12-22T05:54:32.000Z",
-      "source": "TheBuddh.com",
-      "category": "festival"
-    },
-    {
-      "title": "ขวัญปีใหม่ งบไม่เกิน 300 บาท ถูกใจผู้รับ ใช้ได้จริง!",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85WmlLS1ZWTGJxUHFPTkZwbTJrdHNSOTh6amFTWE9VbDJyamR0U3lBSWNUQVQ4T2pYMWZJcTV3WTNoUEUtNnJsb2xaTVR5dkxJbnFsdkp3?oc=5",
-      "pubDate": "2026-12-22T05:40:47.000Z",
-      "source": "TrueID",
-      "category": "social"
-    },
-    {
-      "title": "สตูล-ลังกาวี เปิดฉากพายคายัคเชื่อมสัมพันธ์ ครั้งที่ 4 ดันตันหยงโป แลนด์มาร์กท่องเที่ยวเชิงกีฬา",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTl5UkRoTkVVYWxmM2liUXBYdmowaHpYSjduRHQtNDNMb0htYXlfc3kybTN6Z2hlNHg2N1picHkzbHpaUVB3blpYOE1QVVh5bDRr?oc=5",
-      "pubDate": "2026-12-22T05:23:00.000Z",
-      "source": "เดลินิวส์",
-      "category": "outdoor"
-    },
-    {
-      "title": "\"ความปรารถนาในการพัฒนาประเทศ\" ผ่านมุมมองสร้างสรรค์ของศิลปินรุ่นใหม่",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWk16eEpoeG1WRFB6NEVZYi1WcjRfdV84WEszRkNuVnRCS0ZoUnhRWVZ4dEpoc2JQbXhvdGh5cEdBSmhtbl9mbDhPMnhyVE1PdWJtSER0VjA1OS1TaFo3VFA4NTA2NXhZLVo3UlZQMHVKbjhfOVZiWHhGSUF3ZzdVLXo2eE5CaXlMa3Jfd1dUbGJUTlZlTmxFRg?oc=5",
-      "pubDate": "2026-12-22T05:15:36.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "จังหวัดดักลักดำเนินกิจกรรมทางวัฒนธรรมและศิลปะในปี 2027",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnhScERqSXNkM0ZzdGM3bDFHd2pURkhFczBmUHUyLVdmYmZuUFJkMlRrVVZGYzAtRzdTS0dYeUxCbVMtbU16ZFNMa0liR3BIeU5JVTM1V18yTms0S2dXSm51V0gwcVJ6X2ZHY3VrS0wyTDZsWjFCajBoakNwVktDcmFRRG9UZFU?oc=5",
-      "pubDate": "2026-12-22T05:13:24.000Z",
-      "source": "Vietnam.vn",
-      "category": "food"
-    },
-    {
-      "title": "ผู้เล่นโชว์เกม Grand Theft Auto VI เวอร์ชัน Super Famicom",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UU1JUZDVCc19DZGNjQTlkU3dMMmhPVkdJbHFxWGNnaF94a2FJNEdyMmpPb2tncjRhNmZfUUc4UzVzQVlRX2VDbFBpUGdBUGUtYmFNVXVINVh0RjZxcW9WRUlaSS1lSm5FZnNqRVpMUEtxWmMzZlcySEpn?oc=5",
-      "pubDate": "2026-12-22T05:12:27.000Z",
-      "source": "Thisisgame Thailand",
-      "category": "anime"
-    },
-    {
-      "title": "\"ดอกไม้นับล้านดอก - การกระทำแห่งความรักนับล้าน\": การเผยแพร่คุณค่าทางวัฒนธรรม การเชื่อมโยงชุมชน",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUNWYkxVbEZFUnhFd3NOTlY5Q1dFTWlXLW1SMXplbzVYcDlReVFhZVJPMHdtMGtLbmtub0xoMy1XS1VwQlA3TEY1WmFlVnVtbHdJZzR1WTQ5OVgzMnBMUVE3b0c0TWNvMmh5TGlSVmpDWVQyNWhGVmF1UHBrLXlMQVZIR1dlei1JWjk1cG1Db04zb0tPRnQ5S3RuSXo?oc=5",
-      "pubDate": "2026-12-22T05:10:54.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "ราชันสายด่วนใน 6 วัน! “อับดาลลาห์ ออนดาช” เปิดใจหลังสร้างประวัติศาสตร์แชมป์โลก ONE คนแรกของเลบานอน",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZEs2NFA0aWQ4LS10RHktQ3h1Sm9YVkxvMTY4SHYzbHpzY2tXUWFFQWsyX29xMWtmdGdfNmF2V0ktVXBqeF95VV8ydkV2eU5RWUdzNFVVLXYwcUhTSE85LTZqMDJoc1RVdTdRb0k2MG1VdENuSUxENC1hOTF6VU03TjZKMC0wUXdaNU5YUGpmVXAtREo3eGg4YmZvM04yc3JrZHhjTUVGQnBueExLem9oUmZKNUZlSDJTemt5bjJ4M3BpUUdLQWc?oc=5",
-      "pubDate": "2026-12-22T04:30:19.000Z",
-      "source": "ONE Championship",
-      "category": "outdoor"
-    },
-    {
-      "title": "หนึ่งวันในชีวิตของทหารหนุ่ม",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5SXNXeWhXaGUwUXZFaG5vWVBNZzhCTUxKaUVBaGFQaExoZlN2bWZ6MjRVR0xqeUdoa0d2UGt1ZU9qNTVUa2pJcVRGWTMwaTFTcEVRM04wOERIb3NaYTk4RUFVTXotZ1cya2FXMi1LQUM5azQyN1hj?oc=5",
-      "pubDate": "2026-12-22T04:25:41.000Z",
-      "source": "Vietnam.vn",
-      "category": "social"
-    },
-    {
-      "title": "ดึง “ดาวเทียม” ลงคันนา! GISTDA–TU-RAC ดัน Dragonfly พลิกเกมเกษตรไทย",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oY3FNa2tzQjkyY1owRmZxNmpLQnRYN2ZCQ0ptS0tCV2FLSmFBeHhZWndjZWlRUndGNDU1am9Yd0MwQWJMM3F3Sk9zbUVNNDJFWXp0S2JR?oc=5",
-      "pubDate": "2026-12-22T04:22:00.000Z",
-      "source": "posttoday",
-      "category": "seminar"
-    },
-    {
-      "title": "วัดหวงปรับราคาตั๋วขึ้นกระเช้าตามช่วงเวลา และรื้อถอนแผงลอยผิดกฎหมาย 151 แห่งก่อนช่วงเทศกาล",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejEzckZJelktaEt5Mml6eVJHOVEyVEUzV19jc0h6NHM5bmJkcElQbjZKTWp5eE41NmN2TDViSmh2V3V5U2t3dVZ6eU1ENDFXNW1lUGRfbTFBWjJ2al84NDdydlNnMF9kODZFQVBFLU1tc0ZnMlNwY1paUlZ6Q1JXcmFoekoyMDZfTE9CaHczWDlkRUlUY0p3V0NfU1l0ZVlGNmRNdVB6aUszXzNOQlZMU0hMSkl3a2VqLTdnQ2FSdVhsek0?oc=5",
-      "pubDate": "2026-12-22T04:14:05.000Z",
-      "source": "Vietnam.vn",
-      "category": "festival"
-    },
-    {
-      "title": "จากผู้สนับสนุนด้านความบันเทิง สู่การเติบโตของธุรกิจดิจิทัล: ผลงานของ TPBank ในงานประกาศรางวัล Van Xuan Awards",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVpEYTBLNmJ1MU1sd2huXzFNajE1LWNudGNHRFlrcldqaVpGYmo4ZmxsMTFhQkxYeE1wYzFmc3dfUWt5Y1loZ1lqMWdMWDB3bHdldllhVVoyLUpDUi1SZGhuZnczczZYYTJzSFNuVUh3UEtsT01Dd0NBQjd4eWFJUjRwY3ZJQTJQUnQ4dlFQMy0xZ0dmOGY5OEk0enNzOXNqb2pWaENsMW0yZktiZVNFdFd5QQ?oc=5",
-      "pubDate": "2026-12-22T04:13:44.000Z",
-      "source": "Vietnam.vn",
-      "category": "nightlife"
-    },
-    {
-      "title": "DUGA ประกาศผล X Campus Ads Idea Contest 2026 ทีมลูบแมว มมส. คว้าแชมป์ไวรัลคลิปโฆษณาปีที่ 9",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxNVROcGppUnBRSm9oN3N0U0pCQ3YyeDBtUlhEbG5wRkdIWjhIRjBlRm1WWUh6dUd3S1VsUmpoZklMLXlJYWZJNHF3b3BaRGphZ0xQVUhPUG00bXF6a2lKeGtXUG1vNTU4MlB2cA?oc=5",
-      "pubDate": "2026-12-22T03:54:00.000Z",
-      "source": "Head Topics",
-      "category": "run"
-    },
-    {
-      "title": "LINE MAN ดูแลกันทุกเส้นทาง ปิดปี 2026 จัด 40 กิจกรรมดูแลไรเดอร์รอบด้าน จากตรวจสุขภาพไรเดอร์ 5 จังหวัดกับ สสส. ถึงบัณฑิตไลน์แมนคนแรก",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jM1NDLXBxSmhSLXhGRGNjeDVFOHYycVlCSFBzckNhQW80UFdmUUVpalp6VDQ2RFF0ajNfZWtoU09RbmxQQ1dWNU9UNmRhLUt4?oc=5",
-      "pubDate": "2026-12-22T03:36:00.000Z",
-      "source": "ThaiPR.NET",
-      "category": "social"
-    },
-    {
-      "title": "จิบกาแฟ รู้จักข้าวไทยในมุมใหม่ ชวนค้นพบเสน่ห์วัตถุดิบท้องถิ่นไทยผ่านกิจกรรม “Brought to you by Coffee & Rice” อุ่นเครื่องก่อนพบกับสองเทศกาลใหญ่ส่งท้ายปี 24 - 27 ธันวาคมนี้ ณ ศูนย์การประชุมแห่งชาติสิริกิติ์",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvREFYczJMc3A4YXFva3ZWUE40c01BaHFXblZaYVh1QThLcjZmMEdDWXB1OF8zdll5YWFEZFBJZHR4cWVVZ3N6ZTlzQQ?oc=5",
-      "pubDate": "2026-12-22T03:02:00.000Z",
-      "source": "ThaiPR.NET",
-      "category": "food"
-    },
-    {
-      "title": "สังคมภูมิภาคตะวันออก…แวดวงท้องถิ่นเมืองน้ำเค็มคึกคัก “นายกทอม” เทศบาลตำบลบ้านบึง เซ็นตั้ง “เลขาต๋อย-เสี่ยโก้” ทายาทโต๊ะจีนดัง ขึ้นแท่นรองนายกฯ",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yMElZMUkwQkU3SWFpNXh6X3UzdkVhb2dFZ09YYlNaMDRwQngxbTgtOENnWl9rTEVqZEhBaWFXcFc2eDF3RE9RZk01ejZrNGJoSFBtVVZjX3o?oc=5",
-      "pubDate": "2026-12-22T03:01:52.000Z",
-      "source": "เดลินิวส์",
-      "category": "exhibition"
-    },
-    {
-      "title": "เจ้าหน้าที่ตำรวจจากสถานีตำรวจดึ๊กโพ ได้เดินทางไปเยี่ยมและอวยพรวันคริสต์มาสปี 2026 ที่โบสถ์โปรเตสแตนต์ดึ๊กโพ",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1Y5aHhMajNjSVBubTdSWXpFd0VRR093aU8wYTRuMUFhZlNnNmo3UlU1MUlMcTRuOEVUaEhTbzVGUk5mMlM4T0hoYVpLLWNCYV9vWGV4cnZVWmpDTktIbll2UzlDaFEwYmZ2QXd6VWtGcjRQbzF4cVN2cEF2S3QxdDNzVHFvc0NaU3FsNnZHRmU4WWRpX1ozTnpkRzFDTloteGM4UEw5UzZJUFRERHNvOHZaR2RvUQ?oc=5",
-      "pubDate": "2026-12-22T02:37:12.000Z",
-      "source": "Vietnam.vn",
-      "category": "festival"
-    },
-    {
-      "title": "แห่ดาวคริสต์มาส บ้านท่าบม เชียงคาน 24 ธันวาคม 2569",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQdk9JalU0aVo5MjVDcWdVVnp3TGozUDZ3WDZmS3lHVWNGdnBwVWNhdmtyOG9JNDl5dWo1VFhiSWVrN3Y4VHZxOE1DT0I0UUhscnd1MUtjOW94Wk5xRy0tNDZneFg1LUN0MURGb0pfTkFBYml1U2Foc0U1Y2ZxRG9hSE9mM1FVb1o4YzEzUDdiUVk4Q3ZTR0dzVjg1dTU4TWZ0ZnZsbFlCaGw2Vng5eWFJSFhRSHhMMHhBLVB1OWwtVnBMekJ4WEd1NktNQ0Vfb2pqN0ZBNlRvVTBpbk1jNkpLSEdwVHMtQUlzbVpXZFBwUEN0Z2pwWjNXRGFpVkp0V0d6d0JlcjlDdVlaY0I2V0VDNWs3TjlUaXB6ek1sVTk0NGR1SEQxbFB5RmcyLUZfeUZDYXhyajZvTGUzdXFf?oc=5",
-      "pubDate": "2026-12-22T02:32:39.000Z",
-      "source": "tripgether.com",
-      "category": "festival"
-    },
-    {
-      "title": "จุดนัดพบในคืนส่งท้ายปีเก่าต้อนรับปีใหม่",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZV3d2LWZaNk1iWno2djEzbTFhbmxBTDB0d20tRktnbGpQTkEtZ1BDbldPVzV0UnRXRUFTY1lidXlzTVBCT1ZwanVMcFhhUzcyMEFDeS02VzIyZw?oc=5",
-      "pubDate": "2026-12-22T02:02:14.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "วัฒนธรรมและศิลปะสร้างสะพานเชื่อมระหว่างเวียดนามและสิงคโปร์",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaDJiWlZxSXROcDdON0tzY0RnRmZaakREbjdqQkNKU0xQQmlrbmowQmhzWERFT1FsdzNsazZiWG9CUC1GWG92QWU4OHU1czhLa1NUUjJqb2ZYZ2N1T2xCb3U3TWozMzRScXhQUHhiU1dtM0I4MlBJb0R1b25uYVhKbnBaaFRGLXViT1BB?oc=5",
-      "pubDate": "2026-12-22T01:42:28.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "Christmas Came Early Lisa | เต้นแอโรบิคคริสต์มาส ตลาดศาลายา | TikTok",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE92TlJQSjVmUWJKWDRKZUtrUTRSbFJlT294UkRvbFoyWDRZdllDbXBWS3FBbmE4dDF3d040?oc=5",
-      "pubDate": "2026-12-22T01:32:59.000Z",
-      "source": "Howl.link",
-      "category": "social"
-    },
-    {
-      "title": "เสริมสร้างศักยภาพในการพัฒนาการท่องเที่ยวเชิงชุมชนสำหรับประชาชนในหมู่บ้านคูโอยกี",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXY1TmlGRjd2azV4bGl2TjhwSVFPa3ZWN3BkZ0R5aUE4Z1VlMEtCT0VnNUsta0NyU0JDLTNXZmR0ak41TkdFVFB0Yl9HNG1lb3VkMXBLa1A4aDlObEU3Y1F2eEI5MHhhMUhLVGViclRsdS05djV4MEYwNGkzWUVacklZWEhYd0NwbHZKVFBxbUN6X3dwYTFpNmRDZw?oc=5",
-      "pubDate": "2026-12-22T01:21:09.000Z",
-      "source": "Vietnam.vn",
-      "category": "seminar"
-    },
-    {
-      "title": "การขยายพื้นที่อยู่อาศัยเพื่อให้ผู้สูงอายุสามารถใช้ชีวิตอย่างมีความสุขและมีสุขภาพดี",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSmtQNHJGZnc1bmh1WVlseE5yNGNvdVhWaWp2akt1Y0l5d2JsMkRic245REw3X3djNGN6YVNSRHVSNjUwSW55OFJYdXRwdkh0dVdvYThQUUJ4MHVQcDNkX0gxQUplT3k0THFLVkxIT3BNTHhCaFQ2TkhNU1ZMMzRmYnIwYW8taTVZ?oc=5",
-      "pubDate": "2026-12-21T23:35:17.000Z",
-      "source": "Vietnam.vn",
-      "category": "social"
-    },
-    {
-      "title": "ยกระดับกล้วยไม้ฟาแลนนอปซิสขึ้นไปอีกขั้น",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxd3ZybnVka29OQXV3Yi1sd0RvbDJxY1djSG8xWTMxMVdwek5rVDNITkE1eHBHakVlQUoxdERFVEtIOFRPQmNfZXB0WTdWcjhBUHVjR0tMYTFhYXdJ?oc=5",
-      "pubDate": "2026-12-21T23:05:07.000Z",
-      "source": "Vietnam.vn",
-      "category": "festival"
-    },
-    {
-      "title": "ดูONE ลุมพินี HEROES | ไปดูฟอร์มการชกของนักสู้ฝีมือโดดเด่น และน่าจับตามอง ย้อนหลัง | CH7ON ช่อง 7HD",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xbnpzSVpLZURzUE9HdjVrWWR4VFExQ3BTelNBR2JFNWtyMk1RZm9JTEFRdmpyaEpyWkFreUluem80SE5lU08yUGI2NWdESXdpaERXcUNLMzlhQVpkZno5WUdLNDU3WFZDVnE4WHcyTUg3bWM?oc=5",
-      "pubDate": "2026-12-21T22:54:28.000Z",
-      "source": "www.ch7.com",
-      "category": "outdoor"
-    },
-    {
-      "title": "ปักหมุด JASP.ER CONCERT ประกาศวันแสดงใหม่ 7-9 พ.ค. 2570 บัตรเดิมใช้ต่อได้เลย! | daradaily",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16WVpYZkRqYnFKWmk0SDVsTzI1VlFZbnlFTy12dkUyOG1kUHpvQVNTVU9oelNZSlRMMEZHeDFtRzdqWGNScUQ4eHFTSVFRYnl6OEU3bVdR?oc=5",
-      "pubDate": "2026-12-21T21:33:02.000Z",
-      "source": "LINE TODAY",
-      "category": "concert",
-      "draft": {
-        "title": "JASP.ER CONCERT",
-        "category": "concert",
-        "startDate": "2027-05-07",
-        "endDate": "2027-05-09",
-        "summary": "JASP.ER CONCERT ประกาศวันแสดงใหม่เป็นวันที่ 7-9 พฤษภาคม 2570 โดยผู้ที่มีบัตรเดิมสามารถใช้เข้าชมต่อได้ทันที",
-        "price": {
-          "type": "paid"
-        }
-      }
-    },
-    {
-      "title": "IMA Comedy Club 2027: เทศกาลตลกกลับมาจัดที่สถาบันโลกอาหรับในฤดูหนาวนี้",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNNm5VYzY5WV9Hb1ZSem9IeFVWNXhhS09pUy1ha005WEZtRWNYUlBGeEQ5MjRrOUc2QzNKWGk2d1pibVFGeTZUREZTSks5VDU5RXo0R1RXYW9rWDJTU20tWDYwYXJjZW1od196aEJOT1JXaG5uUE4zbGVUX2RGZXNUcGVlaUhSX2cxU3dHOTlaY2t3N0VwZHA1Z3NUUnNrQTE1Z05aNXVTQkJtUGMzMldXNFNLN3VKTHlzZFBHT0hJREtjbWxrcGtFWkZ1RWxlaHZTeVZQY1FrN1lzX0RzWDBiLUtMQlhHZG9ndURvajRrLTlOOEpwN1VqcURKbkJBdDVRdm9sbXI0RQ?oc=5",
-      "pubDate": "2026-12-21T20:26:41.000Z",
-      "source": "Sortir à Paris",
-      "category": "show"
-    },
-    {
-      "title": "ท้องฟ้าจำลองกรุงเทพเปิดโฉมใหม่ 22 ธ.ค. นี้ ยกระดับจอ 8K เข้างานฟรี",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9MWUN4UlIxVDR4Mkk0QXk5U0QwM3hlOEhvZ2pBWmxrZXNTNGZXOFBCYi1QMVNZdzVXSXBuYmJxcEdsVFhsYWc5SVBGR3JldEgzOTdWX3A2c2tCd3V3YUd3ZEtNWXVSeUdRSW1pcFJ3?oc=5",
-      "pubDate": "2026-12-21T20:11:00.000Z",
-      "source": "Head Topics",
-      "category": "exhibition"
-    },
-    {
-      "title": "ท้องฟ้าจำลองกรุงเทพ โฉมใหม่ เปิดเข้าฟรี 22 ธ.ค.69 เช็กเวลา-รอบโชว์-วิธีเดินทาง",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zQ0ZGbGhOLTlOeUduQUlvWnR6QWh6TU9lNmstNzdMNnZNMy1FVzVYVGlpdWRJQnh3dWxCTHBlaEd4QlQtc3R3WWhna3FYWU5HRjJoTldzZGtuQ05uOWExUWZRYm8xRHRRMi10SUhR?oc=5",
-      "pubDate": "2026-12-21T20:00:00.000Z",
-      "source": "thansettakij",
-      "category": "exhibition"
-    },
-    {
-      "title": "Solid'Art Paris 2027: งานแสดงศิลปะเพื่อการกุศลกลับมาอีกครั้งในฤดูใบไม้ผลิ ณ Carreau du Temple",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMWFvcTg5LTRfalRrM1FyUGxaNjhCV3lRYU44c2d5c2lDZEkwMEpENFBKb2ZELWNURTVRczgxY2pTQndRT3JCdV9HaWxTbnZCaVkyMXpLb01rU211c3piaXV2NTBpeUR1T2NRWFJraWNNRnp4R3ZpMjMzdkw2U0JDV29oa1VYUnhSanR6QkdEa0tFY0toSDlTNU5TRXl0VmRjSTlTaVR0R1FxUWJhYV9aVElCMGRCQ2RMVTFFNnk1QXV1SkhhTmFyQ0xCWnRsZ0FFQVNUMGszV0x1b2Z2eHFySXJkVHdiSDh1MGZJajQwQVNacUpocVppVHJITHR5VmM2blNLclVOOENDTV9JcVhlRm1FYnpPWUlqeDdRajc3blRjcVBTSjJF?oc=5",
-      "pubDate": "2026-12-21T19:37:02.000Z",
-      "source": "Sortir à Paris",
-      "category": "exhibition"
-    },
-    {
-      "title": "วง N.Flying ยกเลิกคอนเสิร์ตในอินโดนีเซีย",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tX1BVRlNoR0pmc1hWek41X1BZT0tyVnB0THVLSWt5Vk1YdmJaMFZNQkdvODY4ZGpRcnlSblpWOVBBZFUwLS1sMTVCZlc1T2Zzb0ZFNjBVay00Tm5vN0VmZkpWc2drdTVmZkJDc3U1bFB2ZnBJ?oc=5",
-      "pubDate": "2026-12-21T18:55:46.000Z",
-      "source": "Vietnam.vn",
-      "category": "concert",
-      "draft": {
-        "title": "วง N.Flying ยกเลิกคอนเสิร์ตในอินโดนีเซีย",
-        "category": "concert",
-        "startDate": null,
-        "endDate": null,
-        "summary": "วง N.Flying ประกาศยกเลิกการจัดคอนเสิร์ตในประเทศอินโดนีเซีย ตามรายงานข่าวเมื่อวันที่ 21 ธันวาคม 2026",
-        "details": "สถานที่ (จากข่าว): อินโดนีเซีย"
-      }
-    },
-    {
-      "title": "การทูตทางวัฒนธรรม: จากการเผยแพร่เอกลักษณ์สู่การส่งเสริมการพัฒนา",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjZMZVlucm4zYXJBanEwcXNwZi1XS1pVVkRJY056V2ZqSFN4MzlCUklhcXphS21BbUNPd3lDTURTNWF2dTJYcXpPcVJqckl4dlI5anBGdDFITEt2WTBhck9IX3hEX05UYjhpb2VzQ2t1MHhVMHpiQWRMZW9iY19zWTg0RDJ2N19jODd6aThtYU8?oc=5",
-      "pubDate": "2026-12-21T18:55:46.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "ทุกก้าวมีความหมาย เปิดเรื่องราว เซณ นักกรีฑาทีมชาติผู้พิการทางการมองเห็น",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wbEdMWlZfZ25YVmlSemFSdDhsNU85TWpNeU5BeG51M19PUUZBZkNiX21hOF9mbU5TbXNFVjA0WC1pVUwzdzQyQkdwR2dYTlg2c09rc1BrM2tCNGRFMm1WNlNBY2RiU3c?oc=5",
-      "pubDate": "2026-12-21T17:32:52.000Z",
-      "source": "Matichon Online",
-      "category": "run"
-    },
-    {
-      "title": "ดั๊กหลัก: พิธีเปิดงานนิทรรศการศิลปะเยาวชนและนักเรียนระดับชาติ ประจำปี 2026",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzRMbDhoTFJFQ2xyWG0zVVJNN1hRbkNFLWFWTEs1aDFON0x2SHFIV2g1b0RWSnU4dENmNFZVVTBHTWdmWXNCRDl5T0pKYTdfV3BDSjRSa3hHSHJMWkZsbGRFNDgyY0dvUDdHamdnTTFVdUVQT2NtWWt0dzFPaU9yVVFTSElSM0hhbEFfaWVKVDdOQm1YTW04UTlxbGtJOVdo?oc=5",
-      "pubDate": "2026-12-21T17:14:52.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "พิธีเปิดงานเทศกาลเครื่องแต่งกายประจำชาติและวัฒนธรรมผ้าไหมเวียดนาม ครั้งที่ 3",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYldEOHlVYlFOUG5yXy1XUWJFN3YzdWU1MzRfdm9GeDM5a1hvcndQYk1aNnBqRmJGeTk5cGJUNnlYUVVQOHpjOWxzNm5ESk5MT0ZkUHpzUkpjY1N6azRRRXRzVDJ0d1hOcDlzZmxlLVZmaV9aLWpaOFB1LVdDRzR5S3pOcGROd3ZydGQ4ejFpQ1RPNmttVFdjUnp3R0E2N1hteTZLd0JpWnY2VXZ3MUhIR05NOGs5RnlQb1NBdE1vWS0yazA?oc=5",
-      "pubDate": "2026-12-21T16:08:51.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "ภรรยาของเลขาธิการใหญ่และประธานาธิบดีเวียดนามได้แลกเปลี่ยนความคิดเห็นด้านวัฒนธรรมกับภรรยาของประธานาธิบดีสิงคโปร์",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY1MwUWRWRF9mT0pvVFlFSktEYVZxNkNzRWlxV0Q5TXlJbE1TRjQwWTBudmlESzFJTzJ0eVhocG9nWWRUeTh5aUN0M2o1Zk1xX29GRUsyZkp0UEhnMmYyRU43NW9lWmZkREF0WlpZRDFtemZnTWVOSzdpcHhWcnFLYmR5RzFkeU1DQU1jNy1PRW1KRGpmMzAxY0RYU282eTVWemVIZzlZOWFGNzNKV2lCWTA5VjI?oc=5",
-      "pubDate": "2026-12-21T15:56:49.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "สิ้นสุดการรอคอย! “BANK PREETI” เฉลยพิกัดคอนเสิร์ตใหญ่ ปักหมุด “อินดอร์ สเตเดียม หัวหมาก” 13 มีนาคม 2570 กลับสู่เวทีแห่งความทรงจำ - G24New",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1UUFpTZWNHblNFTC1meTRIclFLN0REN2U3R1NvSEFoN2I1cVVRSDA4cGZrOTZmRFdhMm9J?oc=5",
-      "pubDate": "2026-12-21T15:36:40.000Z",
-      "source": "Howl.link",
-      "category": "concert",
-      "draft": {
-        "title": "BANK PREETI คอนเสิร์ตใหญ่",
-        "category": "concert",
-        "startDate": "2027-03-13",
-        "endDate": "2027-03-13",
-        "summary": "BANK PREETI ประกาศจัดคอนเสิร์ตใหญ่ ณ อินดอร์ สเตเดียม หัวหมาก ในวันที่ 13 มีนาคม 2570",
-        "details": "สถานที่ (จากข่าว): อินดอร์ สเตเดียม หัวหมาก"
-      }
-    },
-    {
-      "title": "ผู้ว่าฯ ภูเก็ต นำทัพ 21 ผู้ประกอบการ OTOP ร่วมงาน OTOP City 2026 “SAWADEEKA 2026” ขนของดีภูเก็ตโชว์ศักยภาพ สร้างยอดจำหน่ายสะสมแล้วกว่า 885,000 บาท\n\nhttps://www.facebook.com/share/p/1Ad4sZQjCK/?mibextid=wwXIfr",
-      "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOY3Y2SmVrbWs2V1ppYjE4NnA0aUpWT3FnbFFmOHZxalNvTFJ2dkRsdU5RSmcxc0ZCWGlyTGc4N0xydU1mam0zem9IRmVMWFBSbGtmSTd0clpHVjk3TXViTXVVWkF2dHh3dUdKZy1nVXVrS0wyUm9RU2lvVmlTb2NOTFAzck9RT25uWFpuUHE3Q1BVckFVQ0lyRVRmT2pSdkNfY2NsQjRyblhUQkx5WWhRSHE2Q1dJQTBWclFnYnk2a3czTkx4ZndfclI0bTZGZEZsQXZhTlNkS3hGZjJnNXphUlZMMFg4d0V6dVhtTF9HU3JaZVhkOVdxX2JULWZwa3pBSERGeFpyeWFKWFRJcU1KUWZEVVRIZ2trWnBUbmRtUzlfT3BRbTMxamdEbVY1Wk5VSzlFdElUVFczRGZxbUd2RHJkRnI1blk5aTVYOFZtUXNEdDJwRnBvemgyYllJRTRoek1faVVIbTJUUjc5dWtFX1BBMHc4NkhIdzI3VEU0am1sSjFjcEx3T3pGUjRRVDF1ellETTJIMlZrZmdLak9LUzlUR2F6TXJld3FPUkt2SnA4YlFFZ0RJczZSWXlGLU5tMmV3UUtvWkY4UWJLYXcySUV2cGxEVU13N3VueUhqMEN0UDA5elNZOUl4YzRlLWR5eEtrT1M4OXg3OFNNZGhrSTkyVmh0ZVFCUFVhenRsYWdZd0tQc3JYU19lR3BzbUUzTVl4eG9scWQzZGRjYkhkNmIwdTVQWE52NGphX29NLTYybVFROGI1WDY4ZF9KV2tIbTNaSjhmdkYyRXFVRmJnOTVtNXU?oc=5",
-      "pubDate": "2026-12-21T15:29:40.000Z",
-      "source": "Facebook",
-      "category": "market"
-    },
-    {
-      "title": "เสริมสร้างความสัมพันธ์ระหว่างเวียดนามและสิงคโปร์ผ่านสะพานทางวัฒนธรรมและศิลปะ",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0UxeUdXdlQ0MXNiZjYtOFk3Z0kyMzQyazYxS1pLZUZuXzNhUjFoaE93NEF1UllaMThTRTdkeFVFTHBEakwyeVpxakZoREdwcTBVb21WYlVOczZ1Y0lhTzd1TGtBaUNRZzdtSGkySGV3bnJoS1pRR3VUam51endBRl9tQUtsajZpZlphbw?oc=5",
-      "pubDate": "2026-12-21T15:22:45.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "Paris Déco Home 2027: นักสร้างสรรค์และดีไซเนอร์เปิดประตูต้อนรับคุณฟรีในปารีส",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcUNZMV8tX0U1Q1NSU2lBcENFakg4RV9UeTJpS0h5UGVPUW1rbDlVdHFFbFhWcVFaQlpKZ3M5RjM2c0JNTXducjZsSm5pZEZjMk1aTXpXbmRTVkxZcVBGMFNhU3ZvOF94ZTJJTFFBSXpzWTVTVGhoYWwybTBzd3NnMkhoM1JmMTRWMkpxN29lcHhHd3o1b2VtZGlobl9vMTlFdHhKM2V2UGhkOGp2b0dSdE5wUUJ6QVhwblhmcFFndzRraHRlUUczcXRrNVQ1Z0NJWkx5cWNFWjZCd293cTFWdkdnRkhYNVZNbEN5NnZkSUJjbjdxVUdCZmM5bGV6WFB2?oc=5",
-      "pubDate": "2026-12-21T15:13:43.000Z",
-      "source": "Sortir à Paris",
-      "category": "exhibition"
-    },
-    {
-      "title": "ปัจจุบันตุรกีมีแหล่งมรดกโลกที่ได้รับการคุ้มครองจาก UNESCO จำนวน 22 แห่ง",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRVdZZnZseDctTG1IQktRMmc1NGhHRWdFdDFJTl85OGROeE5MOU5KZUNDcnBqRE1tUGZpSGU3MlEtSEVZenhjSDR2eEpnUWt2Ni1oc1ZGenI3ay1PTEJleXM2ZUZzbi1naXVpTmRHN2pzempocTBfUVpWbnNxOGtRMUl3VzFkdGVLcmJBLWtpOA?oc=5",
-      "pubDate": "2026-12-21T14:55:02.000Z",
-      "source": "The European Times",
-      "category": "book"
-    },
-    {
-      "title": "ฟูจิอิ คาเสะ ศิลปินญี่ปุ่น จัดคอนเสิร์ต Prema World Tour in Bangkok: Reunited",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qMkpmSXVSQnBVMFB4aTlZcUdnOXB6OGVRQmJtMW9PWXkta3FaN1pBMlFBMW96VmF4U0QyWm5nLVJBbk1SMGRRSDk3N1BNb2ZNUTEyWnpfOVVxOWF1c25lU0Y3TUNVNF9xR3NNZVln?oc=5",
-      "pubDate": "2026-12-21T14:51:00.000Z",
-      "source": "Head Topics",
-      "category": "concert",
-      "draft": {
-        "title": "ฟูจิอิ คาเสะ Prema World Tour in Bangkok: Reunited",
-        "category": "concert",
-        "startDate": null,
-        "endDate": null,
-        "summary": "ฟูจิอิ คาเสะ ศิลปินญี่ปุ่น จัดคอนเสิร์ต Prema World Tour in Bangkok: Reunited"
-      }
-    },
-    {
-      "title": "‘ไอยู’ เตรียมเปิดฉากเวิลด์ทัวร์ที่ไทย! จัดเต็มสเตเดียมโชว์ใน ‘2027 IU WORLD TOUR CONCERT IN BANGKOK’ ณ ราชมังคลาฯ 16-17 ม.ค. 2570",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZWJkRUFadjBnWEFzRmZXZjZBejc2VWVuUTV0MFN1cTEzSF9SNDVEaHhjaWZFeF9RVEFmSjdxRWxyTEZqY1NCR0dvak9hMWMtS1lZaWdtQWh2TUJZbGFsaDJ1bEtOWTlfbmI3ekpvaktEdmwyRlRPWEphQjBUSUx5dFBR?oc=5",
-      "pubDate": "2026-12-21T14:49:52.000Z",
-      "source": "Korseries",
-      "category": "fanmeet"
-    },
-    {
-      "title": "ฤดูหนาวนี้ พบกับกิจกรรมเปิดให้เข้าชมยามค่ำคืนสุดพิเศษที่ Bourse de Commerce",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY2hReENFbDVYOTlzLV9OYTB1NFdGYVFUaEU4T0NNMmVJZk5sYjR6ZXVnQk9yS1A4Rl9CMmJuN0ZZQkV2dXFxMmpOUGFOa3ZDQURocXlXYmlpZm9PMmE2SklZR3JpUHhXbHRBNnFLWV9RbFYyeUI3TmNJc3JCT1R6MndHcmRPRm5SWWRoVy1TdzBISXNZZTBJNV8tVDRvNi1pNmd2Nl9sa0M3a1JIZllJVndLT1JYOHBXZFN2VWUwcnBHZjkxd1BhSEQtU1R0T3hFbW45a1BHSEZiejJKNjJRZllPc2o4RWxlVnRwRS13MDZqMWpnZDBR?oc=5",
-      "pubDate": "2026-12-21T14:20:13.000Z",
-      "source": "Sortir à Paris",
-      "category": "exhibition"
-    },
-    {
-      "title": "เทศบาลตำบลเตย์เทียนไฮ เปิดงานเทศกาลวัดบรรพบุรุษประจำปี 2026 อย่างเป็นทางการ",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PUVcyNWRBdmRiMGtoRmgxVXlfVTFIbHNfXzJNMGw1T0JRQW45QlRnajFGRXFxQzg0UW82SlVHNENucTNxYU1YaUlyQjAzX2I2X213aWs2ZEpUTFR0NEwydUJlNHEwSzBxa09tcWNWcmxDcEJHa1hsLTRwME9aUlE?oc=5",
-      "pubDate": "2026-12-21T14:15:04.000Z",
-      "source": "Vietnam.vn",
-      "category": "festival"
-    },
-    {
-      "title": "ผลงานศิลปะ 150 ชิ้นได้เข้าร่วมจัดแสดงในนิทรรศการศิลปะระดับชาติสำหรับนักเรียนมัธยมปลายและนักศึกษามหาวิทยาลัยในจังหวัดดักลัก",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2c2VDNLaXNfQnlPdU1HT3pfUW14LWVEcEwyb0hobFZzZHpTMGhnNTlBcE83SWpQNDg1eGxGYlpoUUlTMU1ST2ZwaklMMEpTRW0zXzdXYzc1LTNTbWFNdTFnSlNFOTdJWmlEQ2FvMk95WmZZT1J4eVlCa3dTN2JhY2M5czdZeXZoYUJYY3dTOGNyU0FBV3hGTFRCQ3dqcHlLeGlCNGN5NlliSW8?oc=5",
-      "pubDate": "2026-12-21T14:09:11.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "XPENG ทำสถิติใหม่ กวาดยอดจอง 4,899 คัน ในงาน MOTOR EXPO 2026",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PT2d6WE5RZTNhV2Z5ME1HWEoxaTNxSkhCRGJEcUdGaTkxUm5WSTJpc1Y0aGR2UU5wVmpxMHpJRGVPWVZmck5pLThpc3dxeEEyam1vVQ?oc=5",
-      "pubDate": "2026-12-21T13:26:18.000Z",
-      "source": "Marketeer Online",
-      "category": "motor"
-    },
-    {
-      "title": "🔥👊🏻 #ช็อตเด็ด คู่เอก “อเล็ก มาวินมวยไทย (ฝรั่งเศส)” VS “จรัสชัย แม็กจันดี” (มวยไทย รุ่นฟลายเวต 125-135 ป.)\n\n📍 เปิดฉากยกแรก “อเล็ก” เดินบุกเข้าหา ขณะที่ “จรัสชัย” ยืนรอจังหวะโต้อย่างรัดกุม ช่วงที่เหลือเกมทวีความมันขึ้นตามลำดับ โดยต่างฝ่ายชิงจังหวะบวกแลกอาวุธแบบไม่มีใครยอมกัน สุดท้ายครบ 3 ยก “อเล็ก” เป็นฝ่ายชนะคะแนนเอกฉันท์ บวกสถิติชนะ 3 ไฟต์รวด ปิดท้ายปีได้อย่างสวยงาม จะเป็นอย่างไร ? ต้องไปดู !!! #ONElumpinee183\n\n📍ติดตามความมัน มวย ONE LUMPINEE ทุกวันศุกร์ เวลา 20.30 น. ทาง #ช่อง7HD #กด35 ⁠⁠\n\n📍ติดตามรายการ ONE ลุมพินี แบบย้อนหลังทุกตอน ได้ที่ : https://www.ch7.com/th/variety/onelumpinee/\n.\n#ONElumpinee #ONEChampionship #ช่อง7HD",
-      "link": "https://news.google.com/rss/articles/CBMipgdBVV95cUxOcWc5UUdSRWJuYk4ydGJVcW5RWV9Xa3prWEdWZVNiaXlXLUZFTElxMU5aZnUtU3pFcm5kTTdwd2tTcUlvd05vVkNoZGhIZjFFX0tfaThFZWFwVGM4YzVrQXpuNVlZcmxNb3h1cnB6WUk0Q09uQkU2M0NWYng5M210al9NNlp1dy1mbFlTVjF0eHZYXzNkMXBjdXpfazhpci1UTk9CZ1NxY01oQkU5WFBhZGw0bFc5TkxhZF9fLXFjQTczYnludlhnOWI2ZWpqNG5Gck9aQUJmZURjM016VHpSeUV1d1gxT1pDT09kdDZSTGx3Vm02RDdxT280cUFuMG85UzBVdjF1MVlJTW9Nb0I4ZmFfWVJuQm44Rl9RSHNHd2ctM0Zpd0xnLWFITDR5anlKZnBWVDRTd0JfMWhMT083MUJ5b3p6TTh0eUQ2eXJPNjVIc3FqY1BKRGl1S0tNenIxOWFyb3h6elphUS1IV1JhMzB5Y0g5Rmc0NnZlQ1RFNEVQQTZpZzVndG4wek9xZy1pTXEyRTQ0eWlpdU5PcGVNR2dYaGV1QVhoNlUzeXlNeHFXal84N1pxVm5SVHZKaWJRcW9kTklTMEx3N2l6bzdaYkJEVGR1aXl1NF9TMlNlTUNraEs0dXd6TkFBTkxUQTVHaUQtbXM3dFZleEpaOGZHXzNFVFRBNXBhTm5DaTFBNmlPd2p4aTRqTVdLMll1ZmM4Q1I5RXJINlYyVkJqQ3FRd0hxWEdDLWVvTlRYQ1NQR3lXSU5kR1UwY01RWGF4TXRtZ1RxVnhYUTZZZDI2RUloNXZJdU1VQVhwN3NVNmpUMnY4LTV6WER0NGJmazlBUHV6RUhCWkRLLWdCMHRfdndsQ0RDY3A3VGpTOWhnQVc4RjNHX0ZYQTRucnVlSEtHZDNabERDVDBVTGxId1daYTNqeWFCYVB1bEtxWDI3dXA3TU9fX2FlWFJHWklXS1VtWllLakNqcWpJaGItTmF5QUJndUJhSm5BTkpLcUVpd2hUaVdJTEJwUWQyU3dxNmMwRFlxUUhETlV0X3Y3R3NVZ1I5cFR2bTN1Z2RDTVlLTjdvdW9Xak4yblAyd05BcUVEcEQ5c0RCOXhoSUoyVmM3b2kxMEpwUUEwX0liLWxPRXVlRDZRckZjZkljZzV1UTEyekJ0c0Z4aHJZOEJiWHdWakd0cWtFRVMxYWpuRlNhUEhJcnc5SkpidVpFV0d2TnR0bW9FWGpOeUdB?oc=5",
-      "pubDate": "2026-12-21T13:22:44.000Z",
-      "source": "Facebook",
-      "category": "outdoor"
-    },
-    {
-      "title": "กระทรวงสาธารณสุขให้คำแนะนำเกี่ยวกับการปรับโครงสร้างหน่วยบริการสาธารณสุขในระดับท้องถิ่น",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1hCTDV5d0NUR1lvMXFNZHZrVTAxSGFWYV9mTHhEb1hoYmNvWk1FUWd6LU4wTGFZNmhpb2hnb1pvSFUzUXJlNEYwbDNsYXZYOEZqbFY3V0hGSV8xeV9TeU4wc254Mll4d3o2U0tTRWFZREtsTUVURVJMM00ybzhoODN1WDg1dHZCWkVwMTBGMERmMWJBQ084anJPYzMyTGk0WHFOR3FDY0pBVHdZTGM0?oc=5",
-      "pubDate": "2026-12-21T13:06:19.000Z",
-      "source": "Vietnam.vn",
-      "category": "seminar"
-    },
-    {
-      "title": "นักพัฒนาอินดี้ประกาศอำลาวงการเกม หลังเกมแข่งรถที่ปั้นมากว่า 5 ปีถูก Generative AI ก๊อปปี้",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sRS1td1BlWjB0SUdvVS1tYklVeElTdjhIc2NMWExQVVcyZFlobnZBYTIzUzFzNWgzV1RVb2M4RXpYMmFIQ1ljWFpwQ05vWU9QWURnT2Zwbm00bGc1M0xtT2w0T2JNVnkzYmlpRUJTbXA?oc=5",
-      "pubDate": "2026-12-21T12:59:45.000Z",
-      "source": "Thisisgame Thailand",
-      "category": "anime"
-    },
-    {
-      "title": "ไต้หวันชวนผู้โดยสารต่อเครื่องเที่ยวครึ่งวัน เข้าชมพิพิธภัณฑ์ศิลปะ 2 แห่งฟรี-ข่าว-เรดิโอ ไต้หวัน อินเตอร์เนชันแนล",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wUzdUams5c3pnd05FY3NOam1YU2I4dzlDWE5SbFhEekh2elF2dGZvY3hDZ0pxMDNJUURqcnZEa0hwNEZqN3RVcWwzMjdEbENYUjVOQXJIUlIwZ001?oc=5",
-      "pubDate": "2026-12-21T12:40:44.000Z",
-      "source": "Rti 中央廣播電臺",
-      "category": "exhibition"
-    },
-    {
-      "title": "กลับมาแล้ว Fuji Kaze ประกาศคอนเสิร์ตที่ไทย 1 พ.ค.70 เช็กวันกดบัตรที่นี่",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ySkMxTEFmcm1YYTRwZnZRckNaVmdYRUtlaUl6YzluMnNTMUt0cTliZmEwV015SmxVenJjYWlTY21TR1VZckxtNENqdlZuaVdZalhzTG1ha1ViTFNkd1dZUWRaaTJVcjFBT0ZHQkNfNzI5TmFBM2VrbW54UzY?oc=5",
-      "pubDate": "2026-12-21T12:38:47.000Z",
-      "source": "มติชนออนไลน์",
-      "category": "concert",
-      "draft": {
-        "title": "คอนเสิร์ต Fuji Kaze ที่ไทย",
-        "category": "concert",
-        "startDate": "2027-05-01",
-        "endDate": null,
-        "summary": "Fuji Kaze ประกาศจัดคอนเสิร์ตที่ประเทศไทยในวันที่ 1 พฤษภาคม 2570"
-      }
-    },
-    {
-      "title": "วันหนังสือและวัฒนธรรมการอ่านของเวียดนาม ปี 2027 มีเป้าหมายเพื่อสร้างชาติที่รักการอ่าน",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQODN3dEcxNF9RMEpEb1FLNHo4blBVRzFRNy1wMUJaUTBLazJFNUtTSmNRRXZzOEtXY0lOd19TSXNsd3hYRS1HMEp3MFZkRUVDVUhKc2NhNzBqWmJGcDlsUTVpUVFBT184ZUlqTWptY1FjcG5kZ0ZEc3BoUl9fOE9nS0hkQW84SzV4eHU0U00tSEJlU3dCX0UyaE9QaWRiYldibWNn?oc=5",
-      "pubDate": "2026-12-21T12:30:14.000Z",
-      "source": "Vietnam.vn",
-      "category": "book"
-    },
-    {
-      "title": "ONE ลุมพินี : เพชรนิลมังกร แชมป์ข้าวหมูทอด ลั่นพร้อมกระชากเข็มขัด นาดากะ",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTHhMNWlKTjZ1aDBjbDlQM3dHVTd2Nm1lOUN4MUdnM29EQnJ1SE0yN2h0ZTZhLU1qNFUzU003RDlQQWU1QnliMGg2UQ?oc=5",
-      "pubDate": "2026-12-21T12:29:24.000Z",
-      "source": "ช่อง 7",
-      "category": "outdoor"
-    },
-    {
-      "title": "ยอดเหล็กเพชร อ.อัจฉริยะ ดวลเดือด จอว์ สวาร์ วิน ศึก ONE ลุมพินี 184 ประเดิมถ่ายทอดสดช่อง 3",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEluTTJIeEFwOW93amxkdWRiQjNweGM4RzA5NEVpcy05UXItWUhKOGxPSXZteU1HeDZtZ08yVkNJMWZNQU5sMHBzOV9VclVjbUtfSHFjRmV3aTZDS2s0dGlpeGdhS2tzUjY4aFEtdUJHOGpCMTlIUTdHdG9hLVdwekUyRzI2VXY4WGVXV1h3SFRNU3BTYWRhQTQ5M09ERTZs?oc=5",
-      "pubDate": "2026-12-21T12:16:17.000Z",
-      "source": "ONE Championship",
-      "category": "outdoor"
-    },
-    {
-      "title": "คลายปมปัญหาและเริ่มต้นการเดินทางเพื่อสำรวจมรดกแห่งศิลปะหุ่นกระบอกน้ำ",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYU0zeWFCV19wZktyR09aVmhsRk8yQTBxVGwxWjY1aEdadXF3SEVpVENPQmNLemliNlhqZjJCZktIb0xHRU12Y0hUYktaU1dWOUFIV3BIMlFHZzVNaWU5TjJzWGc3djA5bHMwdTZpUXFYbGRfWjg1Mm9tOHBsUlFNb0xqWlc1MDRh?oc=5",
-      "pubDate": "2026-12-21T12:13:34.000Z",
-      "source": "Vietnam.vn",
-      "category": "exhibition"
-    },
-    {
-      "title": "จังหวัดฟู้โถส่งเสริมความสามัคคีอันยิ่งใหญ่เพื่อสร้างชุมชนที่มีความสุข",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0dmd0Z5MEpGa3pwMWdlS2FidDJ3eG5ZUEJoU0NBNGFEaU5STmUwTmNPUDRxdTd2YWxYRjl5bVNPc3BIQmxMczNBa2lTOGFqakF5QVpzX3F2dzkxREpkV2FQX0gwUU40d0VJU2s2Ujk4S0xJQ1FzZkhLY1dhU3FySnJqYk1lQ2QySkpmWXFXTURUX3FZRnlXOQ?oc=5",
-      "pubDate": "2026-12-21T12:10:09.000Z",
-      "source": "Vietnam.vn",
-      "category": "seminar"
-    },
-    {
-      "title": "Paris Print Fair 2027: งานแสดงศิลปะภาพพิมพ์ ณ หอฉันของอารามกูร์เดอลิเยร์",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPWGcwekg0QlR5M1hCbjRleWI2N1BZUWRMbFFhMlExYWNmTm5rdUFwR3FxY1MxcTdhSzlyQmlQbnJ4d1Y3TkFBVXhCMXN1VkZCaTZ3a2pwRUVlQ1NKZ19ienJIYkZQdU1Jb195SjJjYzNYdUdPeE10ZW55ZmdYaGJOcXVoUHBlT2dxemFROXZOYmpPYnVRaWxJeS00bEpzMUc4N0l3aUlYekwtQUc2SWpPc3FMR2Fibm91R2Rkc1R6eEJqNzc0ZlRUTWFFWXhLdUVlcEZQa3RUSVRQX2o4ZVVySVo2azI2aUtfVldEZEFNamg4RXNMNHA2NVZRMUQ4NTBhTklEVkxIZlA4eGdjaWViWU1B?oc=5",
-      "pubDate": "2026-12-21T11:53:42.000Z",
-      "source": "Sortir à Paris",
-      "category": "book"
     }
   ],
   "rejected": [
@@ -931,6 +898,8 @@
     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbEpRS1ktUC0tNlFEU1dCdzJ3dllsYk5IYjJhNTNIS1dDSDlVODZiMlhmSkFPelRFVEJuUmJoWFdTZWsxbU1mMWxlWlZ2ckdtXzFxQkZFY3dLWkdlOERVeExBUUsybEVFQ3JXRU5XdlhLcUdYOUpWV1BqbXJXZDlUOEpJOFZkLVJteURteXA4d3lLVHY4NkNlVkJyM29Td190LS1oY3N2cUE4R19reFdhREZMTTVDWVN4TjVILTR6cGticFBhcUVKTlU0WjMzYzF6Q2N2cmtZY0NEaGM3aGpOakFfcmxXTzIxRU9JMXdhaU5QY0NxNHI5NmFvZDdMZ2p1WldNUmNLTFdIQmpLUjRB?oc=5",
     "https://news.google.com/rss/articles/CBMikgZBVV95cUxPd3pnVjFZYkVCamRWUXVBZWJxSzZnS1lwZUN5d0tRdHpzckd5c0puaGw1RFZaVlJDRldEbWVVSjVyMGNYVzZiSEZsVk53SjdoNC1Wb2E0dWcxUm9PUTV5M0laSmI0ZWpzZ2YwNnVuZUpqSUZncVdFcjR6ZGl3Q0xIeHJGQ3NUZWFhRUQ1cUV0cXpmaGNsam1LSDhwME1HcGpRUUVuWmhRVzhFZklsenFibVdQV2d1eFNsYl85RzdrNGl4NDNvYWl5bVZETFluTnJrYmtBcnJWRFo4c2FyQ1NmZjVsdzZoaWtiRTJzMHUxaDdoYjJ0LTh6Q05FYVpJemk1ZE5zNDZXZ1BkTVB1X0lSQVZHQWcwRms1NmU2cnVEVm9ZUVRVMWRLTng2clk4bjZMNGd1NWZrMUJWVk80cE81ZHlZX3BvV1NTNmJHVWU0M2tXZDY5SVE4UUx1Yk4tRE9FYU1QNEZLYXNQTnNsVlpJT0p6VTVMNS1DVy11SmVTTTBXMTdTbnFHYW51ZjVWODVzaTM0VXVlck1ERU53NGl2MnN4QlZ3bVFIM3hTN001OVpPUGFRWkFzY1Rqell0aG1ramtDRDFYcWJQd3FYazBWa1ViNXJHUTBZYWZjaXNDWXNhZUhwYUhyeTU1dllFZ2tFZ21DbmZkTFgxa2ZDNWoyNE1YcnQ4ald5NGdrQ29lbWVUVWxJcHVZcjg5X2VPODhkMkdhREZDQS1sOXpaWFl3SFVqZXV5a254aVhrb0lRMExHdWx1eE5BSEh2VHBUOHlGellTdTQ3cWF1dXJhdXlINF9DZUsyc0NfTF9hRTM1NFowbUNMaVlZNDJYUzRvY1ZzRkN1ZFVoWDlKMXFZb1dYbXBOcnVZbE11Z0xDWDBzUDQzNWlJWjJIQ1lIRFB3OTVTMXh0SHpHYlFZWFpPZUVoaTBST2p1cGFzZzktRFR1YTlCMFZWZVZQcHB4V3ZrdFJlTU1yWmcwM0pzNjAxVHR3UXpnaTA3WV8zakV5ZU5jNEdtNk15WnpnZGYtSmxjM3RXc2c?oc=5",
     "https://news.google.com/rss/articles/CBMitAJBVV95cUxNdVRQbUZkODhGQjhaX2dqSHUxWDcwVV9KaDJweGV2bzJ3TGhMVDhWWmxKOEZkX2NpVlBmLUptVUkwYjZPMFdqbVBzQ1pzcE1CRTZhOXZrR3JXR1JFR2NHdVdEM1JFNjY2Zy1oWUlrV2g2MXFiOWxjWDRBcDFMN0JKdlBhaVZ0VWVPOC1KMzIxMFl1UzlBTG4tQTFzZm5OR1d2cy1pWENsWm9kZmFyTXdady05bGZhczF6eHhEbUQzRE1Bc2JtelkyYWoxSmQya3E1RmZSWi02aEpxODctQUtwMWtfSE52VGktVlp5eXdRY0dJb19fRVRxemdJa3BjQVlMc3dNem9zSWh3X2ZKNllNb1hFZlRYZVBwOFhuZV9CTThBVkxPLU1OYzdpcnZkV25hUHNLTw?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHdaZmE0MUN4T005YWMtMTFnNy1wTWg3bVhBTWxENlluVnVvdDMxbTBBUHdFT0EwckNFRFpGZnE0RkZnek1hajFVYXEySzlkOU1DSFNEUWRJRmVuY1pORjVTY1JVTkNRcWZySjB5RzZEMGdRS1ZKTXNRMzg5VVpEenNWR1ZtU2NFUmNtT2xSdVdaQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdHdaZmE0MUN4T005YWMtMTFnNy1wTWg3bVhBTWxENlluVnVvdDMxbTBBUHdFT0EwckNFRFpGZnE0RkZnek1hajFVYXEySzlkOU1DSFNEUWRJRmVuY1pORjVTY1JVTkNRcWZySjB5RzZEMGdRS1ZKTXNRMzg5VVpEenNWR1ZtU2NFUmNtT2xSdVdaQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tM1RjaHhoSU96TEUzSnEzSWx5cXdua2xHbUlIR2IxaXUwMV9lU0lkNVEybTZZajk2LVpQQVFxMFhzMExWcmFiMmNnMloxaWY0SzFRN0VSdWY?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE93V0ZYczl1RDBPMUNnaElNQlZlNUVlTU1rQzRrOHJzQ2o1dG5tVmNzT3pVV000T2xJZENwX24xZlRkRGVfNXhsanhDcnc4cGhSTG9OVTZpNVR6Q2RKTmdwQS1ZRG1UVTF1bFE?oc=5"
   ]
 }
