@@ -5803,7 +5803,9 @@
   ],
   "fetchedAt": "2026-12-25T04:19:39.963Z",
   "districtEn": "Bang Rak",
-  "district": "บางรัก"
+  "district": "บางรัก",
+  "hours": "Mo-Su 11:30-14:00, 17:00-22:30",
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-23661696388470180",
@@ -31913,7 +31915,7 @@
   "district": "บางนา",
   "menuPrice": {
    "min": 49,
-   "max": 269,
+   "max": 259,
    "items": [
     {
      "name": {
@@ -31932,7 +31934,7 @@
     {
      "name": {
       "th": "ข้าวห่อสาหร่ายทูน่า",
-      "en": "Tuna Maki"
+      "en": "Tuna Roll"
      },
      "price": 109
     },
@@ -31946,19 +31948,19 @@
     {
      "name": {
       "th": "หมูตุ๋น",
-      "en": "Stewed Pork"
+      "en": "Braised Pork"
      },
      "price": 159
     },
     {
      "name": {
-      "th": "เซตไก่ย่างเสียบไม้",
-      "en": "Grilled Chicken Skewers Set"
+      "th": "มาดุกะโรล",
+      "en": "Madoka Roll"
      },
-     "price": 199
+     "price": 259
     }
    ],
-   "src": "review"
+   "src": "review1"
   }
  },
  {
