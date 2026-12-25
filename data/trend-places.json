@@ -1291,6 +1291,36 @@
   "trend": 10,
   "posts": [
    {
+    "title": "Cafe vondervic คาเฟ่สวยจึ้ง ณ ประเทศอารีย์ ✨",
+    "likes": 1447,
+    "date": "2025-02-05",
+    "link": "https://www.lemon8-app.com/@ig.pa._.yim/7467890018019787285?region=th",
+    "source": "Lemon8 · ยิ้มยิ้ม ◡̎",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7467890018019787285&index=0&sign=2b4ef7702ed056ecaf101ed262383f4c",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "Cafe Vondervic คาเฟ่สวยจึ้ง ณ ประเทศอารีย์ 🤎🤍",
+    "likes": 462,
+    "date": "2024-03-03",
+    "link": "https://www.lemon8-app.com/@maedbeam/7342139309815759361?region=th",
+    "source": "Lemon8 · Aroundmeandyou",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7342139309815759361&index=0&sign=a97343a5c59ca6c1b68668af031f775c",
+    "ck": 1,
+    "tag": 1
+   },
+   {
+    "title": "Cafe VONDERVIC 🍞✨ ฮิตที่สุดในอารีย์",
+    "likes": 426,
+    "date": "2024-06-12",
+    "link": "https://www.lemon8-app.com/@puiratchadapon/7379570605005226513?region=th",
+    "source": "Lemon8 · ปุ้ยไม่ใช่ปุ้ม 🍅🫒",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7379570605005226513&index=0&sign=538ac72b131e5b496c92708812225b50",
+    "ck": 1,
+    "tag": 1
+   },
+   {
     "title": "ถ่ายรูปคาเฟ่อารีย์",
     "likes": 393,
     "date": "2026-08-10",
@@ -1299,79 +1329,32 @@
     "tag": 1
    },
    {
-    "title": "รวม 10 พิกัดถ่ายรูปฟีลต่างประเทศในกรุงเทพ + Outfit Ideas 🖤",
-    "likes": 90,
-    "date": "2026-07-31",
-    "link": "https://www.lemon8-app.com/@marsbluecry/7668603997984490005?region=th",
-    "source": "Lemon8 · jinnisuh 𓂃𓈒𓏸",
+    "title": "CAFE VONDERVIC🍵",
+    "likes": 371,
+    "date": "2025-07-12",
+    "link": "https://www.lemon8-app.com/@kankittiya.y/7526089873499062802?region=th",
+    "source": "Lemon8 · Baitoey",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7526089873499062802&index=0&sign=5feeb247b960e193b847fa987ff16f63",
+    "ck": 1,
     "tag": 1
    },
    {
-    "title": "คาเฟ่ฟิวเกาหลี🩵",
-    "likes": 37,
-    "date": "2026-07-23",
-    "link": "https://www.lemon8-app.com/@wangyimeiiii/7665605203466535432?region=th",
-    "source": "Lemon8 · จริงใจไม่จิงโจ้",
-    "tag": 1
-   },
-   {
-    "title": "Vondervic Cafe ☕️",
-    "likes": 37,
-    "date": "2026-07-18",
-    "link": "https://www.lemon8-app.com/@dearonnc/7663860829120381448?region=th",
-    "source": "Lemon8 · Dearrrrrrrr",
-    "tag": 1
-   },
-   {
-    "title": "คาเฟ่ฟีลเกาหลี แสงสวยจนไม่ต้องแต่งสีเลยเลย!! ✨",
-    "likes": 36,
-    "date": "2026-07-16",
-    "link": "https://www.lemon8-app.com/@aaesupawan/7663136210767839752?region=th",
-    "source": "Lemon8 · เอเอ้",
-    "tag": 1
-   },
-   {
-    "title": "คาเฟ่ที่ซ่อนตัวอยู่ในซอยย่านอารีย์",
-    "likes": 21,
-    "date": "2026-07-27",
-    "link": "https://www.lemon8-app.com/@mimints/7667212415771705876?region=th",
-    "source": "Lemon8 · Mintmimyns",
+    "title": "CAFE VONDERVIC : อารีย์ ☕️",
+    "likes": 273,
+    "date": "2025-02-05",
+    "link": "https://www.lemon8-app.com/@pppsrw_l/7467907450868351489?region=th",
+    "source": "Lemon8 · pppsrw_l",
+    "image": "https://www.lemon8-app.com/seo/image?item_id=7467907450868351489&index=0&sign=8099cb02e3c2e222a0adf29cc1ba3b2c",
+    "ck": 1,
     "tag": 1
    }
   ],
   "fetchedAt": "2026-12-24T04:31:36.628Z",
   "districtEn": "Phaya Thai",
   "district": "พญาไท",
+  "reviewCount": 42,
   "hours": "Mo-Su 07:30-18:00",
-  "hoursSrc": "review",
-  "menuPrice": {
-   "min": 130,
-   "max": 235,
-   "items": [
-    {
-     "name": {
-      "th": "Crush on you",
-      "en": "Crush on you"
-     },
-     "price": 130
-    },
-    {
-     "name": {
-      "th": "Velvet black",
-      "en": "Velvet black"
-     },
-     "price": 185
-    },
-    {
-     "name": {
-      "th": "Hey honey",
-      "en": "Hey honey"
-     },
-     "price": 235
-    }
-   ],
-   "src": "review1"
-  }
+  "hoursSrc": "review"
  },
  {
   "id": "l8-22535797252124482",
@@ -17660,9 +17643,13 @@
    }
   ],
   "fetchedAt": "2026-12-24T04:31:36.140Z",
-  "reviewCount": 87,
+  "reviewCount": 89,
   "districtEn": "Samphanthawong",
   "district": "สัมพันธวงศ์",
+  "entry": {
+   "free": true,
+   "src": "review1"
+  },
   "hours": "Mo-Su 10:30-18:30",
   "hoursSrc": "review"
  },
