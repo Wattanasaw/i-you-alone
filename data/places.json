@@ -25420,20 +25420,58 @@
     "tiers": [
      {
       "who": {
-       "th": "ผู้ใหญ่ (คนไทย)",
+       "th": "เด็ก (ชาวไทย)",
+       "en": "Child (Thai)",
+       "zh": "儿童（泰国籍）"
+      },
+      "price": 10,
+      "n": 1,
+      "ids": [
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ผู้ใหญ่ (ชาวไทย)",
        "en": "Adult (Thai)",
-       "zh": "成人（泰国人）"
+       "zh": "成人（泰国籍）"
       },
       "price": 20,
-      "n": 2,
+      "n": 1,
       "ids": [
-       "L1",
-       "L3"
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "เด็ก (ชาวต่างชาติ)",
+       "en": "Child (Foreigner)",
+       "zh": "儿童（外籍）"
+      },
+      "price": 50,
+      "n": 1,
+      "ids": [
+       "L1"
+      ],
+      "rv": true
+     },
+     {
+      "who": {
+       "th": "ผู้ใหญ่ (ชาวต่างชาติ)",
+       "en": "Adult (Foreigner)",
+       "zh": "成人（外籍）"
+      },
+      "price": 100,
+      "n": 1,
+      "ids": [
+       "L1"
       ],
       "rv": true
      }
     ],
-    "src": "review"
+    "src": "review1"
    }
   },
   {
@@ -304349,7 +304387,70 @@
    "summary": {},
    "fetchedAt": "2026-12-23T03:30:38.625Z",
    "districtEn": "Mueang Songkhla",
-   "district": "เมืองสงขลา"
+   "district": "เมืองสงขลา",
+   "posts": [
+    {
+     "title": "Songkhla Old Town",
+     "likes": 1295,
+     "date": "2024-04-17",
+     "link": "https://www.lemon8-app.com/@amapeekkaaboo/7358843244589056513?region=th",
+     "source": "Lemon8 · Cocokiki",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7358843244589056513&index=0&sign=9b3e6bb5854cee40d2fcb2375c5f0d75",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "พาไปเดทที่ย่านเมืองเก่า",
+     "likes": 562,
+     "date": "2025-07-24",
+     "link": "https://www.lemon8-app.com/@wanderthing26/7530636935090471440?region=th",
+     "source": "Lemon8 · ติ่งไปเที่ยวไป🍀🐰",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7530636935090471440&index=0&sign=9dbea100b4ab07a2e594900887e3df46",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "SONGKHLA OLD TOWN • เมืองเก่าสงขลา 💐",
+     "likes": 462,
+     "date": "2025-06-25",
+     "link": "https://www.lemon8-app.com/@hataitonsayong/7519814901565571601?region=th",
+     "source": "Lemon8 · hattttaii",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7519814901565571601&index=0&sign=64cc446502fbb776604378b9355e8786",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "แจกพิกัดถ่ายรูปย่านเมืองเก่าสงขลา",
+     "likes": 408,
+     "date": "2024-10-10",
+     "link": "https://www.lemon8-app.com/@bennnls/7424102897895342593?region=th",
+     "source": "Lemon8 · Bennnls",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7424102897895342593&index=0&sign=339d207a199cacc5e679d5a98f253e18",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "ย่านเมืองเก่าสงขลา🏠",
+     "likes": 326,
+     "date": "2024-04-16",
+     "link": "https://www.lemon8-app.com/@_pangpg/7358347022321517073?region=th",
+     "source": "Lemon8 · Pg🐽",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7358347022321517073&index=0&sign=2f36fcc8193378625d7079f7e1a627e5",
+     "ck": 1,
+     "tag": 1
+    },
+    {
+     "title": "Songkhla old town 🛤️",
+     "likes": 275,
+     "date": "2025-11-16",
+     "link": "https://www.lemon8-app.com/@rainyylpp/7573157752550277650?region=th",
+     "source": "Lemon8 · RAINY",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7573157752550277650&index=0&sign=2a4b024811223c200430c692b0f4b02b",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 25
   },
   {
    "id": "osm-n14408589277",
