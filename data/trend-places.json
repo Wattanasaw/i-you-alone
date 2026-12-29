@@ -2983,8 +2983,50 @@
   "fetchedAt": "2026-12-29T06:07:27.513Z",
   "districtEn": "Bueng Kum",
   "district": "บึงกุ่ม",
-  "hours": "Su-Th 10:00-22:00; Fr-Sa 10:00-00:00",
-  "hoursSrc": "review1"
+  "hours": "Mo-Th 10:00-22:00; Fr-Sa 10:00-00:00; Su 10:00-22:00",
+  "hoursSrc": "review",
+  "menuPrice": {
+   "min": 320,
+   "max": 790,
+   "items": [
+    {
+     "name": {
+      "th": "Lobster Bisque Soup",
+      "en": "Lobster Bisque Soup"
+     },
+     "price": 320
+    },
+    {
+     "name": {
+      "th": "Alfredo Bacon & Mushroom",
+      "en": "Alfredo Bacon & Mushroom"
+     },
+     "price": 330
+    },
+    {
+     "name": {
+      "th": "Fig & Parma Ham Salad",
+      "en": "Fig & Parma Ham Salad"
+     },
+     "price": 450
+    },
+    {
+     "name": {
+      "th": "Brunch Selection (สำหรับ 2 ท่าน)",
+      "en": "Brunch Selection (2 Pax)"
+     },
+     "price": 699
+    },
+    {
+     "name": {
+      "th": "Grilled Hokkaido Pork Chop",
+      "en": "Grilled Hokkaido Pork Chop"
+     },
+     "price": 790
+    }
+   ],
+   "src": "review"
+  }
  },
  {
   "id": "l8-22535865203401998",
@@ -7746,8 +7788,8 @@
    "free": true,
    "src": "review1"
   },
-  "hours": "Mo-Su 08:00-17:00",
-  "hoursSrc": "review1"
+  "hours": "08:00-17:00",
+  "hoursSrc": "typical"
  },
  {
   "id": "l8-22535865207323847",
@@ -19701,7 +19743,7 @@
   "districtEn": "Bang Bua Thong",
   "district": "บางบัวทอง",
   "hours": "Mo-Su 09:00-18:00",
-  "hoursSrc": "review"
+  "hoursSrc": "review1"
  },
  {
   "id": "l8-21568226305164943",
