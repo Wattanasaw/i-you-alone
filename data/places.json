@@ -10232,8 +10232,8 @@
    },
    "hot": 4,
    "trend": 1,
-   "websiteDead": "http://www.khaolakmeetingpoint.com/gooddreamicecream.html",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.khaolakmeetingpoint.com/gooddreamicecream.html"
   },
   {
    "id": "osm-w376311204",
@@ -12903,8 +12903,8 @@
     }
    ],
    "reviewCount": 25,
-   "websiteDead": "https://shoppingcenter.centralpattana.co.th/th/branch/central-korat",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://shoppingcenter.centralpattana.co.th/th/branch/central-korat"
   },
   {
    "id": "wd-Q1016030",
@@ -70945,8 +70945,8 @@
     "at": "2026-12-30",
     "posts": []
    },
-   "websiteDead": "https://coffeefarmcafe.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://coffeefarmcafe.business.site/"
   },
   {
    "id": "osm-n13162425250",
@@ -73283,8 +73283,8 @@
     "at": "2026-12-22",
     "posts": []
    },
-   "websiteDead": "https://primanis-indian-restaurant.business.site/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://primanis-indian-restaurant.business.site/"
   },
   {
    "id": "osm-n13373337895",
@@ -77536,8 +77536,8 @@
     "at": "2026-12-27",
     "posts": []
    },
-   "websiteDead": "https://mewinesshop.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://mewinesshop.com/"
   },
   {
    "id": "osm-n12640866389",
@@ -77718,8 +77718,8 @@
     "at": "2026-12-27",
     "posts": []
    },
-   "websiteDead": "http://lantaparklife.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://lantaparklife.com/"
   },
   {
    "id": "osm-n2769486127",
@@ -78896,8 +78896,8 @@
    "address": "ถนน นิมมาน เห มินท์ ซอย 17 ซอย สายน้ำ ผิ้ ง, Tambon Su Thep, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50200",
    "summary": {},
    "fetchedAt": "2026-12-20T02:08:07.945Z",
-   "websiteDead": "http://iberryhomemade.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://iberryhomemade.com/"
   },
   {
    "id": "osm-n8987752967",
@@ -81795,8 +81795,8 @@
     }
    ],
    "reviewCount": 4,
-   "websiteDead": "http://www.hkn.co.th/",
    "nameEn": true,
+   "websiteDead": "http://www.hkn.co.th/",
    "menuPrice": {
     "min": 60,
     "max": 90,
@@ -100197,8 +100197,8 @@
    "address": "41 ซอยพร้อมจิต",
    "summary": {},
    "fetchedAt": "2026-12-22T04:06:06.573Z",
-   "websiteDead": "https://pranaafood.com/en",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "https://pranaafood.com/en"
   },
   {
    "id": "osm-n10705709305",
@@ -102458,8 +102458,8 @@
    "cuisine": "thai",
    "summary": {},
    "fetchedAt": "2026-12-20T02:08:07.945Z",
-   "websiteDead": "http://www.kamolchanokcoffee.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.kamolchanokcoffee.com/"
   },
   {
    "id": "osm-n1597614807",
@@ -115581,8 +115581,8 @@
    "address": "35-5",
    "summary": {},
    "fetchedAt": "2026-12-29T04:56:51.448Z",
-   "websiteDead": "http://www.elephant-pride.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.elephant-pride.com/"
   },
   {
    "id": "osm-n5794234254",
@@ -117888,8 +117888,8 @@
    "address": "บ้านดอนไชย",
    "summary": {},
    "fetchedAt": "2026-12-22T04:06:06.568Z",
-   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.xn--12c7bnk1c3cc1a5o.com/"
   },
   {
    "id": "osm-n12218797602",
@@ -141084,7 +141084,20 @@
    "hours": "Mo-Su 08:00-16:30",
    "address": "87 Thanon Mittraphap Than Prasat Non Sung",
    "summary": {},
-   "fetchedAt": "2026-12-20T02:08:07.924Z"
+   "fetchedAt": "2026-12-20T02:08:07.924Z",
+   "posts": [
+    {
+     "title": "📌 พิพิธภัณฑ์บ้านปราสาท โคราช",
+     "likes": 1,
+     "date": "2026-11-29",
+     "link": "https://www.lemon8-app.com/@cholladavor/7713604675936829958?region=th",
+     "source": "Lemon8 · ⭐️Chollada🌙",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7713604675936829958&index=0&sign=b959de40384ba564266c65d5524b3cc1",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 1
   },
   {
    "id": "osm-w1317595853",
@@ -145516,8 +145529,8 @@
     }
    ],
    "reviewCount": 33,
-   "websiteDead": "http://www.camel-republic.com/",
-   "nameEn": true
+   "nameEn": true,
+   "websiteDead": "http://www.camel-republic.com/"
   },
   {
    "id": "osm-n4104293689",
@@ -145678,6 +145691,19 @@
    "hours": "08:00-17:00",
    "summary": {},
    "fetchedAt": "2026-12-23T03:30:38.622Z",
+   "posts": [
+    {
+     "title": "วัดหนองสองห้องผาสุการาม",
+     "likes": 2,
+     "date": "2024-10-17",
+     "link": "https://www.lemon8-app.com/@auppatam1/7426655671443063304?region=th",
+     "source": "Lemon8 · นักรบตะวันออก",
+     "image": "https://www.lemon8-app.com/seo/image?item_id=7426655671443063304&index=0&sign=9e659d34b224dc78f8447566d43eb533",
+     "ck": 1,
+     "tag": 1
+    }
+   ],
+   "reviewCount": 1,
    "entry": {
     "free": true,
     "src": "typical"
